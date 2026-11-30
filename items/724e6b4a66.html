@@ -1,0 +1,340 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Windows 11 十二月更新 KB5132057 预览：重建搜索与新版运行对话框，2026 年 12 月 8 日推送 · IT 资讯速览</title>
+<meta name="description" content="官方依据：微软 Release Preview 通道 KB5132057（2026 年 11 月 19 日刷新至 26300.10075/26200.10075），经 Admin365 2026 年 11 月 29 日整理｜适用产品及版本：…">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="IT 资讯速览">
+<meta property="og:title" content="Windows 11 十二月更新 KB5132057 预览：重建搜索与新版运行对话框，2026 年 12 月 8 日推送 · IT 资讯速览">
+<meta property="og:description" content="官方依据：微软 Release Preview 通道 KB5132057（2026 年 11 月 19 日刷新至 26300.10075/26200.10075），经 Admin365 2026 年 11 月 29 日整理｜适用产品及版本：…">
+<meta property="og:url" content="https://simonhu668.github.io/it-news/items/724e6b4a66.html">
+<link rel="alternate" type="application/rss+xml" title="IT 资讯速览" href="../feed.xml">
+<style>
+:root {
+  --bg:#faf9f6; --bg-sunk:#f3f3ef; --surface:#ffffff; --sidebar:#fdfdfb;
+  --ink:#202a30; --ink-2:#303c42; --ink-3:#444e55; --ink-4:#7d888e;
+  --line:#dfe4e1; --line-soft:#ecefe9; --line-strong:#d1d9d5;
+  --accent:#176b75; --accent-ink:#145f68; --note:#4c6468;
+  --amber:#a5761a; --amber-bg:#faf0d7; --mark:#fff3bf;
+  --shadow-card:0 1px 2px #202a3006;
+  --shadow-card-hover:0 3px 12px #202a300e;
+  --ease:cubic-bezier(.1,.7,.2,1);
+}
+@media (prefers-color-scheme:dark) {
+  :root {
+    --bg:#14181a; --bg-sunk:#1c2224; --surface:#1e2528; --sidebar:#191f22;
+    --ink:#e9edee; --ink-2:#c9d2d5; --ink-3:#a9b4b8; --ink-4:#758086;
+    --line:#2c3438; --line-soft:#232a2e; --line-strong:#3a4449;
+    --accent:#4fb3bd; --accent-ink:#7ccdd4; --note:#9db8ba;
+    --amber:#d3a94e; --amber-bg:#3a2f14; --mark:#5c4a12;
+    --shadow-card:0 1px 2px #00000040;
+    --shadow-card-hover:0 3px 12px #00000055;
+  }
+}
+* { box-sizing:border-box; }
+html { scroll-behavior:smooth; }
+body { margin:0; background:var(--bg); color:var(--ink);
+  font-family:system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI","PingFang SC","Hiragino Sans GB","HarmonyOS Sans SC","Microsoft YaHei",sans-serif;
+  -webkit-font-smoothing:antialiased; }
+a { color:var(--accent); }
+/* ---------- shell: sidebar + full-width content ---------- */
+.shell { display:flex; align-items:stretch; min-height:100dvh; }
+.sidebar { display:none; }
+@media (min-width:1024px) {
+  .sidebar { display:flex; flex-direction:column; position:sticky; top:0; height:100dvh;
+    width:200px; flex-shrink:0; background:var(--sidebar);
+    border-right:1px solid var(--line); padding:24px 12px 14px; }
+}
+.wordmark { display:flex; align-items:center; gap:8px; height:50px; padding:0 4px; margin-bottom:14px;
+  font-size:17px; font-weight:800; letter-spacing:.5px; }
+.wordmark a { color:var(--ink); text-decoration:none; display:flex; align-items:center; gap:8px; }
+.wordmark .wm-icon { font-size:22px; }
+.navsec { font-size:11px; color:var(--ink-4); padding:14px 10px 4px; }
+.sidelink { display:flex; align-items:center; gap:8px; width:100%; height:40px;
+  padding:0 10px; border:0; border-radius:8px; background:transparent; cursor:pointer;
+  font-size:13px; font-weight:500; color:var(--ink-3); transition:background .15s,color .15s;
+  text-decoration:none; font-family:inherit; }
+.sidelink:hover { background:var(--bg-sunk); color:var(--ink); }
+.sidelink .sicon { display:flex; width:22px; justify-content:center; flex-shrink:0; }
+.sidelink .slabel { flex:1; text-align:left; white-space:nowrap; overflow:hidden; text-overflow:ellipsis; }
+.sidelink .scount { font-size:11.5px; color:var(--ink-4); font-variant-numeric:tabular-nums; }
+.sidelink.active { background:color-mix(in srgb, var(--accent) 10%, transparent);
+  font-weight:600; color:var(--ink); }
+.sidelink.active .sicon { color:var(--accent); }
+.sidelink.active .scount { color:var(--accent-ink); font-weight:600; }
+.sidefoot { margin-top:auto; padding:10px 4px 0; font-size:11px; line-height:1.8; color:var(--ink-4);
+  border-top:1px solid var(--line-soft); }
+.main { flex:1; min-width:0; }
+.content { max-width:1560px; padding:26px 40px 0; margin:0 auto; }
+@media (max-width:640px) { .content { padding:20px 16px 0; } }
+.mast-row { display:flex; align-items:baseline; gap:12px; flex-wrap:wrap; }
+.mast h1 { margin:0; font-size:24px; font-weight:700; letter-spacing:-.01em; }
+.upd { font-size:12.5px; color:var(--ink-4); }
+.mast-sub { margin:6px 0 0; color:var(--ink-3); font-size:13px; }
+.toolbar { margin-top:16px; display:flex; flex-direction:column; gap:10px; }
+.toolrow { display:flex; align-items:center; gap:8px; flex-wrap:wrap; }
+.vbtn, .pbtn { border:1px solid var(--line); background:var(--surface); color:var(--ink-2);
+  border-radius:999px; padding:6px 14px; font-size:13px; cursor:pointer; white-space:nowrap; }
+.vbtn b, .pbtn b { font-weight:600; }
+.vbtn.active, .pbtn.active { background:var(--ink); color:#fff; border-color:var(--ink); }
+.search { margin-left:auto; position:relative; }
+.search input { width:230px; max-width:100%; height:34px; border:1px solid var(--line);
+  border-radius:999px; background:var(--surface); padding:0 14px 0 34px; font-size:13px;
+  color:var(--ink); outline:none; }
+.search input:focus { border-color:var(--accent); }
+.search .sico { position:absolute; left:11px; top:50%; transform:translateY(-50%);
+  color:var(--ink-4); display:flex; pointer-events:none; }
+@media (min-width:1024px) {
+  #viewrow .vbtn { display:none; }
+  #topicrow { display:none; }
+}
+@media (max-width:640px) {
+  .search { margin-left:0; width:100%; }
+  .search input { width:100%; }
+  .toolrow.topics { flex-wrap:nowrap; overflow-x:auto; padding-bottom:4px; }
+}
+.spots { margin-top:18px; }
+.spothead { display:flex; align-items:baseline; gap:8px; padding:4px 2px 10px; }
+.spothead h2 { margin:0; font-size:16px; font-weight:700; }
+.spothead .ssub { font-size:12px; color:var(--ink-4); }
+.spotgrid { display:grid; grid-template-columns:repeat(3, 1fr); gap:12px; }
+@media (max-width:1100px) { .spotgrid { grid-template-columns:1fr; } }
+.psec { margin-top:18px; }
+.psec-h { display:flex; align-items:baseline; gap:10px; margin:0 0 10px; }
+.psec-h h2 { font-size:17px; margin:0; }
+.psec-h .ssub { color:var(--ink-3); font-size:12.5px; }
+.pgrid2 { display:grid; grid-template-columns:1fr 1fr; gap:12px; margin-top:12px; }
+@media (max-width:1100px) { .pgrid2 { grid-template-columns:1fr; } }
+.plist { background:var(--surface); border:1px solid var(--line); border-radius:12px; padding:4px 14px; }
+.prow { display:flex; gap:8px; align-items:baseline; padding:9px 0; border-bottom:1px dashed var(--line); font-size:13.5px; }
+.prow:last-child { border-bottom:none; }
+.prow a { color:var(--ink); text-decoration:none; }
+.prow a:hover { text-decoration:underline; }
+.prow .pno { color:var(--ink-3); font-size:12px; min-width:16px; }
+.pempty { color:var(--ink-2); font-size:13.5px; background:var(--surface); border:1px dashed var(--line); border-radius:12px; padding:14px 16px; }
+.ptag { font-size:11px; padding:1px 7px; border-radius:20px; white-space:nowrap; }
+.toolrow.purposes { margin-top:8px; }
+.spot { background:var(--surface); border:1px solid var(--line); border-radius:12px;
+  box-shadow:var(--shadow-card); padding:14px 16px;
+  transition:box-shadow .2s var(--ease), border-color .2s, transform .2s var(--ease); }
+.spot:hover { box-shadow:var(--shadow-card-hover); border-color:var(--line-strong); transform:translateY(-1px); }
+.spot-top { display:flex; align-items:center; gap:8px; margin-bottom:8px; flex-wrap:wrap; }
+.spot-no { font-size:13px; font-weight:800; color:var(--accent); font-variant-numeric:tabular-nums; }
+.spot-title { margin:0 0 8px; font-size:15.5px; font-weight:650; line-height:1.5;
+  display:-webkit-box; -webkit-line-clamp:2; -webkit-box-orient:vertical; overflow:hidden; }
+.spot-title a { color:var(--ink); text-decoration:none; }
+.spot-title a:hover { color:var(--accent); }
+.spot-why { margin:0; font-size:12.5px; line-height:1.65; color:var(--note);
+  display:-webkit-box; -webkit-line-clamp:2; -webkit-box-orient:vertical; overflow:hidden; }
+.dayhead { display:flex; align-items:center; gap:8px; width:100%; background:none; border:0;
+  padding:22px 2px 10px; cursor:pointer; font-family:inherit; text-align:left; color:var(--ink); }
+.dayhead time { font-size:18px; font-weight:600; }
+.dayhead .wday { font-size:13px; color:var(--ink-4); }
+.dayhead .dcount { font-size:12.5px; color:var(--ink-4); }
+.dayhead .dcount b { color:var(--ink-3); font-variant-numeric:tabular-nums; }
+.dayhead .dlink { margin-left:auto; font-size:12.5px; color:var(--accent); text-decoration:none; }
+.dayhead .chev { display:inline-block; font-size:12px; color:var(--ink-4); transition:transform .2s; }
+.day.collapsed .dayhead .chev { transform:rotate(-90deg); }
+.day.collapsed .tlist { display:none; }
+.tlist { display:flex; flex-direction:column; }
+.titem { display:flex; gap:0; position:relative; }
+.trail { display:none; }
+@media (min-width:760px) {
+  .trail { display:flex; flex-direction:column; align-items:center; width:64px; flex-shrink:0;
+    padding-top:20px; position:relative; }
+  .ttime { font-size:12.5px; color:var(--ink-3); font-variant-numeric:tabular-nums; font-weight:500; }
+  .tdot { width:7px; height:7px; border-radius:50%; background:var(--accent); margin-top:7px;
+    box-shadow:0 0 0 3px color-mix(in srgb, var(--accent) 14%, transparent); }
+  .titem::before { content:""; position:absolute; left:31.5px; top:0; bottom:0;
+    width:1px; background:var(--line-soft); }
+  .titem:first-child::before { top:26px; }
+  .titem:last-child::before { bottom:auto; height:30px; }
+}
+.card { flex:1; min-width:0; background:var(--surface); border:1px solid var(--line);
+  border-radius:12px; box-shadow:var(--shadow-card); padding:16px 20px;
+  margin:0 0 12px; transition:box-shadow .2s var(--ease), border-color .2s; }
+@media (min-width:760px) { .card { margin-left:16px; } }
+.card:hover { box-shadow:var(--shadow-card-hover); border-color:var(--line-strong); }
+.card-main { display:flex; gap:14px; align-items:flex-start; }
+.card-text { flex:1; min-width:0; }
+.thumb { width:132px; height:88px; object-fit:cover; border-radius:8px; flex-shrink:0; border:1px solid var(--line); display:block; }
+.thumb-link { flex-shrink:0; }
+@media (max-width:640px) { .thumb { width:96px; height:64px; } }
+.d-hero { margin:0 0 18px; }
+.d-hero img { width:100%; max-height:420px; object-fit:cover; border-radius:12px; border:1px solid var(--line); display:block; }
+.d-hero figcaption { font-size:12px; color:var(--ink-4); margin-top:6px; }
+.chead { display:flex; align-items:center; gap:7px; flex-wrap:wrap;
+  font-size:12.5px; color:var(--ink-4); margin-bottom:8px; }
+.ttag { font-size:11px; font-weight:600; border-radius:999px; padding:2px 10px; }
+.sev { font-size:11px; font-weight:700; border-radius:999px; padding:2px 10px; white-space:nowrap; }
+.fbadge { font-size:11px; font-weight:700; color:var(--amber); background:var(--amber-bg);
+  border-radius:4px; padding:2px 7px; }
+.mtime { margin-left:auto; font-variant-numeric:tabular-nums; }
+@media (min-width:760px) { .mtime { display:none; } }
+.title { margin:0; font-size:17px; font-weight:600; line-height:1.55;
+  display:-webkit-box; -webkit-line-clamp:2; -webkit-box-orient:vertical; overflow:hidden; }
+.title a { color:var(--ink); text-decoration:none; }
+.title a:hover { color:var(--accent); }
+.summary { margin:8px 0 0; font-size:14.5px; line-height:1.65; color:var(--ink-3);
+  display:-webkit-box; -webkit-line-clamp:2; -webkit-box-orient:vertical; overflow:hidden; }
+.summary.open { display:block; }
+.cfoot { margin-top:10px; border-top:1px solid var(--line-soft); padding-top:10px; }
+.why { margin:0; font-size:13px; line-height:1.65; color:var(--note);
+  display:-webkit-box; -webkit-line-clamp:1; -webkit-box-orient:vertical; overflow:hidden; }
+.why.open { display:block; }
+.whylabel { font-weight:600; }
+.cactions { display:flex; align-items:center; gap:14px; margin-top:8px; }
+.src { font-size:13px; color:var(--accent); text-decoration:none; font-weight:500; }
+.src:hover { text-decoration:underline; }
+.plink { font-size:13px; color:var(--ink-4); text-decoration:none; }
+.plink:hover { color:var(--accent); }
+.xbtn { border:0; background:none; padding:0; font-size:13px; color:var(--ink-4);
+  cursor:pointer; font-family:inherit; }
+.xbtn:hover { color:var(--accent); }
+mark { background:var(--mark); border-radius:2px; padding:0 1px; color:inherit; }
+.empty { display:none; text-align:center; padding:56px 20px; color:var(--ink-3); }
+.empty.show { display:block; }
+.empty p { margin:0 0 14px; font-size:14px; }
+.empty button { border:1px solid var(--line-strong); background:var(--surface); color:var(--ink);
+  border-radius:999px; padding:8px 20px; font-size:13px; cursor:pointer; }
+.empty button:hover { border-color:var(--ink); }
+footer.pagefoot { text-align:center; color:var(--ink-4); font-size:12px; line-height:1.9; padding:30px 0 46px; }
+.hidden { display:none !important; }
+.totop { position:fixed; right:24px; bottom:24px; z-index:30; display:none;
+  width:44px; height:44px; border-radius:50%; border:1px solid var(--line);
+  background:var(--surface); color:var(--ink-2); cursor:pointer;
+  box-shadow:0 4px 12px #1c27330f; align-items:center; justify-content:center;
+  transition:opacity .2s, transform .2s; opacity:0; pointer-events:none; transform:translateY(8px); }
+.totop.show { opacity:1; pointer-events:auto; transform:none; }
+@media (min-width:1024px) { .totop { display:flex; } }
+/* ---------- detail page ---------- */
+.d-shell { display:grid; grid-template-columns:230px minmax(0,1fr) 290px; gap:30px;
+  max-width:1560px; margin:0 auto; padding:26px 40px 0; }
+@media (max-width:1150px) { .d-shell { grid-template-columns:minmax(0,1fr); padding:20px 16px 0; } .d-side-l, .d-side-r { order:2; } .d-center { order:1; } }
+.d-card { background:var(--surface); border:1px solid var(--line); border-radius:12px;
+  box-shadow:var(--shadow-card); padding:16px 18px; margin-bottom:14px; }
+.d-card h4 { margin:0 0 10px; font-size:13px; font-weight:700; color:var(--ink-2); }
+.d-card .krow { display:flex; justify-content:space-between; gap:8px; font-size:13px;
+  padding:7px 0; border-top:1px solid var(--line-soft); color:var(--ink-3); }
+.d-card .krow:first-of-type { border-top:0; }
+.d-card .krow .k { color:var(--ink-4); flex-shrink:0; }
+.d-card .krow .v { text-align:right; word-break:break-all; }
+.d-toc a { display:block; font-size:13.5px; color:var(--ink-3); text-decoration:none;
+  padding:7px 0; border-top:1px solid var(--line-soft); }
+.d-toc a:first-child { border-top:0; }
+.d-toc a:hover { color:var(--accent); }
+.d-sticky { position:sticky; top:24px; }
+.d-topbar { display:flex; align-items:center; gap:12px; margin-bottom:18px; }
+.d-back { font-size:14px; color:var(--ink-3); text-decoration:none; }
+.d-back:hover { color:var(--accent); }
+.d-open { margin-left:auto; font-size:13.5px; font-weight:600; color:var(--accent);
+  border:1px solid var(--line-strong); background:var(--surface); border-radius:999px;
+  padding:8px 18px; text-decoration:none; }
+.d-open:hover { border-color:var(--accent); }
+.d-title { margin:0 0 10px; font-size:30px; font-weight:750; line-height:1.4; letter-spacing:-.01em; }
+@media (max-width:640px) { .d-title { font-size:22px; } }
+.d-sub { margin:0 0 14px; font-size:15px; color:var(--ink-4); line-height:1.6; }
+.d-meta { display:flex; align-items:center; gap:8px; flex-wrap:wrap; font-size:13px;
+  color:var(--ink-4); margin-bottom:18px; padding-bottom:16px; border-bottom:1px solid var(--line-soft); }
+.tabs { display:flex; gap:0; border-bottom:2px solid var(--line); margin-bottom:6px; }
+.tab { border:0; background:none; font-size:14.5px; font-weight:600; color:var(--ink-4);
+  padding:10px 20px; cursor:pointer; font-family:inherit; border-bottom:2px solid transparent;
+  margin-bottom:-2px; }
+.tab.active { color:var(--accent); border-bottom-color:var(--accent); }
+.tabpane { display:none; padding:18px 2px; }
+.tabpane.active { display:block; }
+.body-label { font-size:12.5px; color:var(--ink-4); margin:0 0 12px; }
+.body-label b { color:var(--accent); }
+.tbody p { font-size:16px; line-height:1.9; color:var(--ink-2); margin:0 0 16px; }
+.d-abstract { background:var(--bg-sunk); border:1px solid var(--line-soft); border-radius:10px;
+  padding:14px 18px; font-size:14.5px; line-height:1.75; color:var(--ink-3); margin-bottom:14px; }
+.d-note { font-size:13px; color:var(--ink-4); background:var(--surface);
+  border:1px dashed var(--line-strong); border-radius:10px; padding:12px 16px; margin-bottom:14px; }
+.d-tags { display:flex; flex-wrap:wrap; gap:8px; margin:20px 0; }
+.d-tag { font-size:12.5px; color:var(--ink-3); background:var(--bg-sunk);
+  border:1px solid var(--line-soft); border-radius:999px; padding:4px 14px; }
+.d-srcline { font-size:13px; color:var(--ink-4); border-top:1px solid var(--line-soft);
+  padding-top:14px; margin-top:8px; }
+.d-sec { margin-top:26px; }
+.d-sec h3 { font-size:17px; font-weight:700; margin:0 0 12px; }
+.rel-grid { display:grid; grid-template-columns:repeat(2, 1fr); gap:12px; }
+@media (max-width:760px) { .rel-grid { grid-template-columns:1fr; } }
+.rel { background:var(--surface); border:1px solid var(--line); border-radius:10px;
+  padding:12px 16px; box-shadow:var(--shadow-card); }
+.rel:hover { border-color:var(--line-strong); }
+.rel .r-meta { font-size:12px; color:var(--ink-4); margin-bottom:6px; }
+.rel .r-title { margin:0; font-size:14px; font-weight:600; line-height:1.5; }
+.rel .r-title a { color:var(--ink); text-decoration:none; }
+.rel .r-title a:hover { color:var(--accent); }
+.why-card .why-full { font-size:14px; line-height:1.75; color:var(--ink-2); margin:0; }
+/* ---------- daily page ---------- */
+.r-shell { display:grid; grid-template-columns:230px minmax(0,1fr); gap:30px;
+  max-width:1560px; margin:0 auto; padding:26px 40px 0; }
+@media (max-width:1024px) { .r-shell { grid-template-columns:minmax(0,1fr); padding:20px 16px 0; } .r-arch { display:none; } }
+.r-arch .arch-item { display:flex; gap:10px; align-items:baseline; padding:9px 4px;
+  border-top:1px solid var(--line-soft); text-decoration:none; }
+.r-arch .arch-item:first-of-type { border-top:0; }
+.r-arch .arch-day { font-size:20px; font-weight:800; color:var(--ink-2); font-variant-numeric:tabular-nums; }
+.r-arch .arch-t { font-size:12.5px; color:var(--ink-3); line-height:1.5; }
+.r-arch .arch-item.cur .arch-day { color:var(--accent); }
+.r-mast { text-align:left; border-bottom:1px solid var(--line); padding-bottom:18px; margin-bottom:6px; }
+.r-mast .r-kicker { font-size:13px; color:var(--ink-4); letter-spacing:2px; }
+.r-mast h1 { margin:6px 0 10px; font-size:44px; font-weight:850; letter-spacing:-.02em; }
+.r-mast h1 .r-accent { color:var(--accent); }
+.r-mast .r-date { font-size:14px; color:var(--ink-3); }
+.r-stats { display:flex; gap:26px; align-items:center; padding:14px 2px; font-size:14px; color:var(--ink-3); }
+.r-stats b { font-size:20px; color:var(--ink); font-variant-numeric:tabular-nums; margin-right:4px; }
+.r-stats .r-time { margin-left:auto; font-size:12.5px; color:var(--ink-4); }
+.r-sec-label { display:flex; align-items:center; gap:10px; margin:26px 0 14px; }
+.r-sec-label::before { content:""; width:22px; height:3px; background:var(--accent); border-radius:2px; }
+.r-sec-label h2 { margin:0; font-size:17px; font-weight:700; }
+.r-headline { background:var(--surface); border:1px solid var(--line); border-radius:14px;
+  padding:22px 26px; box-shadow:var(--shadow-card); }
+.r-headline .r-hl-meta { display:flex; gap:8px; align-items:center; flex-wrap:wrap;
+  font-size:12.5px; color:var(--ink-4); margin-bottom:10px; }
+.r-headline h3 { margin:0 0 10px; font-size:22px; font-weight:700; line-height:1.45; }
+.r-headline h3 a { color:var(--ink); text-decoration:none; }
+.r-headline h3 a:hover { color:var(--accent); }
+.r-headline p { margin:0 0 12px; font-size:15px; line-height:1.75; color:var(--ink-3); }
+.r-points { display:flex; flex-direction:column; gap:10px; }
+.r-point { display:flex; gap:14px; background:var(--surface); border:1px solid var(--line);
+  border-radius:12px; padding:14px 18px; box-shadow:var(--shadow-card); align-items:flex-start; }
+.r-point .r-no { font-size:20px; font-weight:850; color:var(--accent); font-variant-numeric:tabular-nums; }
+.r-point h4 { margin:0 0 6px; font-size:15.5px; font-weight:650; line-height:1.5; }
+.r-point h4 a { color:var(--ink); text-decoration:none; }
+.r-point h4 a:hover { color:var(--accent); }
+.r-point p { margin:0; font-size:13.5px; color:var(--ink-3); line-height:1.65; }
+.r-point .r-pmeta { font-size:12px; color:var(--ink-4); margin-top:6px; }
+.r-board { display:flex; flex-direction:column; gap:18px; }
+.r-topic-sec h3 { margin:0 0 10px; font-size:15px; font-weight:700; display:flex; gap:8px; align-items:center; }
+.r-topic-sec h3 .cnt { font-size:12px; color:var(--ink-4); font-weight:500; }
+.r-item { display:flex; gap:12px; padding:11px 2px; border-top:1px solid var(--line-soft); align-items:baseline; }
+.r-item .r-t { font-size:12.5px; color:var(--ink-4); font-variant-numeric:tabular-nums;
+  flex-shrink:0; width:44px; }
+.r-item .r-b { min-width:0; }
+.r-item .r-b h4 { margin:0 0 4px; font-size:14.5px; font-weight:600; line-height:1.5; }
+.r-item .r-b h4 a { color:var(--ink); text-decoration:none; }
+.r-item .r-b h4 a:hover { color:var(--accent); }
+.r-item .r-b p { margin:0; font-size:13px; color:var(--ink-3); line-height:1.6;
+  display:-webkit-box; -webkit-line-clamp:2; -webkit-box-orient:vertical; overflow:hidden; }
+.r-item .r-b .r-s { font-size:12px; color:var(--ink-4); margin-top:3px; }
+</style>
+</head>
+<body><div class="shell"><aside class="sidebar" aria-label="主导航"><div class="wordmark"><a href="../index.html"><span class="wm-icon">📰</span>IT 资讯速览</a></div><nav><div class="navsec">内容</div><a class="sidelink" href="../index.html" data-v="all"><span class="sicon"><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><line x1="8" y1="6" x2="21" y2="6"/><line x1="8" y1="12" x2="21" y2="12"/><line x1="8" y1="18" x2="21" y2="18"/><line x1="3" y1="6" x2="3.01" y2="6"/><line x1="3" y1="12" x2="3.01" y2="12"/><line x1="3" y1="18" x2="3.01" y2="18"/></svg></span><span class="slabel">全部资讯</span><span class="scount">450</span></a><a class="sidelink" href="../index.html#v=featured" data-v="featured"><span class="sicon"><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2"/></svg></span><span class="slabel">精选</span><span class="scount">63</span></a><div class="navsec">日报</div><a class="sidelink" href="../archive.html"><span class="sicon"><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><rect x="3" y="4" width="18" height="18" rx="2"/><line x1="16" y1="2" x2="16" y2="6"/><line x1="8" y1="2" x2="8" y2="6"/><line x1="3" y1="10" x2="21" y2="10"/></svg></span><span class="slabel">日期归档 · 日/周/月/年</span><span class="scount">47 天</span></a><div class="navsec">学习</div><a class="sidelink" href="../learn/ebs-shortcodes.html"><span class="sicon"><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><line x1="8" y1="6" x2="21" y2="6"/><line x1="8" y1="12" x2="21" y2="12"/><line x1="8" y1="18" x2="21" y2="18"/><line x1="3" y1="6" x2="3.01" y2="6"/><line x1="3" y1="12" x2="3.01" y2="12"/><line x1="3" y1="18" x2="3.01" y2="18"/></svg></span><span class="slabel">EBS 短码速查</span></a><a class="sidelink" href="../learn/ebs-finance.html"><span class="sicon"><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><line x1="8" y1="6" x2="21" y2="6"/><line x1="8" y1="12" x2="21" y2="12"/><line x1="8" y1="18" x2="21" y2="18"/><line x1="3" y1="6" x2="3.01" y2="6"/><line x1="3" y1="12" x2="3.01" y2="12"/><line x1="3" y1="18" x2="3.01" y2="18"/></svg></span><span class="slabel">EBS 财务管理</span></a><a class="sidelink" href="../learn/ebs-shortcuts.html"><span class="sicon"><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><line x1="8" y1="6" x2="21" y2="6"/><line x1="8" y1="12" x2="21" y2="12"/><line x1="8" y1="18" x2="21" y2="18"/><line x1="3" y1="6" x2="3.01" y2="6"/><line x1="3" y1="12" x2="3.01" y2="12"/><line x1="3" y1="18" x2="3.01" y2="18"/></svg></span><span class="slabel">EBS 快捷键</span></a><a class="sidelink" href="../learn/ebs-inventory-types.html"><span class="sicon"><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><line x1="8" y1="6" x2="21" y2="6"/><line x1="8" y1="12" x2="21" y2="12"/><line x1="8" y1="18" x2="21" y2="18"/><line x1="3" y1="6" x2="3.01" y2="6"/><line x1="3" y1="12" x2="3.01" y2="12"/><line x1="3" y1="18" x2="3.01" y2="18"/></svg></span><span class="slabel">EBS 库存交易类型</span></a><a class="sidelink" href="../learn/copilot-notebooks-tips.html"><span class="sicon"><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="7" height="7"/><rect x="14" y="3" width="7" height="7"/><rect x="14" y="14" width="7" height="7"/><rect x="3" y="14" width="7" height="7"/></svg></span><span class="slabel">Copilot Notebooks 技巧</span></a><a class="sidelink" href="../learn/words.html"><span class="sicon"><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2"/></svg></span><span class="slabel">背单词</span></a><a class="sidelink" href="../learn/tips.html"><span class="sicon"><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><rect x="3" y="4" width="18" height="18" rx="2"/><line x1="16" y1="2" x2="16" y2="6"/><line x1="8" y1="2" x2="8" y2="6"/><line x1="3" y1="10" x2="21" y2="10"/></svg></span><span class="slabel">每日技巧</span></a><a class="sidelink" href="../learn/kb-demo.html"><span class="sicon"><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="7" height="7"/><rect x="14" y="3" width="7" height="7"/><rect x="14" y="14" width="7" height="7"/><rect x="3" y="14" width="7" height="7"/></svg></span><span class="slabel">知识库 Demo</span></a><a class="sidelink" href="../learn/sql.html"><span class="sicon"><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="4" width="16" height="16" rx="2"/><rect x="9" y="9" width="6" height="6"/><line x1="9" y1="1" x2="9" y2="4"/><line x1="15" y1="1" x2="15" y2="4"/><line x1="9" y1="20" x2="9" y2="23"/><line x1="15" y1="20" x2="15" y2="23"/><line x1="20" y1="9" x2="23" y2="9"/><line x1="20" y1="14" x2="23" y2="14"/><line x1="1" y1="9" x2="4" y2="9"/><line x1="1" y1="14" x2="4" y2="14"/></svg></span><span class="slabel">SQL 小课</span></a><a class="sidelink" href="../learn/reading.html"><span class="sicon"><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="23 6 13.5 15.5 8.5 10.5 1 18"/><polyline points="17 6 23 6 23 12"/></svg></span><span class="slabel">每日精读</span></a><a class="sidelink" href="../learn/itil.html"><span class="sicon"><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg></span><span class="slabel">ITIL 4</span></a><a class="sidelink" href="../learn/powerbi.html"><span class="sicon"><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="7" height="7"/><rect x="14" y="3" width="7" height="7"/><rect x="14" y="14" width="7" height="7"/><rect x="3" y="14" width="7" height="7"/></svg></span><span class="slabel">Power BI</span></a><div class="navsec">用途</div><a class="sidelink" href="../index.html#p=今日需判断" data-p="今日需判断"><span class="sicon"><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2"/></svg></span><span class="slabel">今日需判断</span><span class="scount">189</span></a><a class="sidelink" href="../index.html#p=近期需计划" data-p="近期需计划"><span class="sicon"><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><rect x="3" y="4" width="18" height="18" rx="2"/><line x1="16" y1="2" x2="16" y2="6"/><line x1="8" y1="2" x2="8" y2="6"/><line x1="3" y1="10" x2="21" y2="10"/></svg></span><span class="slabel">近期需计划</span><span class="scount">104</span></a><a class="sidelink" href="../index.html#p=本周学一项" data-p="本周学一项"><span class="sicon"><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><line x1="8" y1="6" x2="21" y2="6"/><line x1="8" y1="12" x2="21" y2="12"/><line x1="8" y1="18" x2="21" y2="18"/><line x1="3" y1="6" x2="3.01" y2="6"/><line x1="3" y1="12" x2="3.01" y2="12"/><line x1="3" y1="18" x2="3.01" y2="18"/></svg></span><span class="slabel">本周学一项</span><span class="scount">45</span></a><a class="sidelink" href="../index.html#p=项目参考" data-p="项目参考"><span class="sicon"><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="7" height="7"/><rect x="14" y="3" width="7" height="7"/><rect x="14" y="14" width="7" height="7"/><rect x="3" y="14" width="7" height="7"/></svg></span><span class="slabel">项目参考</span><span class="scount">38</span></a><a class="sidelink" href="../index.html#p=行业视野" data-p="行业视野"><span class="sicon"><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="23 6 13.5 15.5 8.5 10.5 1 18"/><polyline points="17 6 23 6 23 12"/></svg></span><span class="slabel">行业视野</span><span class="scount">74</span></a><div class="navsec">主题</div><a class="sidelink" href="../index.html#t=安全与运维" data-t="安全与运维"><span class="sicon"><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg></span><span class="slabel">安全与运维</span><span class="scount">221</span></a><a class="sidelink" href="../index.html#t=Microsoft 365" data-t="Microsoft 365"><span class="sicon"><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="7" height="7"/><rect x="14" y="3" width="7" height="7"/><rect x="14" y="14" width="7" height="7"/><rect x="3" y="14" width="7" height="7"/></svg></span><span class="slabel">Microsoft 365</span><span class="scount">123</span></a><a class="sidelink" href="../index.html#t=AI应用" data-t="AI应用"><span class="sicon"><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="4" width="16" height="16" rx="2"/><rect x="9" y="9" width="6" height="6"/><line x1="9" y1="1" x2="9" y2="4"/><line x1="15" y1="1" x2="15" y2="4"/><line x1="9" y1="20" x2="9" y2="23"/><line x1="15" y1="20" x2="15" y2="23"/><line x1="20" y1="9" x2="23" y2="9"/><line x1="20" y1="14" x2="23" y2="14"/><line x1="1" y1="9" x2="4" y2="9"/><line x1="1" y1="14" x2="4" y2="14"/></svg></span><span class="slabel">AI应用</span><span class="scount">53</span></a><a class="sidelink" href="../index.html#t=行业动态" data-t="行业动态"><span class="sicon"><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="23 6 13.5 15.5 8.5 10.5 1 18"/><polyline points="17 6 23 6 23 12"/></svg></span><span class="slabel">行业动态</span><span class="scount">53</span></a></nav></aside><div class="main"><div class="d-shell" id="d-body"><div class="d-side-l"><div class="d-sticky"><div class="d-card"><h4>来源</h4><div class="krow"><span class="k">媒体</span><span class="v">admin365</span></div><div class="krow"><span class="k">域名</span><span class="v">admin365.blog</span></div><div class="krow"><span class="k">类型</span><span class="v">媒体报道</span></div><div class="krow"><span class="k">发布时间</span><span class="v">2026-11-29</span></div><div class="krow"><span class="k">收录时间</span><span class="v">11-30 08:39</span></div></div><div class="d-card"><h4>本文目录</h4><nav class="d-toc"><a href="#d-body">正文</a><a href="#d-why">推荐理由</a><a href="#d-related">相关新闻</a></nav></div></div></div><div class="d-center"><div class="d-topbar"><a class="d-back" href="../index.html">← 返回全部资讯</a><a class="d-open" href="https://admin365.blog/2026/11/29/windows-11-december-2026-update-9-changes-for-admins-new-search-run-dialog/" target="_blank" rel="noopener">打开原文 ↗</a></div><h1 class="d-title">Windows 11 十二月更新 KB5132057 预览：重建搜索与新版运行对话框，2026 年 12 月 8 日推送</h1><p class="d-sub">官方依据：微软 Release Preview 通道 KB5132057（2026 年 11 月 19 日刷新至 26300.10075/26200.10075），经 Admin365 2026 年 11 月 29 日整理｜适用产品及版本：…</p><div class="d-meta"><span>admin365</span><span>·</span><span>媒体报道</span><span class="ttag" style="color:#b3402a;background:#b3402a1a">安全与运维</span><span class="ptag" style="color:#b7791f;background:#b7791f1a">近期需计划</span><span style="margin-left:auto">收录 11-30 08:39</span></div><div class="tabs" role="tablist"><button class="tab active" data-tab="zh" role="tab">中文</button><button class="tab" data-tab="en" role="tab">原文</button></div><div class="tabpane active" id="pane-zh"><p class="body-label">正文 · <b>AI 翻译</b></p><div class="tbody"><p>2026 年最后一次 Windows 11 更新正在成形，也是变化较明显的一次。微软已在 Release Preview 通道以 KB5132057 预览重建的 Windows 搜索、现代版运行对话框、更快的资源管理器搜索与一批无障碍变化，预计随 2026 年 12 月 8 日补丁星期二安全更新正式推送。</p><p>发布节奏：KB5132057 覆盖 Windows 11 26H2 与 25H2 的构建 26300.10066 与 26200.10066，是首个携带 12 月安全更新计划功能的 Release Preview 构建；11 月 19 日又推出刷新构建 26300.10075 与 26200.10075。微软以分阶段推送这些功能，不同设备到达时间不一，测试时应注意：在试点设备上看到某项功能，不代表同一更新环内的每台设备都有。微软表示，由于假期期间运营减少，2026 年 12 月下半月没有非安全预览更新，常规月度服务（含可选预览）2027 年 1 月恢复。另有一项前置条件：26H2 设备须先装 2026 年 9 月 22 日或之后发布的 Windows 更新（如 KB5124010），才能接收 12 月累积更新，须检查 WSUS、Windows Update for Business 或 Intune 更新环中掉队的设备。</p><p>主要变化：第一，重建的 Windows 搜索，基于 WinUI 3 构建。应用、文件、设置与 Web 结果合并为一个带分类筛选的单列表；拼写错误与同义词的处理更好；可直接在搜索框内执行受支持的设置操作，如输入“把音量设为 80%”或“更大的鼠标指针”即可应用，无需打开设置应用；可呈现已连接安卓手机的内容（iPhone 暂不支持）；部分查询会在搜索窗口内返回 Web 预览。Windows Central 报道称该功能使用小型机器学习模型而非生成式 AI，Copilot 集成计划在后续版本中加入。管理员须注意：Insider 构建中的该体验仅支持英文，须先在试点设备上确认语言支持；Web 结果与 Phone Link 最可能在受管环境中引发疑问，须复核现有的搜索与 Web 内容策略。</p><p>第二，现代版运行对话框（Win+R），Fluent 风格 redesign，体积更大，显示最近命令列表，并随输入推荐应用。默认关闭，须在设置 → 高级中打开“运行对话框”开关。由于是自选开启，告诉用户按 Win+R 输入命令的帮助台脚本与文档可继续照常使用，只有打开开关的用户才会看到新界面。</p><p>第三，Pointer Indicator，低视力无障碍辅助功能，让鼠标指针在屏幕上更容易找到，开启位置为设置 → 辅助功能 → 鼠标指针与触控 → Pointer Indicator，快捷键为 Win+Ctrl+Shift+X，默认关闭。</p><p>第四，Windows Hello 亮度提升：光线较暗的房间中人脸登录可能因摄像头进光不足而失败，该变化会在面部识别期间临时提高屏幕亮度。已设置面部识别后，可在设置 → 账户 → 登录选项 → 面部识别（Windows Hello）中找到“面部识别期间自动调整屏幕亮度”。仅对已使用 Windows Hello 人脸登录的设备有效，若 Windows Hello for Business 推广中出现弱光下登录失败，可将其列入排查清单。</p><p>第五，Xbox 模式快捷设置，为手柄导航设计的布局，可从游戏任务视图的导航栏进入，在 Xbox 模式下按 Win+A 打开。对多数受管商用设备无关，仅在管理手持或游戏级设备、或有此类硬件的教育环境时才相关。</p><p>第六，设置中的账户权益页面：以原生页面列出与登录的微软账户绑定的权益与服务，此前是链接到网页。仅使用工作或学校账户登录的设备变化不大，主要与个人微软账户场景相关。</p><p>第七，资源管理器“此电脑”搜索更快：该页面现与主页使用同一 Windows 搜索索引器，结果应更快、更一致。但由于结果依赖 Windows 搜索索引，索引被禁用、受策略限制或范围受限的设备，在“此电脑”上返回的结果可能比之前少，须检查自定义的索引策略。</p><p>第八，无障碍快捷键更易关闭：粘滞键、筛选键与切换键可能因误触（如连按五次 Shift）而开启，出现时的通知提示现提供关闭该功能的选项，仍可在设置 → 辅助功能 → 键盘 → 通知首选项中管理。该小变化有望减少一类常见的帮助台来电：用户键盘“失灵”其实是快捷键被误开启。</p><p>第九，实时字幕音频来源选择：实时字幕现可为系统音频、麦克风音频或两者生成字幕，由用户选择，适用于希望同时为自己的发言与听到的内容生成字幕的会议场景。此外，KB5132057 还为放大镜增加了带反馈中心直链的帮助菜单，并扩大了讲述人的语言支持。</p><p>部署前测试清单：Windows 搜索——语言、Web 结果、Phone Link、内联操作，变化最大，最可能引发疑问；搜索索引——在已自定义索引策略下检查“此电脑”的资源管理器结果；运行对话框——在测试设备上确认自选开关的行为，确认帮助台流程不受影响；Windows Hello——在人脸登录设备上验证亮度选项；无障碍——Pointer Indicator、键盘快捷键提示、实时字幕，更新面向用户的无障碍指引；更新就绪情况——26H2 设备须为 2026 年 9 月 22 日或之后的构建。另须注意：已查阅的报道均未提及新搜索、新运行对话框或 Pointer Indicator 的专用组策略或 Intune 设置，在默认存在控制措施之前，须在 12 月构建上检查 ADMX 模板与设置目录，并在试点设备上确认行为。</p></div></div><div class="tabpane" id="pane-en"><p class="body-label">原文</p><div class="tbody"><p>The last Windows 11 update of 2026 is shaping up to be one of the more visible ones. Microsoft has previewed a rebuilt Windows Search, a modern Run dialog, faster File Explorer search on This PC, and a batch of accessibility changes. Everything below is currently in the Release Preview channel as KB5132057 and is expected to reach production with the December 8 Patch Tuesday release.</p><p>KB5132057 covers builds 26300.10066 and 26200.10066 for Windows 11 versions 26H2 and 25H2. It was the first Release Preview build to carry the features that Microsoft plans to ship with the December 2026 security update. A refreshed preview, builds 26300.10075 and 26200.10075, followed on November 19.</p><p>Microsoft delivers these features as a gradual rollout. Features reach devices in phases, so two identical machines on the same build can behave differently for a while. Plan your testing around that: seeing a feature on your pilot device does not guarantee it is present on every device in the ring.</p><p>Microsoft has said there will be no December 2026 non-security preview update in the second half of the month because of reduced operations over the holidays. Normal monthly servicing, including optional previews, resumes in January 2027. The features in this article are expected to arrive through the December 8 security release, so that is the date that matters for your change calendar.</p><p>Devices on 26H2 need a Windows update released on or after September 22, 2026 (for example KB5124010) installed before they can take the December cumulative update. Check your WSUS, Windows Update for Business, or Intune update rings for devices that have fallen behind.</p><p>Redesigned Windows Search: This is the headline change. Windows Search has been rebuilt on WinUI 3, Microsoft&#x27;s modern UI framework. Microsoft&#x27;s own early testing points to noticeable gains in responsiveness and memory use, which matters on lower-spec fleet hardware where the old search flyout could feel sluggish.</p><p>- Single-list results. Apps, files, settings, and web results appear in one streamlined list with category filters, instead of the older split layout.
+- Better typo and synonym handling. Misspelled queries return the right result more often.
+- Inline actions. You can change supported settings straight from the search box. Typing something like &quot;set volume to 80%&quot; or &quot;bigger mouse pointer&quot; applies the change without opening the Settings app. Pointer size, volume, Bluetooth, and brightness are among the supported settings.
+- Phone Link integration. Search can surface content from a linked Android phone. iPhone is not supported yet.
+- Richer web results. Certain queries return web previews inside the search window.</p><p>Windows Central reports that the feature uses a small machine learning model rather than generative AI, and that optional Copilot integration is planned for a later release.</p><p>Admin considerations: Insider builds of this experience were English-only. Confirm language support on your own pilot devices before assuming a global fleet will see it. Web results and Phone Link are the two parts most likely to raise questions in a managed environment. Review your existing search and web-content policies and check whether they still behave as you expect after the update.</p><p>Modern Run dialog: The classic Run dialog (Win+R) gets a Fluent-style redesign. It is larger, shows a list of recent commands, and suggests apps as you type. For admins who live in Run, this is a change you will notice on every machine.</p><p>It is off by default. To try it, open Settings, go to the Advanced section, and turn on the Run dialog toggle. Because the new dialog is opt-in, helpdesk scripts and documentation that tell users to press Win+R and type a command will keep working unchanged. Only users who enable the toggle will see the new layout.</p><p>Pointer Indicator: Pointer Indicator is a low-vision accessibility aid that makes the mouse pointer easier to find on screen. It is available in this release. Where to enable: Settings &gt; Accessibility &gt; Mouse pointer and touch &gt; Pointer indicator. Keyboard shortcut: Win + Ctrl + Shift + X. Default state: Off until the user turns it on.</p><p>Windows Hello brightness boost: In dim rooms, face sign-in can fail because the camera does not get enough light. With this change, Windows temporarily raises the screen brightness during facial recognition so the sensor has more light to work with. The option appears after facial recognition has been set up. Go to Settings &gt; Accounts &gt; Sign-in options &gt; Facial recognition (Windows Hello) and look for &quot;Automatically adjust screen brightness during face recognition&quot;. This only helps devices that already use Windows Hello Face. If you have been seeing face sign-in failures in low light on your Windows Hello for Business rollout, add this to your list of things to try with affected users.</p><p>Xbox mode Quick Settings: Xbox mode now has a Quick Settings layout built for controller navigation. It is reachable from the navigation bar in Gaming Task View, and Win+A opens it while in Xbox mode. Microsoft describes it as beginning to roll out, so availability will be gradual. For most managed business fleets this will be irrelevant. It matters if you manage handheld or gaming-class devices, or an education environment with such hardware.</p><p>Account benefits in Settings: Settings now includes a native page that lists the benefits and services tied to the signed-in Microsoft account. Previously this linked out to a web page. On devices signed in with a work or school account only, expect little change. It is mainly relevant to personal Microsoft account scenarios.</p><p>Faster File Explorer search on This PC: The This PC page in File Explorer now uses the same Windows search indexer as the Home page. The practical result should be faster and more consistent results, since both locations draw from the same index instead of behaving differently. Because results now depend on the Windows search index, any device where indexing is disabled, restricted by policy, or scoped to a limited set of locations may return fewer results on This PC than before. Check your indexing policies if you have customized them.</p><p>Easier shutoff for accessibility shortcuts: Sticky Keys, Filter Keys, and Toggle Keys can switch on by accident, for example by pressing Shift five times. The notification prompt that appears when this happens now includes an option to turn the feature off. You can still manage these prompts under Settings &gt; Accessibility &gt; Keyboard &gt; Notification preferences. This is a small change, but it should cut down on a familiar helpdesk call: a user whose keyboard &quot;stopped working properly&quot; because a shortcut turned itself on.</p><p>Live Captions audio source selection: Live Captions can now caption system audio, microphone audio, or both, and you choose which. Earlier behavior was less flexible. The change is useful for meetings where you want to caption your own speech as well as what you hear.</p><p>KB5132057 also adds a help menu to Magnifier, with a direct link to Feedback Hub, and widens Narrator language support.</p><p>What to test before you deploy: Windows Search - Language, web results, Phone Link, inline actions; Search indexing - File Explorer results on This PC with your indexing policies; Run dialog - Opt-in toggle behavior on a test device; Windows Hello - Brightness option on face sign-in devices; Accessibility - Pointer Indicator, keyboard shortcut prompts, Live Captions; Update readiness - 26H2 devices on a build from September 22, 2026 or later.</p><p>None of the coverage reviewed for this article describes dedicated Group Policy or Intune settings for the new Search, the new Run dialog, or Pointer Indicator. Before you assume a control exists, check the ADMX templates and the Settings catalog on a December build, and confirm the behavior on a pilot device.</p><p>Key facts: Update: KB5132057, builds 26300.10066 / 26200.10066, refreshed to 26300.10075 / 26200.10075. Applies to: Windows 11 versions 26H2 and 25H2. Expected release: December 8, 2026 (Patch Tuesday). Rollout: Gradual, so availability varies by device. Next optional preview: None in December; servicing resumes January 2027. Opt-in features: Modern Run dialog and Pointer Indicator are off until enabled. Shortcuts: Pointer Indicator is Win + Ctrl + Shift + X; Xbox mode Quick Settings is Win + A. Prerequisite: 26H2 devices need the update released on or after September 22, 2026 (for example KB5124010).</p></div></div><div class="d-tags"><span class="d-tag">#安全与运维</span><span class="d-tag">#媒体报道</span></div><div class="d-srcline">来源：admin365 · admin365.blog</div><section class="d-sec" id="d-why"><h3>推荐理由</h3><div class="d-abstract">与终端更新管理与变更窗口安排工作有关：12 月更新既是 2026 年最后一次累积更新，又带来搜索入口这类用户每天都会碰到的可见变化。值得带走的做法是：把功能验证放进补丁测试环——先确认搜索索引策略与 Web 结果在受管设备上的表现，再放行，而不是只核对版本号。适用条件：管理 Windows 11 26H2 或 25H2 设备的组织参考，尤其已启用 Windows Hello 人脸登录或自定义搜索索引策略的环境。</div></section><section class="d-sec" id="d-related"><h3>相关新闻</h3><div class="rel-grid"><div class="rel"><div class="r-meta">thehackernews · 11-30 08:39 · <span style="color:#b3402a;font-weight:600">安全与运维</span></div><h4 class="r-title"><a href="../items/751eb8bb27.html">Cacti 零日漏洞 4HTTP2ROOT 已遭在野利用：未登录四次请求即可远程执行代码</a></h4></div><div class="rel"><div class="r-meta">securityonline · 11-30 08:39 · <span style="color:#b3402a;font-weight:600">安全与运维</span></div><h4 class="r-title"><a href="../items/bc08d5c7b0.html">Mitel OpenScape 4000 三处严重缺陷：两处评分 10.0 且无需登录，修复版 V11 R2.14 已发布</a></h4></div><div class="rel"><div class="r-meta">ongoingideas · 11-29 12:30 · <span style="color:#b3402a;font-weight:600">安全与运维</span></div><h4 class="r-title"><a href="../items/c7c00381a3.html">GeoServer 两处缺陷列入 CISA 在野利用清单：整改期限为 2026 年 11 月 30 日，未打补丁的服务器已遭探测</a></h4></div><div class="rel"><div class="r-meta">thehackernews · 11-29 08:39 · <span style="color:#b3402a;font-weight:600">安全与运维</span></div><h4 class="r-title"><a href="../items/5a3ace318d.html">Q-Dir 与 DesktopOK 官方下载被植入 Python 远控木马：已确认 5 个版本安装包遭篡改</a></h4></div></div></section></div><div class="d-side-r"><div class="d-sticky"><div class="d-card why-card"><h4>推荐理由</h4><p class="why-full">与终端更新管理与变更窗口安排工作有关：12 月更新既是 2026 年最后一次累积更新，又带来搜索入口这类用户每天都会碰到的可见变化。值得带走的做法是：把功能验证放进补丁测试环——先确认搜索索引策略与 Web 结果在受管设备上的表现，再放行，而不是只核对版本号。适用条件：管理 Windows 11 26H2 或 25H2 设备的组织参考，尤其已启用 Windows Hello 人脸登录或自定义搜索索引策略的环境。</p></div><div class="d-card"><h4>主题</h4><div><span class="ttag" style="color:#b3402a;background:#b3402a1a">安全与运维</span></div></div><div class="d-card"><h4>标签</h4><div class="d-tags" style="margin:0"><span class=d-tag>#安全与运维</span><span class=d-tag>#媒体报道</span></div></div></div></div></div><footer class="pagefoot">正文由 AI 翻译整理，仅供学习参考，关键操作请核对原文。<br><a href="https://admin365.blog/2026/11/29/windows-11-december-2026-update-9-changes-for-admins-new-search-run-dialog/" target="_blank" rel="noopener">打开原文 ↗</a></footer></div></div>
+<script>
+document.querySelectorAll('.tab').forEach(t => {
+  t.addEventListener('click', () => {
+    document.querySelectorAll('.tab').forEach(x => x.classList.remove('active'));
+    document.querySelectorAll('.tabpane').forEach(x => x.classList.remove('active'));
+    t.classList.add('active');
+    document.getElementById('pane-' + t.dataset.tab).classList.add('active');
+  });
+});
+</script>
+</body></html>
