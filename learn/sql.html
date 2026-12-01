@@ -134,6 +134,12 @@ a { color:var(--accent); }
 <li>查询：SELECT user_name, end_date, valid_until FROM (SELECT user_name, end_date, NVL(end_date, SYSDATE) AS valid_until FROM fnd_user ORDER BY user_name) WHERE ROWNUM &lt;= 10;</li>
 <li>练习：去掉 NVL，只查 user_name 和 end_date 再跑一次，对比两次结果里 end_date 为空的那几行长什么样，贴结果或截图</li>
 </ul>
+<h3>第 12 课（2026-12-01）· ROWNUM 取前 N 行</h3>
+<ul>
+<li>知识点：ROWNUM 是 Oracle 给每行结果编的临时行号，从 1 开始；WHERE ROWNUM &lt;= N 只取前 N 行，但它是在排序前编号的，所以想取&quot;最新的前 5 条&quot;必须先在内层排好序，外层再用 ROWNUM 过滤</li>
+<li>查询：SELECT notification_id, subject, begin_date FROM (SELECT notification_id, subject, begin_date FROM wf_notifications WHERE recipient_role = &#x27;FND_USER:&#x27; || USER ORDER BY begin_date DESC) WHERE ROWNUM &lt;= 5;</li>
+<li>练习：把 5 换成 10 再跑一次，对比两次返回的行数；再试着把内层的 ORDER BY begin_date DESC 删掉跑一次，看看前 5 条的顺序还稳不稳，贴结果或截图</li>
+</ul>
 <div class="tip">页面由学习材料自动生成，随课程更新同步。</div>
 </div>
 </body>
