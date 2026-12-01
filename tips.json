@@ -2,6 +2,42 @@
  "generated_from": "daily-teams-tips-briefing/briefs",
  "items": [
   {
+   "date": "2026-12-01",
+   "idx": 3,
+   "title": "SharePoint：文档库用\"筛选 + 分组\"，几百个文件也能秒定位",
+   "tag": "SharePoint",
+   "topic": "文档库用\"筛选 + 分组\"，几百个文件也能秒定位",
+   "category": "Microsoft 365",
+   "module": "文件协作（OneDrive / SharePoint）",
+   "guid": "06eb5c7f23c6874e6378cba4d6aa947c",
+   "link": "https://simonhu668.github.io/it-news/learn/tips.html#tips-2026-12-01",
+   "html": "<p><b>SharePoint：文档库用&quot;筛选 + 分组&quot;，几百个文件也能秒定位</b></p><ol>\n<li>打开文档库，点列标题旁的漏斗图标，按修改人、日期或类型筛选。</li>\n<li>点列标题选&quot;分组依据&quot;（如按&quot;修改者&quot;分组），同类文件自动收进一组。</li>\n<li>筛选和分组可以叠加使用，找上周某人改过的文件一步到位。</li>\n</ol>\n<p><b>Filter and group a SharePoint library to find files fast</b></p>\n<ol>\n<li>Open the library, click the funnel icon next to a column header, and filter by person, date, or type.</li>\n<li>Choose &quot;Group by&quot; on a column header (e.g. group by &quot;Modified By&quot;) to collapse similar files into groups.</li>\n<li>Filters and grouping stack — finding a file someone changed last week takes seconds.</li>\n</ol>"
+  },
+  {
+   "date": "2026-12-01",
+   "idx": 2,
+   "title": "Excel：Ctrl+Alt+V 选择性粘贴，只粘数值不带公式",
+   "tag": "Excel",
+   "topic": "Ctrl+Alt+V 选择性粘贴，只粘数值不带公式",
+   "category": "Office 365",
+   "module": "Excel",
+   "guid": "de69a167381276ad1e0387e880807605",
+   "link": "https://simonhu668.github.io/it-news/learn/tips.html#tips-2026-12-01",
+   "html": "<p><b>Excel：Ctrl+Alt+V 选择性粘贴，只粘数值不带公式</b></p><ol>\n<li>复制带公式的单元格后，选中目标位置，按 Ctrl+Alt+V 打开&quot;选择性粘贴&quot;。</li>\n<li>选&quot;数值&quot;，点确定——粘过去的是算好的结果，不再跟着原公式变。</li>\n<li>同一个窗口还能只粘&quot;格式&quot;或&quot;列宽&quot;，复制表格样式时很省事。</li>\n</ol>\n<p><b>Paste values only with Ctrl+Alt+V in Excel</b></p>\n<ol>\n<li>Copy cells with formulas, click the destination, then press Ctrl+Alt+V to open Paste Special.</li>\n<li>Choose &quot;Values&quot; and click OK — you paste the calculated results, not the formulas behind them.</li>\n<li>The same window can paste only &quot;Formats&quot; or &quot;Column widths&quot; — useful when copying a table&#x27;s look.</li>\n</ol>"
+  },
+  {
+   "date": "2026-12-01",
+   "idx": 1,
+   "title": "Oracle EBS：查询条件用 `!=` 排除某个值，找\"不是它\"的记录",
+   "tag": "Oracle EBS",
+   "topic": "查询条件用 `!=` 排除某个值，找\"不是它\"的记录",
+   "category": "Oracle EBS",
+   "module": "查询与筛选",
+   "guid": "52436d14d00461b75730139345796a64",
+   "link": "https://simonhu668.github.io/it-news/learn/tips.html#tips-2026-12-01",
+   "html": "<p><b>Oracle EBS：查询条件用 `!=` 排除某个值，找&quot;不是它&quot;的记录</b></p><ol>\n<li>按 F11 进入查询模式，在要筛选的字段里输入 <span class=\"code\">!=已完成</span>（或 <span class=\"code\">&lt;&gt;已完成</span>），再按 Ctrl+F11 执行。</li>\n<li>结果只保留状态不是&quot;已完成&quot;的记录，适合查&quot;还没处理完&quot;的单据。</li>\n<li>也可以和其他条件组合，比如状态 <span class=\"code\">!=已关闭</span> + 日期 <span class=\"code\">&gt;=01-DEC-2026</span>。</li>\n</ol>\n<p><b>Find records that are NOT a certain value in Oracle EBS</b></p>\n<ol>\n<li>Press F11 to enter query mode, type <span class=\"code\">!=Completed</span> (or <span class=\"code\">&lt;&gt;Completed</span>) in the field, then press Ctrl+F11.</li>\n<li>Only records whose status is not &quot;Completed&quot; are returned — handy for finding unfinished documents.</li>\n<li>Combine it with other conditions, e.g. status <span class=\"code\">!=Closed</span> and date <span class=\"code\">&gt;=01-DEC-2026</span>.</li>\n</ol>"
+  },
+  {
    "date": "2026-11-30",
    "idx": 3,
    "title": "Teams：聊天里插入 Loop 组件，多人同时编辑不用传文件",
