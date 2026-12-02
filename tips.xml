@@ -1,5 +1,38 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<rss version="2.0"><channel><title>ECN 每日小技巧</title><link>https://simonhu668.github.io/it-news/learn/tips.html</link><description>每天 1–3 条中英双语办公提效技巧，一条一帖供 Power Automate 自动发布到 Teams。</description><item><title>SharePoint：文档库用"筛选 + 分组"，几百个文件也能秒定位</title><link>https://simonhu668.github.io/it-news/learn/tips.html#tips-2026-12-01</link><guid isPermaLink="false">06eb5c7f23c6874e6378cba4d6aa947c</guid><pubDate>Tue, 01 Dec 2026 01:10:00 GMT</pubDate><category>Microsoft 365</category><category>文件协作（OneDrive / SharePoint）</category><description><![CDATA[<p><b>SharePoint：文档库用&quot;筛选 + 分组&quot;，几百个文件也能秒定位</b></p><ol>
+<rss version="2.0"><channel><title>ECN 每日小技巧</title><link>https://simonhu668.github.io/it-news/learn/tips.html</link><description>每天 1–3 条中英双语办公提效技巧，一条一帖供 Power Automate 自动发布到 Teams。</description><item><title>Teams：频道文件点"在 SharePoint 中打开"，用完整功能管理</title><link>https://simonhu668.github.io/it-news/learn/tips.html#tips-2026-12-02</link><guid isPermaLink="false">1f3885dcc8d1ab03e1f41de0d1890556</guid><pubDate>Wed, 02 Dec 2026 01:10:00 GMT</pubDate><category>Microsoft 365</category><category>文件协作（OneDrive / SharePoint）</category><description><![CDATA[<p><b>Teams：频道文件点&quot;在 SharePoint 中打开&quot;，用完整功能管理</b></p><ol>
+<li>在频道顶部的&quot;文件&quot;标签页里，只能做简单的查看和上传；点工具栏上的&quot;在 SharePoint 中打开&quot;。</li>
+<li>跳转到 SharePoint 文档库后，就能用版本历史、权限设置、签出等完整功能。</li>
+<li>两边是同一个文件库，在 SharePoint 里改完，回到 Teams 频道立刻就能看到。</li>
+</ol>
+<p><b>Open channel files in SharePoint from Teams for full file tools</b></p>
+<ol>
+<li>The Files tab in a channel only offers basic viewing and uploading — click &quot;Open in SharePoint&quot; in the toolbar.</li>
+<li>In the SharePoint library you get the full set of tools: version history, permissions, check-out, and more.</li>
+<li>Both views point to the same library, so changes made in SharePoint show up in Teams right away.</li>
+</ol>]]></description></item>
+<item><title>Outlook：按住 Ctrl 点选多封邮件，一次批量处理</title><link>https://simonhu668.github.io/it-news/learn/tips.html#tips-2026-12-02</link><guid isPermaLink="false">49aba8b939b3f0e78ca199675b512ad7</guid><pubDate>Wed, 02 Dec 2026 01:05:00 GMT</pubDate><category>Office 365</category><category>Outlook</category><description><![CDATA[<p><b>Outlook：按住 Ctrl 点选多封邮件，一次批量处理</b></p><ol>
+<li>在收件箱里按住 Ctrl 键，再逐个点要处理的邮件，可以同时选中多封不连续的邮件。</li>
+<li>选中后直接按 Delete 批量删除，或右键选&quot;移动&quot;、&quot;标为已读&quot;等，一次处理完。</li>
+<li>连续的多封邮件更简单：点第一封，按住 Shift 点最后一封，中间的全部选中。</li>
+</ol>
+<p><b>Select several emails at once in Outlook with Ctrl</b></p>
+<ol>
+<li>In your inbox, hold down Ctrl and click each email you want — you can select multiple emails that aren&#x27;t next to each other.</li>
+<li>Then press Delete to remove them all at once, or right-click to move or mark them as read in one go.</li>
+<li>For a run of consecutive emails, click the first one, hold Shift, and click the last — everything in between is selected.</li>
+</ol>]]></description></item>
+<item><title>Oracle EBS：查不到单据先看左上角的职责，是不是选错了</title><link>https://simonhu668.github.io/it-news/learn/tips.html#tips-2026-12-02</link><guid isPermaLink="false">b0831ee9a107d3fd958ab164c757ee9c</guid><pubDate>Wed, 02 Dec 2026 01:00:00 GMT</pubDate><category>Oracle EBS</category><category>导航与帮助</category><description><![CDATA[<p><b>Oracle EBS：查不到单据先看左上角的职责，是不是选错了</b></p><ol>
+<li>EBS 里能看到哪些单据，取决于当前用的职责——职责选错，查出来的就是空的。</li>
+<li>查不到记录时，先看窗口左上角的职责名称，确认是不是平时用的那个。</li>
+<li>选错了不用退出重登：File（文件）&gt; Switch Responsibility（切换职责），选对职责后重新打开表单再查。</li>
+</ol>
+<p><b>Can&#x27;t find a document in Oracle EBS? Check your responsibility first</b></p>
+<ol>
+<li>What you can see in EBS depends on your current responsibility — pick the wrong one and your query comes back empty.</li>
+<li>If no records are found, look at the responsibility name at the top left of the window and confirm it is the one you normally use.</li>
+<li>No need to log out: go to File &gt; Switch Responsibility, pick the right one, then reopen the form and search again.</li>
+</ol>]]></description></item>
+<item><title>SharePoint：文档库用"筛选 + 分组"，几百个文件也能秒定位</title><link>https://simonhu668.github.io/it-news/learn/tips.html#tips-2026-12-01</link><guid isPermaLink="false">06eb5c7f23c6874e6378cba4d6aa947c</guid><pubDate>Tue, 01 Dec 2026 01:10:00 GMT</pubDate><category>Microsoft 365</category><category>文件协作（OneDrive / SharePoint）</category><description><![CDATA[<p><b>SharePoint：文档库用&quot;筛选 + 分组&quot;，几百个文件也能秒定位</b></p><ol>
 <li>打开文档库，点列标题旁的漏斗图标，按修改人、日期或类型筛选。</li>
 <li>点列标题选&quot;分组依据&quot;（如按&quot;修改者&quot;分组），同类文件自动收进一组。</li>
 <li>筛选和分组可以叠加使用，找上周某人改过的文件一步到位。</li>

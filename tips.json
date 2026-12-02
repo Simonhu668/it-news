@@ -2,6 +2,42 @@
  "generated_from": "daily-teams-tips-briefing/briefs",
  "items": [
   {
+   "date": "2026-12-02",
+   "idx": 3,
+   "title": "Teams：频道文件点\"在 SharePoint 中打开\"，用完整功能管理",
+   "tag": "Teams",
+   "topic": "频道文件点\"在 SharePoint 中打开\"，用完整功能管理",
+   "category": "Microsoft 365",
+   "module": "文件协作（OneDrive / SharePoint）",
+   "guid": "1f3885dcc8d1ab03e1f41de0d1890556",
+   "link": "https://simonhu668.github.io/it-news/learn/tips.html#tips-2026-12-02",
+   "html": "<p><b>Teams：频道文件点&quot;在 SharePoint 中打开&quot;，用完整功能管理</b></p><ol>\n<li>在频道顶部的&quot;文件&quot;标签页里，只能做简单的查看和上传；点工具栏上的&quot;在 SharePoint 中打开&quot;。</li>\n<li>跳转到 SharePoint 文档库后，就能用版本历史、权限设置、签出等完整功能。</li>\n<li>两边是同一个文件库，在 SharePoint 里改完，回到 Teams 频道立刻就能看到。</li>\n</ol>\n<p><b>Open channel files in SharePoint from Teams for full file tools</b></p>\n<ol>\n<li>The Files tab in a channel only offers basic viewing and uploading — click &quot;Open in SharePoint&quot; in the toolbar.</li>\n<li>In the SharePoint library you get the full set of tools: version history, permissions, check-out, and more.</li>\n<li>Both views point to the same library, so changes made in SharePoint show up in Teams right away.</li>\n</ol>"
+  },
+  {
+   "date": "2026-12-02",
+   "idx": 2,
+   "title": "Outlook：按住 Ctrl 点选多封邮件，一次批量处理",
+   "tag": "Outlook",
+   "topic": "按住 Ctrl 点选多封邮件，一次批量处理",
+   "category": "Office 365",
+   "module": "Outlook",
+   "guid": "49aba8b939b3f0e78ca199675b512ad7",
+   "link": "https://simonhu668.github.io/it-news/learn/tips.html#tips-2026-12-02",
+   "html": "<p><b>Outlook：按住 Ctrl 点选多封邮件，一次批量处理</b></p><ol>\n<li>在收件箱里按住 Ctrl 键，再逐个点要处理的邮件，可以同时选中多封不连续的邮件。</li>\n<li>选中后直接按 Delete 批量删除，或右键选&quot;移动&quot;、&quot;标为已读&quot;等，一次处理完。</li>\n<li>连续的多封邮件更简单：点第一封，按住 Shift 点最后一封，中间的全部选中。</li>\n</ol>\n<p><b>Select several emails at once in Outlook with Ctrl</b></p>\n<ol>\n<li>In your inbox, hold down Ctrl and click each email you want — you can select multiple emails that aren&#x27;t next to each other.</li>\n<li>Then press Delete to remove them all at once, or right-click to move or mark them as read in one go.</li>\n<li>For a run of consecutive emails, click the first one, hold Shift, and click the last — everything in between is selected.</li>\n</ol>"
+  },
+  {
+   "date": "2026-12-02",
+   "idx": 1,
+   "title": "Oracle EBS：查不到单据先看左上角的职责，是不是选错了",
+   "tag": "Oracle EBS",
+   "topic": "查不到单据先看左上角的职责，是不是选错了",
+   "category": "Oracle EBS",
+   "module": "导航与帮助",
+   "guid": "b0831ee9a107d3fd958ab164c757ee9c",
+   "link": "https://simonhu668.github.io/it-news/learn/tips.html#tips-2026-12-02",
+   "html": "<p><b>Oracle EBS：查不到单据先看左上角的职责，是不是选错了</b></p><ol>\n<li>EBS 里能看到哪些单据，取决于当前用的职责——职责选错，查出来的就是空的。</li>\n<li>查不到记录时，先看窗口左上角的职责名称，确认是不是平时用的那个。</li>\n<li>选错了不用退出重登：File（文件）&gt; Switch Responsibility（切换职责），选对职责后重新打开表单再查。</li>\n</ol>\n<p><b>Can&#x27;t find a document in Oracle EBS? Check your responsibility first</b></p>\n<ol>\n<li>What you can see in EBS depends on your current responsibility — pick the wrong one and your query comes back empty.</li>\n<li>If no records are found, look at the responsibility name at the top left of the window and confirm it is the one you normally use.</li>\n<li>No need to log out: go to File &gt; Switch Responsibility, pick the right one, then reopen the form and search again.</li>\n</ol>"
+  },
+  {
    "date": "2026-12-01",
    "idx": 3,
    "title": "SharePoint：文档库用\"筛选 + 分组\"，几百个文件也能秒定位",
