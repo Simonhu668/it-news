@@ -2,6 +2,42 @@
  "generated_from": "daily-teams-tips-briefing/briefs",
  "items": [
   {
+   "date": "2026-12-03",
+   "idx": 3,
+   "title": "Windows：Win+Ctrl+D 新建虚拟桌面，工作和开会分开摆",
+   "tag": "Windows",
+   "topic": "Win+Ctrl+D 新建虚拟桌面，工作和开会分开摆",
+   "category": "Windows",
+   "module": "窗口与桌面管理",
+   "guid": "90f487737f74c69a2f36c01e769b54ce",
+   "link": "https://simonhu668.github.io/it-news/learn/tips.html#tips-2026-12-03",
+   "html": "<p><b>Windows：Win+Ctrl+D 新建虚拟桌面，工作和开会分开摆</b></p><p>窗口太多挤在一个桌面？开两个桌面：一个放正在做的表，一个放会议和聊天。</p>\n<ol>\n<li>按 <b>Win+Ctrl+D</b>，新建一个虚拟桌面；</li>\n<li>按 <b>Win+Ctrl+← / →</b>，在桌面之间切换；</li>\n<li>不用的桌面按 <b>Win+Ctrl+F4</b> 关闭，上面开着的窗口会先回到当前桌面，不会丢。</li>\n</ol>\n<p><b>English — Windows: Use virtual desktops to separate work and meetings</b></p>\n<ol>\n<li>Press <b>Win+Ctrl+D</b> to create a new virtual desktop;</li>\n<li>Switch between desktops with <b>Win+Ctrl+Left / Right arrow</b>;</li>\n<li>Close a desktop with <b>Win+Ctrl+F4</b> — its windows move to the current desktop, nothing is lost.</li>\n</ol>"
+  },
+  {
+   "date": "2026-12-03",
+   "idx": 2,
+   "title": "Excel：Ctrl+Space 一键选中整列，Shift+Space 选中整行",
+   "tag": "Excel",
+   "topic": "Ctrl+Space 一键选中整列，Shift+Space 选中整行",
+   "category": "Office 365",
+   "module": "Excel",
+   "guid": "21f69e62485379e2c4df2201f42f6a26",
+   "link": "https://simonhu668.github.io/it-news/learn/tips.html#tips-2026-12-03",
+   "html": "<p><b>Excel：Ctrl+Space 一键选中整列，Shift+Space 选中整行</b></p><p>想给整列改格式、整行标颜色，不用鼠标一路拖到底。</p>\n<ol>\n<li>点一下目标单元格；</li>\n<li>按 <b>Ctrl+Space</b>，选中这一整列；按 <b>Shift+Space</b>，选中这一整行；</li>\n<li>直接改字体、颜色或列宽，整列/整行一起生效。</li>\n</ol>\n<p><b>English — Excel: Select a whole column or row in one keystroke</b></p>\n<ol>\n<li>Click any cell in the column or row;</li>\n<li>Press <b>Ctrl+Space</b> to select the whole column, or <b>Shift+Space</b> for the whole row;</li>\n<li>Format away — font, colour or width applies to the entire selection.</li>\n</ol>"
+  },
+  {
+   "date": "2026-12-03",
+   "idx": 1,
+   "title": "Oracle EBS：审批前先问清楚，别急着点批准",
+   "tag": "Oracle EBS",
+   "topic": "审批前先问清楚，别急着点批准",
+   "category": "Oracle EBS",
+   "module": "审批与通知",
+   "guid": "a11ee0ad2424762da0c3d3535b8e64e1",
+   "link": "https://simonhu668.github.io/it-news/learn/tips.html#tips-2026-12-03",
+   "html": "<p><b>Oracle EBS：审批前先问清楚，别急着点批准</b></p><p>收到审批通知，单据信息看不明白时，先向申请人要补充说明，再做决定。</p>\n<ol>\n<li>打开通知（Worklist），点开要审批的那条；</li>\n<li>别直接点 Approve，先点 <b>Request More Information</b>；</li>\n<li>在弹出的框里写清楚你想问什么（比如&quot;请附上报价单&quot;），点发送；</li>\n<li>等申请人回复补充后，通知会回到你的待办里，再批也不迟。</li>\n</ol>\n<p><b>English — EBS: Ask for more information before approving</b></p>\n<ol>\n<li>Open the notification in your Worklist;</li>\n<li>Instead of Approve, click <b>Request More Information</b>;</li>\n<li>Type your question (e.g. &quot;Please attach the quotation&quot;) and send;</li>\n<li>The notification returns to your list once the requester replies — then approve or reject.</li>\n</ol>"
+  },
+  {
    "date": "2026-12-02",
    "idx": 3,
    "title": "Teams：频道文件点\"在 SharePoint 中打开\"，用完整功能管理",
