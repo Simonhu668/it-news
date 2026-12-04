@@ -2,6 +2,42 @@
  "generated_from": "daily-teams-tips-briefing/briefs",
  "items": [
   {
+   "date": "2026-12-04",
+   "idx": 3,
+   "title": "Teams：频道里 @team 一次通知全体成员",
+   "tag": "Teams",
+   "topic": "频道里 @team 一次通知全体成员",
+   "category": "Microsoft 365",
+   "module": "Teams 协作",
+   "guid": "22f430eae1f7f388aed6f7fbc82c4d8a",
+   "link": "https://simonhu668.github.io/it-news/learn/tips.html#tips-2026-12-04",
+   "html": "<p><b>Teams：频道里 @team 一次通知全体成员</b></p><p>频道里有事要全员知道，不用一个个 @，@team 就能提醒频道里的所有成员。</p>\n<ol>\n<li>在频道消息框里输入 @team，从弹出的列表中选择&quot;团队&quot;。</li>\n<li>写好消息内容后按 Enter 发送。</li>\n<li>所有成员都会收到提醒；只想通知某个子群时，改用 @加具体人名。</li>\n</ol>\n<p><b>English: Teams — Mention @team to notify everyone in the channel</b><br>When something concerns the whole channel, type @team instead of mentioning people one by one.</p>\n<ol>\n<li>In the channel message box, type @team and pick &quot;Team&quot; from the list.</li>\n<li>Write your message and press Enter to send.</li>\n<li>Every member gets notified. To reach only a few people, @ them by name instead.</li>\n</ol>"
+  },
+  {
+   "date": "2026-12-04",
+   "idx": 2,
+   "title": "Outlook：Ctrl+Shift+A 一键新建约会",
+   "tag": "Outlook",
+   "topic": "Ctrl+Shift+A 一键新建约会",
+   "category": "Office 365",
+   "module": "Outlook",
+   "guid": "ec7beca0ee15dca05d7aefac03ea5388",
+   "link": "https://simonhu668.github.io/it-news/learn/tips.html#tips-2026-12-04",
+   "html": "<p><b>Outlook：Ctrl+Shift+A 一键新建约会</b></p><p>不用先切到日历再点新建，在邮件界面按一组快捷键就能直接弹出新建约会窗口。</p>\n<ol>\n<li>在 Outlook 任意界面按 Ctrl+Shift+A。</li>\n<li>填好标题、开始/结束时间，点&quot;邀请与会者&quot;可直接加人。</li>\n<li>点&quot;发送&quot;发出邀请；只给自己留提醒就点&quot;保存并关闭&quot;。</li>\n</ol>\n<p><b>English: Outlook — Create a new appointment with Ctrl+Shift+A</b><br>No need to switch to Calendar first. From anywhere in Outlook, this shortcut opens a new appointment window.</p>\n<ol>\n<li>Press Ctrl+Shift+A anywhere in Outlook.</li>\n<li>Fill in the title and start/end time; click &quot;Invite Attendees&quot; to add people.</li>\n<li>Click &quot;Send&quot; to send the invite, or &quot;Save &amp; Close&quot; to keep it as a personal reminder.</li>\n</ol>"
+  },
+  {
+   "date": "2026-12-04",
+   "idx": 1,
+   "title": "Oracle EBS：数字字段直接输纯数字，不用敲逗号",
+   "tag": "Oracle EBS",
+   "topic": "数字字段直接输纯数字，不用敲逗号",
+   "category": "Oracle EBS",
+   "module": "导航与帮助",
+   "guid": "eec853e1564a00c77b1bace9d428e4fa",
+   "link": "https://simonhu668.github.io/it-news/learn/tips.html#tips-2026-12-04",
+   "html": "<p><b>Oracle EBS：数字字段直接输纯数字，不用敲逗号</b></p><p>在金额、数量这类数字字段里输 1000 就好，不用敲成 1,000——系统会自动按格式显示，敲逗号反而可能报错。</p>\n<ol>\n<li>光标点进数字字段，直接输入纯数字，如 1000 或 2500.5。</li>\n<li>按 Tab 移到下一个字段，系统会自动按千分位格式显示。</li>\n<li>如果输了逗号后字段报错，删掉逗号重新输入即可。</li>\n</ol>\n<p><b>English: Oracle EBS — Type plain numbers, no commas</b><br>In number fields (amounts, quantities), just type 1000 — no need for 1,000. The system formats it automatically, and a comma may cause an error.</p>\n<ol>\n<li>Click into the number field and type plain digits, e.g. 1000 or 2500.5.</li>\n<li>Press Tab to move on — the system will display it with thousand separators.</li>\n<li>If a comma triggers an error, delete it and retype the number.</li>\n</ol>"
+  },
+  {
    "date": "2026-12-03",
    "idx": 3,
    "title": "Windows：Win+Ctrl+D 新建虚拟桌面，工作和开会分开摆",
