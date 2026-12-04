@@ -140,6 +140,12 @@ a { color:var(--accent); }
 <li>查询：SELECT notification_id, subject, begin_date FROM (SELECT notification_id, subject, begin_date FROM wf_notifications WHERE recipient_role = &#x27;FND_USER:&#x27; || USER ORDER BY begin_date DESC) WHERE ROWNUM &lt;= 5;</li>
 <li>练习：把 5 换成 10 再跑一次，对比两次返回的行数；再试着把内层的 ORDER BY begin_date DESC 删掉跑一次，看看前 5 条的顺序还稳不稳，贴结果或截图</li>
 </ul>
+<h3>第 13 课（2026-12-04）· LEFT JOIN 左连接</h3>
+<ul>
+<li>知识点：LEFT JOIN 是 JOIN 的&quot;留人版&quot;——左表的所有行都保留，对不上的右表字段填 NULL；想找&quot;没有对应记录的行&quot;（比如没分配职责的账号）就靠它，配上 WHERE 右表键 IS NULL</li>
+<li>查询：SELECT u.user_name, u.description FROM fnd_user u LEFT JOIN fnd_user_resp_groups g ON u.user_id = g.user_id WHERE g.user_id IS NULL AND u.end_date IS NULL ORDER BY u.user_name;</li>
+<li>练习：数一数返回几行，再跑一条 SELECT COUNT(*) FROM fnd_user WHERE end_date IS NULL; 对比有效账号总数，想一想这些没职责的账号该不该留着，贴结果或截图</li>
+</ul>
 <div class="tip">页面由学习材料自动生成，随课程更新同步。</div>
 </div>
 </body>
