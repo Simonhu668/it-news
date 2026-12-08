@@ -146,6 +146,12 @@ a { color:var(--accent); }
 <li>查询：SELECT u.user_name, u.description FROM fnd_user u LEFT JOIN fnd_user_resp_groups g ON u.user_id = g.user_id WHERE g.user_id IS NULL AND u.end_date IS NULL ORDER BY u.user_name;</li>
 <li>练习：数一数返回几行，再跑一条 SELECT COUNT(*) FROM fnd_user WHERE end_date IS NULL; 对比有效账号总数，想一想这些没职责的账号该不该留着，贴结果或截图</li>
 </ul>
+<h3>第 14 课（2026-12-08）· MAX / MIN 取最大最小值</h3>
+<ul>
+<li>知识点：MAX 和 MIN 是聚合函数——MAX 取一组值里最大的，MIN 取最小的，对日期用就是&quot;最近一次 / 最早一次&quot;；不用 GROUP BY 时整张表就是一组，只返回一行结果</li>
+<li>查询：SELECT MAX(creation_date) AS latest_patch_date, MIN(creation_date) AS earliest_patch_date FROM ad_applied_patches;</li>
+<li>练习：把结果和第 0 课的&quot;最近 5 个补丁&quot;查询对照一下，最晚的那条日期能不能对上；再试着把 ad_applied_patches 换成 fnd_user，查最早和最晚创建的账号日期，贴结果或截图</li>
+</ul>
 <div class="tip">页面由学习材料自动生成，随课程更新同步。</div>
 </div>
 </body>
