@@ -1,5 +1,47 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<rss version="2.0"><channel><title>ECN 每日小技巧</title><link>https://simonhu668.github.io/it-news/learn/tips.html</link><description>每天 1–3 条中英双语办公提效技巧，一条一帖供 Power Automate 自动发布到 Teams。</description><item><title>Teams：在顶部搜索框输入 / 命令，快速直达常用操作</title><link>https://simonhu668.github.io/it-news/learn/tips.html#tips-2026-12-08</link><guid isPermaLink="false">1e16ccc24a46f81a2de910deaf16e411</guid><pubDate>Tue, 08 Dec 2026 01:10:00 GMT</pubDate><category>Microsoft 365</category><category>Teams 协作</category><description><![CDATA[<p><b>Teams：在顶部搜索框输入 / 命令，快速直达常用操作</b></p><p>找未读消息、给同事打电话，还要点好几下菜单？在搜索框里输一个斜杠命令就行。</p>
+<rss version="2.0"><channel><title>ECN 每日小技巧</title><link>https://simonhu668.github.io/it-news/learn/tips.html</link><description>每天 1–3 条中英双语办公提效技巧，一条一帖供 Power Automate 自动发布到 Teams。</description><item><title>Excel：左上角名称框输入地址，一秒跳到任意单元格</title><link>https://simonhu668.github.io/it-news/learn/tips.html#tips-2026-12-09</link><guid isPermaLink="false">c00a175dfa8fa38c727cc1330c76658d</guid><pubDate>Wed, 09 Dec 2026 01:10:00 GMT</pubDate><category>Office 365</category><category>Excel</category><description><![CDATA[<p><b>Excel：左上角名称框输入地址，一秒跳到任意单元格</b></p><p>几千行的大表，找 Z1000 那一行，鼠标滚半天？在名称框里直接输入地址就能跳过去。</p>
+<ol>
+<li>看 Excel 左上角、公式栏左边的名称框（平时显示当前单元格地址，如 A1）。</li>
+<li>点一下名称框，输入想去的单元格地址，比如 Z1000，按 Enter，立即跳过去。</li>
+<li>输入一个区域，比如 A1:D500，按 Enter 还能一次选中整个区域。</li>
+<li>名称框也可以输入已命名区域的名字，快速跳到那块数据。</li>
+</ol>
+<p>*English version — Type an address in the Name Box to jump to any cell in one second*</p>
+<ol>
+<li>Look at the Name Box at the top left, next to the formula bar (it normally shows the current cell, e.g. A1).</li>
+<li>Click it, type the address you want — e.g. Z1000 — and press Enter to jump straight there.</li>
+<li>Type a range instead, e.g. A1:D500, and press Enter to select that whole range at once.</li>
+<li>You can also type the name of a named range to jump straight to that block of data.</li>
+</ol>]]></description></item>
+<item><title>Outlook：收件箱顶部的"筛选"，一键只看未读或带附件的邮件</title><link>https://simonhu668.github.io/it-news/learn/tips.html#tips-2026-12-09</link><guid isPermaLink="false">8b1e79bcabc3ee01ad1177b88847704b</guid><pubDate>Wed, 09 Dec 2026 01:05:00 GMT</pubDate><category>Office 365</category><category>Outlook</category><description><![CDATA[<p><b>Outlook：收件箱顶部的&quot;筛选&quot;，一键只看未读或带附件的邮件</b></p><p>收件箱几百封邮件，想找未读的、带附件的，一个个翻太慢？点一下筛选就行。</p>
+<ol>
+<li>打开收件箱，点邮件列表上方的&quot;筛选&quot;（Filter）。</li>
+<li>想只看未读邮件，勾选&quot;未读&quot;（Unread）；想找带附件的，勾选&quot;有附件&quot;（Has attachments）。</li>
+<li>也可以勾选&quot;已标记&quot;（Flagged），只看你加过后续标志的邮件。</li>
+<li>选完列表立刻只显示符合条件的邮件；再点一次&quot;筛选&quot;→&quot;清除&quot;就恢复全部显示。</li>
+</ol>
+<p>*English version — Use the Filter button above your inbox to show only unread or attachment emails*</p>
+<ol>
+<li>Open your inbox and click &quot;Filter&quot; above the message list.</li>
+<li>To see only unread mail, tick &quot;Unread&quot;; to find emails with files attached, tick &quot;Has attachments&quot;.</li>
+<li>You can also tick &quot;Flagged&quot; to show only messages you marked for follow-up.</li>
+<li>The list updates instantly to matching emails only; click &quot;Filter&quot; → &quot;Clear&quot; to show everything again.</li>
+</ol>]]></description></item>
+<item><title>Oracle EBS：审批拿不准，先点"请求信息"问问同事</title><link>https://simonhu668.github.io/it-news/learn/tips.html#tips-2026-12-09</link><guid isPermaLink="false">f1c3f537ec26bea4b034baa5af5592d3</guid><pubDate>Wed, 09 Dec 2026 01:00:00 GMT</pubDate><category>Oracle EBS</category><category>报表与请求</category><description><![CDATA[<p><b>Oracle EBS：审批拿不准，先点&quot;请求信息&quot;问问同事</b></p><p>审批通知点开就得马上批，不敢批又怕耽误事？先问问懂行的同事，自己还是审批人。</p>
+<ol>
+<li>打开审批通知，点通知详情里的&quot;请求信息&quot;（Request Information）。</li>
+<li>选一位同事，写一句想问的问题（比如&quot;这个价格跟合同对得上吗？&quot;）。</li>
+<li>对方收到后可以查看单据并回复你意见，答复会回到你这里。</li>
+<li>你拿到意见后再点 Approve 或 Reject——审批权还在你手里。注意别点&quot;转发&quot;（Forward），那个会把审批权整个转给对方。</li>
+</ol>
+<p>*English version — Not sure about an approval? Use &quot;Request Information&quot; to ask a colleague first*</p>
+<ol>
+<li>Open the approval notification and click &quot;Request Information&quot; in the notification details.</li>
+<li>Pick a colleague and add one question (e.g. &quot;Does this price match the contract?&quot;).</li>
+<li>They can view the document and reply — the answer comes back to you.</li>
+<li>Then click Approve or Reject yourself — the approval stays with you. Don&#x27;t use &quot;Forward&quot;: that transfers the approval to the other person.</li>
+</ol>]]></description></item>
+<item><title>Teams：在顶部搜索框输入 / 命令，快速直达常用操作</title><link>https://simonhu668.github.io/it-news/learn/tips.html#tips-2026-12-08</link><guid isPermaLink="false">1e16ccc24a46f81a2de910deaf16e411</guid><pubDate>Tue, 08 Dec 2026 01:10:00 GMT</pubDate><category>Microsoft 365</category><category>Teams 协作</category><description><![CDATA[<p><b>Teams：在顶部搜索框输入 / 命令，快速直达常用操作</b></p><p>找未读消息、给同事打电话，还要点好几下菜单？在搜索框里输一个斜杠命令就行。</p>
 <ol>
 <li>点顶部搜索框（或按 Ctrl+E），输入一个 /（斜杠）。</li>
 <li>输入命令，比如 /unread 查看所有未读消息，/call 后面跟人名直接拨打电话。</li>
