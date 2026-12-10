@@ -1,5 +1,47 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<rss version="2.0"><channel><title>ECN 每日小技巧</title><link>https://simonhu668.github.io/it-news/learn/tips.html</link><description>每天 1–3 条中英双语办公提效技巧，一条一帖供 Power Automate 自动发布到 Teams。</description><item><title>Excel：左上角名称框输入地址，一秒跳到任意单元格</title><link>https://simonhu668.github.io/it-news/learn/tips.html#tips-2026-12-09</link><guid isPermaLink="false">c00a175dfa8fa38c727cc1330c76658d</guid><pubDate>Wed, 09 Dec 2026 01:10:00 GMT</pubDate><category>Office 365</category><category>Excel</category><description><![CDATA[<p><b>Excel：左上角名称框输入地址，一秒跳到任意单元格</b></p><p>几千行的大表，找 Z1000 那一行，鼠标滚半天？在名称框里直接输入地址就能跳过去。</p>
+<rss version="2.0"><channel><title>ECN 每日小技巧</title><link>https://simonhu668.github.io/it-news/learn/tips.html</link><description>每天 1–3 条中英双语办公提效技巧，一条一帖供 Power Automate 自动发布到 Teams。</description><item><title>Teams：开会前设好"会议选项"，外人先进大厅等</title><link>https://simonhu668.github.io/it-news/learn/tips.html#tips-2026-12-10</link><guid isPermaLink="false">607346f6a08614db8cceec909eac1441</guid><pubDate>Thu, 10 Dec 2026 01:10:00 GMT</pubDate><category>Microsoft 365</category><category>Teams 协作</category><description><![CDATA[<p><b>Teams：开会前设好&quot;会议选项&quot;，外人先进大厅等</b></p><p>重要会议先定规矩，免得陌生人直接闯进来：</p>
+<ol>
+<li>新建会议邀请时，点&quot;会议选项&quot;（已建好的会：在日历里双击打开 → 会议选项）</li>
+<li>&quot;谁可以绕过大厅&quot;：选&quot;仅我邀请的人&quot;，没被邀请的先在大厅等</li>
+<li>&quot;谁可以发言/演示&quot;：选&quot;仅限我&quot;或&quot;特定人员&quot;，避免人人都能共享屏幕</li>
+<li>点&quot;保存&quot;，设置随邀请一起发给参会人</li>
+</ol>
+<p>*English: Teams — Set Meeting Options Before the Meeting Starts*</p>
+<ol>
+<li>When creating a meeting invite, click &quot;Meeting options&quot; (for an existing meeting, open it from your calendar first)</li>
+<li>Under &quot;Who can bypass the lobby&quot;, choose &quot;People I invite&quot; so uninvited guests wait in the lobby</li>
+<li>Under &quot;Who can present&quot;, choose &quot;Only me&quot; or specific people to stop anyone sharing their screen</li>
+<li>Click &quot;Save&quot; — the settings go out with the invite</li>
+</ol>]]></description></item>
+<item><title>Outlook：一组快捷键，回邮件不用点鼠标</title><link>https://simonhu668.github.io/it-news/learn/tips.html#tips-2026-12-10</link><guid isPermaLink="false">70193dbd88d0f96b3eae53055980e08a</guid><pubDate>Thu, 10 Dec 2026 01:05:00 GMT</pubDate><category>Office 365</category><category>Outlook</category><description><![CDATA[<p><b>Outlook：一组快捷键，回邮件不用点鼠标</b></p><p>打开或选中一封邮件后：</p>
+<ol>
+<li>Ctrl+R：回复发件人</li>
+<li>Ctrl+Shift+R：回复全部收件人</li>
+<li>Ctrl+F：转发给别人</li>
+<li>写好后按 Ctrl+Enter（或 Alt+S）直接发送</li>
+</ol>
+<p>*English: Outlook — Reply, Reply All and Forward Without the Mouse*</p>
+<ol>
+<li>With a message selected or open, press Ctrl+R to reply to the sender</li>
+<li>Press Ctrl+Shift+R to reply to everyone</li>
+<li>Press Ctrl+F to forward it to someone else</li>
+<li>When done, press Ctrl+Enter (or Alt+S) to send</li>
+</ol>]]></description></item>
+<item><title>Oracle EBS：在列表最后一行按 ↓，快速新增一条记录</title><link>https://simonhu668.github.io/it-news/learn/tips.html#tips-2026-12-10</link><guid isPermaLink="false">802f9bad0cddedb99c4e42e43427b931</guid><pubDate>Thu, 10 Dec 2026 01:00:00 GMT</pubDate><category>Oracle EBS</category><category>导航与帮助</category><description><![CDATA[<p><b>Oracle EBS：在列表最后一行按 ↓，快速新增一条记录</b></p><p>多行列表里填多条记录时，不用找&quot;新增&quot;按钮：</p>
+<ol>
+<li>把光标放在列表的最后一行</li>
+<li>按一下 ↓ 方向键，自动出现一条空白新记录</li>
+<li>直接填内容，填完按 Ctrl+S 保存</li>
+<li>需要连续新增时，填完一行再按 ↓，又是一条新行</li>
+</ol>
+<p>*English: Oracle EBS — Press ↓ on the Last Row to Add a New Record*</p>
+<ol>
+<li>In a multi-row list, place your cursor on the last row</li>
+<li>Press the ↓ arrow key — a blank new record appears</li>
+<li>Fill it in and press Ctrl+S to save</li>
+<li>Press ↓ again after each row to keep adding records</li>
+</ol>]]></description></item>
+<item><title>Excel：左上角名称框输入地址，一秒跳到任意单元格</title><link>https://simonhu668.github.io/it-news/learn/tips.html#tips-2026-12-09</link><guid isPermaLink="false">c00a175dfa8fa38c727cc1330c76658d</guid><pubDate>Wed, 09 Dec 2026 01:10:00 GMT</pubDate><category>Office 365</category><category>Excel</category><description><![CDATA[<p><b>Excel：左上角名称框输入地址，一秒跳到任意单元格</b></p><p>几千行的大表，找 Z1000 那一行，鼠标滚半天？在名称框里直接输入地址就能跳过去。</p>
 <ol>
 <li>看 Excel 左上角、公式栏左边的名称框（平时显示当前单元格地址，如 A1）。</li>
 <li>点一下名称框，输入想去的单元格地址，比如 Z1000，按 Enter，立即跳过去。</li>
