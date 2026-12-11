@@ -2,6 +2,42 @@
  "generated_from": "daily-teams-tips-briefing/briefs",
  "items": [
   {
+   "date": "2026-12-11",
+   "idx": 3,
+   "title": "Windows：按 Win+H 说话打字，长邮件不用敲键盘",
+   "tag": "Windows",
+   "topic": "按 Win+H 说话打字，长邮件不用敲键盘",
+   "category": "Windows",
+   "module": "快捷操作",
+   "guid": "64f3aa40c71f7e5b035bd0e8ede4a642",
+   "link": "https://simonhu668.github.io/it-news/learn/tips.html#tips-2026-12-11",
+   "html": "<p><b>Windows：按 Win+H 说话打字，长邮件不用敲键盘</b></p><p>打字慢、要写长段文字时，试试语音输入：</p>\n<ol>\n<li>把光标放到要输入文字的地方（邮件、Word、Teams 都可以）</li>\n<li>按 Win+H，屏幕上出现语音输入小窗</li>\n<li>直接说话，文字会实时变成字；说&quot;句号&quot;&quot;逗号&quot;会自动加标点</li>\n<li>说完按 Win+H 或点小窗关闭，再检查一遍错别字</li>\n</ol>\n<p>*English: Windows — Press Win+H and Dictate Instead of Typing*</p>\n<ol>\n<li>Click where you want the text to go (email, Word or Teams all work)</li>\n<li>Press Win+H — the voice typing panel appears</li>\n<li>Just speak; your words turn into text, and saying &quot;period&quot; or &quot;comma&quot; adds punctuation</li>\n<li>Press Win+H again to stop, then give the text a quick proofread</li>\n</ol>"
+  },
+  {
+   "date": "2026-12-11",
+   "idx": 2,
+   "title": "Excel：按住 Ctrl 选中多张工作表，一次改好所有表",
+   "tag": "Excel",
+   "topic": "按住 Ctrl 选中多张工作表，一次改好所有表",
+   "category": "Office 365",
+   "module": "Excel",
+   "guid": "09a6ca62ceeac1bbc006211e73cb82ad",
+   "link": "https://simonhu668.github.io/it-news/learn/tips.html#tips-2026-12-11",
+   "html": "<p><b>Excel：按住 Ctrl 选中多张工作表，一次改好所有表</b></p><p>每个月一张表、格式要统一时，不用逐张改：</p>\n<ol>\n<li>按住 Ctrl，依次点击底部要一起改的工作表标签（连续的表可先点第一张，再按住 Shift 点最后一张）</li>\n<li>在当前表里输入内容或改格式，其他选中的表会同步生效</li>\n<li>改完务必右键任意标签 →&quot;取消组合工作表&quot;，或单击一张未选中的表</li>\n<li>⚠️ 没取消组合就继续打字，会把内容写进所有选中的表，记得先解散</li>\n</ol>\n<p>*English: Excel — Select Multiple Sheets to Edit Them All at Once*</p>\n<ol>\n<li>Hold Ctrl and click each sheet tab you want to change together (or click the first tab, then Shift-click the last)</li>\n<li>Type or format on the current sheet — the same change applies to every selected sheet</li>\n<li>When done, right-click a tab and choose &quot;Ungroup Sheets&quot;, or click an unselected sheet</li>\n<li>⚠️ If you keep typing while sheets are grouped, your input goes into all of them — ungroup first</li>\n</ol>"
+  },
+  {
+   "date": "2026-12-11",
+   "idx": 1,
+   "title": "Oracle EBS：工作清单通知太多，用\"高级搜索\"只看你要找的那类",
+   "tag": "Oracle EBS",
+   "topic": "工作清单通知太多，用\"高级搜索\"只看你要找的那类",
+   "category": "Oracle EBS",
+   "module": "审批与通知",
+   "guid": "952c51d9e83251703d4b74a8f36801e1",
+   "link": "https://simonhu668.github.io/it-news/learn/tips.html#tips-2026-12-11",
+   "html": "<p><b>Oracle EBS：工作清单通知太多，用&quot;高级搜索&quot;只看你要找的那类</b></p><p>待批通知堆成山时，不用一条条翻：</p>\n<ol>\n<li>打开 EBS 首页的 Worklist（工作清单）</li>\n<li>点 Advanced Search（高级搜索）</li>\n<li>按类型、发件人或日期填上条件，点 Search（搜索）</li>\n<li>列表只剩下符合条件的通知，处理完点 Clear 清除条件恢复全部</li>\n</ol>\n<p>*English: Oracle EBS — Use Advanced Search in Your Worklist to Find Notifications Faster*</p>\n<ol>\n<li>Open the Worklist on the EBS home page</li>\n<li>Click &quot;Advanced Search&quot;</li>\n<li>Filter by type, sender or date, then click &quot;Search&quot;</li>\n<li>Only matching notifications remain; click &quot;Clear&quot; to show everything again</li>\n</ol>"
+  },
+  {
    "date": "2026-12-10",
    "idx": 3,
    "title": "Teams：开会前设好\"会议选项\"，外人先进大厅等",
