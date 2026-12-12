@@ -2,6 +2,42 @@
  "generated_from": "daily-teams-tips-briefing/briefs",
  "items": [
   {
+   "date": "2026-12-12",
+   "idx": 3,
+   "title": "SharePoint：给重要文件设\"提醒我\"，有人改动自动发邮件通知你",
+   "tag": "SharePoint",
+   "topic": "给重要文件设\"提醒我\"，有人改动自动发邮件通知你",
+   "category": "Microsoft 365",
+   "module": "文件协作（OneDrive / SharePoint）",
+   "guid": "c5cdf344d002efde2bd99acf59382382",
+   "link": "https://simonhu668.github.io/it-news/learn/tips.html#tips-2026-12-12",
+   "html": "<p><b>SharePoint：给重要文件设&quot;提醒我&quot;，有人改动自动发邮件通知你</b></p><p>不用天天打开文件看有没有更新：</p>\n<ol>\n<li>在 SharePoint 文档库里选中要盯的文件或文件夹</li>\n<li>点上方的 ···（更多操作）→&quot;提醒我&quot;（Alert me）</li>\n<li>选提醒方式：立即发送、每日汇总或每周汇总，再点&quot;确定&quot;</li>\n<li>之后文件被修改，你就会收到邮件；不需要了可在同一菜单里管理或删除提醒</li>\n</ol>\n<p>*English: SharePoint — Set an Alert on a File and Get Emailed When It Changes*</p>\n<ol>\n<li>In the SharePoint document library, select the file or folder you want to watch</li>\n<li>Click ··· (More actions) → &quot;Alert me&quot;</li>\n<li>Choose how often to be notified — immediately, daily summary or weekly summary — then click &quot;OK&quot;</li>\n<li>You&#x27;ll get an email whenever the file changes; manage or delete the alert from the same menu when you no longer need it</li>\n</ol>"
+  },
+  {
+   "date": "2026-12-12",
+   "idx": 2,
+   "title": "Outlook：按 Ctrl+Shift+I 一键跳回收件箱，不用在文件夹里翻",
+   "tag": "Outlook",
+   "topic": "按 Ctrl+Shift+I 一键跳回收件箱，不用在文件夹里翻",
+   "category": "Office 365",
+   "module": "Outlook",
+   "guid": "e090d19443266ea9f9cbfcaefc8daa1c",
+   "link": "https://simonhu668.github.io/it-news/learn/tips.html#tips-2026-12-12",
+   "html": "<p><b>Outlook：按 Ctrl+Shift+I 一键跳回收件箱，不用在文件夹里翻</b></p><p>文件夹太多、找不到收件箱时，用快捷键直达：</p>\n<ol>\n<li>在 Outlook 任意位置按 Ctrl+Shift+I，立刻跳回收件箱</li>\n<li>按 Ctrl+Shift+O 跳到发件箱，确认邮件有没有卡住没发出去</li>\n<li>在日历或联系人页面时，这两个快捷键同样管用</li>\n<li>记住 I 是 Inbox（收件箱）、O 是 Outbox（发件箱），很好记</li>\n</ol>\n<p>*English: Outlook — Press Ctrl+Shift+I to Jump Straight Back to Your Inbox*</p>\n<ol>\n<li>Press Ctrl+Shift+I anywhere in Outlook to jump straight to your Inbox</li>\n<li>Press Ctrl+Shift+O to jump to the Outbox and check nothing is stuck unsent</li>\n<li>Both shortcuts also work from the Calendar or People views</li>\n<li>Easy to remember: I for Inbox, O for Outbox</li>\n</ol>"
+  },
+  {
+   "date": "2026-12-12",
+   "idx": 1,
+   "title": "Oracle EBS：查询时用下划线 _ 代替一个字符，编号只差一位也能找",
+   "tag": "Oracle EBS",
+   "topic": "查询时用下划线 _ 代替一个字符，编号只差一位也能找",
+   "category": "Oracle EBS",
+   "module": "查询与筛选",
+   "guid": "5ab0bc95dd1482ccff1d0184e67d9533",
+   "link": "https://simonhu668.github.io/it-news/learn/tips.html#tips-2026-12-12",
+   "html": "<p><b>Oracle EBS：查询时用下划线 _ 代替一个字符，编号只差一位也能找</b></p><p>记得编号的大部分、只忘了中间一位时，不用猜：</p>\n<ol>\n<li>按 F11 进入查询模式，在编号字段输入已知部分，记不清的那一位用下划线 _ 代替（如 PO_2026）</li>\n<li>一个 _ 只代表一个字符；想代表任意多个字符时才用 %</li>\n<li>按 Ctrl+F11 执行查询，符合这个格式的记录都会列出来</li>\n<li>从结果里挑出你要的那条即可</li>\n</ol>\n<p>*English: Oracle EBS — Use _ in a Query to Stand In for Exactly One Character*</p>\n<ol>\n<li>Press F11 to enter query mode and type the part of the number you remember, using _ for the one character you forgot (e.g. PO_2026)</li>\n<li>One _ matches exactly one character; use % when you want to match any number of characters</li>\n<li>Press Ctrl+F11 to run the query — every record fitting that pattern is listed</li>\n<li>Pick the one you need from the results</li>\n</ol>"
+  },
+  {
    "date": "2026-12-11",
    "idx": 3,
    "title": "Windows：按 Win+H 说话打字，长邮件不用敲键盘",
