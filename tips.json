@@ -2,6 +2,42 @@
  "generated_from": "daily-teams-tips-briefing/briefs",
  "items": [
   {
+   "date": "2026-12-13",
+   "idx": 3,
+   "title": "Excel：按 Ctrl+A 一键选中整张数据表，不用拖鼠标拉到底",
+   "tag": "Excel",
+   "topic": "按 Ctrl+A 一键选中整张数据表，不用拖鼠标拉到底",
+   "category": "Office 365",
+   "module": "Excel",
+   "guid": "dd47d856a6ded2f2babe4eb9a490fde6",
+   "link": "https://simonhu668.github.io/it-news/learn/tips.html#tips-2026-12-13",
+   "html": "<p><b>Excel：按 Ctrl+A 一键选中整张数据表，不用拖鼠标拉到底</b></p><p>表格有几千行时，拖选又慢又容易漏：</p>\n<ol>\n<li>点数据表里的任意一个单元格</li>\n<li>按 Ctrl+A，整块连续数据会被一次选中</li>\n<li>再按一次 Ctrl+A，则选中整个工作表</li>\n<li>注意：中间有空行或空列时，第一次只会选中空行/空列之前的那块，复制前先看一眼选区范围</li>\n</ol>\n<p>*English: Excel — Press Ctrl+A to Select Your Whole Data Table in One Go*</p>\n<ol>\n<li>Click any cell inside your data table</li>\n<li>Press Ctrl+A to select the entire block of continuous data at once</li>\n<li>Press Ctrl+A again to select the whole worksheet</li>\n<li>Note: if there are blank rows or columns in between, the first press only selects the block before the gap — check the selection before copying</li>\n</ol>"
+  },
+  {
+   "date": "2026-12-13",
+   "idx": 2,
+   "title": "Teams：把重要消息置顶到聊天顶部，所有人一进来就能看到",
+   "tag": "Teams",
+   "topic": "把重要消息置顶到聊天顶部，所有人一进来就能看到",
+   "category": "Microsoft 365",
+   "module": "Teams 协作",
+   "guid": "551566d9443e7e035ea2a7bf1913bb03",
+   "link": "https://simonhu668.github.io/it-news/learn/tips.html#tips-2026-12-13",
+   "html": "<p><b>Teams：把重要消息置顶到聊天顶部，所有人一进来就能看到</b></p><p>截止时间、会议链接这类消息，置顶后不用往上翻：</p>\n<ol>\n<li>在一对一或群聊里，把鼠标停在要置顶的消息上</li>\n<li>点消息上方的 ···（更多选项）→&quot;为所有人置顶&quot;（Pin for everyone）</li>\n<li>消息会出现在聊天顶部，所有成员都能看到；一个聊天同时只能置顶一条，置顶新消息会替换旧的</li>\n<li>点顶部置顶条可跳回原消息；不需要了，点 ··· →&quot;为所有人取消置顶&quot;（Unpin for everyone）</li>\n</ol>\n<p>*English: Teams — Pin an Important Message to the Top of a Chat for Everyone*</p>\n<ol>\n<li>In a one-to-one or group chat, hover over the message you want to pin</li>\n<li>Click ··· (More options) above the message → &quot;Pin for everyone&quot;</li>\n<li>The message appears at the top of the chat for all members; only one message can be pinned at a time, so pinning a new one replaces the old</li>\n<li>Click the pinned bar to jump to the original message; when it&#x27;s no longer needed, choose ··· → &quot;Unpin for everyone&quot;</li>\n</ol>"
+  },
+  {
+   "date": "2026-12-13",
+   "idx": 1,
+   "title": "Oracle EBS：按 Shift+F5 把上一行同一字段的值复制下来，不用重敲",
+   "tag": "Oracle EBS",
+   "topic": "按 Shift+F5 把上一行同一字段的值复制下来，不用重敲",
+   "category": "Oracle EBS",
+   "module": "表单录入与维护",
+   "guid": "6af2e900cfd67963c98b7a1583666002",
+   "link": "https://simonhu668.github.io/it-news/learn/tips.html#tips-2026-12-13",
+   "html": "<p><b>Oracle EBS：按 Shift+F5 把上一行同一字段的值复制下来，不用重敲</b></p><p>录入多行、很多字段和上一行一样时，只复制需要的那个字段：</p>\n<ol>\n<li>新增一行后，把光标停在要复制的字段里</li>\n<li>按 Shift+F5，或点菜单 Edit → Duplicate → Field Above</li>\n<li>上一行同一字段的值会填进来，其他字段不受影响</li>\n<li>第一行上面没有记录，这个功能用不了；保存前记得检查复制过来的值</li>\n</ol>\n<p>*English: Oracle EBS — Press Shift+F5 to Copy a Field Value From the Row Above*</p>\n<ol>\n<li>After adding a new row, place your cursor in the field you want to copy</li>\n<li>Press Shift+F5, or choose Edit → Duplicate → Field Above</li>\n<li>The value from the same field in the row above is filled in; other fields are untouched</li>\n<li>It doesn&#x27;t work on the first row, as there&#x27;s no record above — and always check the copied value before saving</li>\n</ol>"
+  },
+  {
    "date": "2026-12-12",
    "idx": 3,
    "title": "SharePoint：给重要文件设\"提醒我\"，有人改动自动发邮件通知你",
