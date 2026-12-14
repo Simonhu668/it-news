@@ -1,5 +1,47 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<rss version="2.0"><channel><title>ECN 每日小技巧</title><link>https://simonhu668.github.io/it-news/learn/tips.html</link><description>每天 1–3 条中英双语办公提效技巧，一条一帖供 Power Automate 自动发布到 Teams。</description><item><title>Excel：按 Ctrl+A 一键选中整张数据表，不用拖鼠标拉到底</title><link>https://simonhu668.github.io/it-news/learn/tips.html#tips-2026-12-13</link><guid isPermaLink="false">dd47d856a6ded2f2babe4eb9a490fde6</guid><pubDate>Sun, 13 Dec 2026 01:10:00 GMT</pubDate><category>Office 365</category><category>Excel</category><description><![CDATA[<p><b>Excel：按 Ctrl+A 一键选中整张数据表，不用拖鼠标拉到底</b></p><p>表格有几千行时，拖选又慢又容易漏：</p>
+<rss version="2.0"><channel><title>ECN 每日小技巧</title><link>https://simonhu668.github.io/it-news/learn/tips.html</link><description>每天 1–3 条中英双语办公提效技巧，一条一帖供 Power Automate 自动发布到 Teams。</description><item><title>Windows：在文件夹里按 Ctrl+Shift+N，一键新建文件夹</title><link>https://simonhu668.github.io/it-news/learn/tips.html#tips-2026-12-14</link><guid isPermaLink="false">3cc46a31fa7a31e1827ed6fddf510ee5</guid><pubDate>Mon, 14 Dec 2026 01:10:00 GMT</pubDate><category>Windows</category><category>快捷操作</category><description><![CDATA[<p><b>Windows：在文件夹里按 Ctrl+Shift+N，一键新建文件夹</b></p><p>整理文件时不用右键找菜单：</p>
+<ol>
+<li>打开文件资源管理器，进入要放新文件夹的位置</li>
+<li>按 Ctrl+Shift+N，一个名为&quot;新建文件夹&quot;的文件夹立刻出现，名称处于可编辑状态</li>
+<li>直接输入你想要的名字，按 Enter 确认</li>
+<li>在桌面上同样有效；名字里不能用 \ / : * ? &quot; &lt; &gt; | 这些符号</li>
+</ol>
+<p>*English: Windows — Press Ctrl+Shift+N to Create a New Folder Instantly*</p>
+<ol>
+<li>Open File Explorer and go to where the new folder should be</li>
+<li>Press Ctrl+Shift+N; a folder named &quot;New folder&quot; appears with its name ready to edit</li>
+<li>Type the name you want and press Enter</li>
+<li>It works on the desktop too; avoid \ / : * ? &quot; &lt; &gt; | in folder names</li>
+</ol>]]></description></item>
+<item><title>Outlook：发邮件前按 Ctrl+K，先确认收件人没有选错人</title><link>https://simonhu668.github.io/it-news/learn/tips.html#tips-2026-12-14</link><guid isPermaLink="false">eda68b3660bcf67a6b55110b9c831899</guid><pubDate>Mon, 14 Dec 2026 01:05:00 GMT</pubDate><category>Office 365</category><category>Outlook</category><description><![CDATA[<p><b>Outlook：发邮件前按 Ctrl+K，先确认收件人没有选错人</b></p><p>同名同事多，敲几个字母自动补全很容易补错：</p>
+<ol>
+<li>在收件人栏输入姓名或邮箱的一部分</li>
+<li>按 Ctrl+K（检查姓名，Check Names），Outlook 会把能匹配的地址补全并加下划线</li>
+<li>如果有多个同名匹配，会弹出选择框，挑对部门和邮箱的那一个</li>
+<li>发送前再扫一眼收件人和抄送名单，确认无误再点发送</li>
+</ol>
+<p>*English: Outlook — Press Ctrl+K Before Sending to Make Sure You Picked the Right Person*</p>
+<ol>
+<li>Type part of a name or email address in the To field</li>
+<li>Press Ctrl+K (Check Names); Outlook completes matching addresses and underlines them</li>
+<li>If several people share the name, a picker appears — choose the one with the right department and email</li>
+<li>Give the To and Cc lists one last glance before you click Send</li>
+</ol>]]></description></item>
+<item><title>Oracle EBS：审批时在 Comments 里写一句理由，日后查起来有据可依</title><link>https://simonhu668.github.io/it-news/learn/tips.html#tips-2026-12-14</link><guid isPermaLink="false">1928efefae5c241d5221d933b2956644</guid><pubDate>Mon, 14 Dec 2026 01:00:00 GMT</pubDate><category>Oracle EBS</category><category>审批与通知</category><description><![CDATA[<p><b>Oracle EBS：审批时在 Comments 里写一句理由，日后查起来有据可依</b></p><p>只点 Approve 不留话，过几个月谁也说不清当时为什么批：</p>
+<ol>
+<li>打开待审批的通知，先看清单据内容</li>
+<li>在页面上的 Comments（注释）框里写一句简短理由，例如核对了什么、依据哪份文件</li>
+<li>再点 Approve（批准）或 Reject（拒绝）提交</li>
+<li>这句注释会随审批记录保存，之后在审批历史里能看到，省得再翻邮件找依据</li>
+</ol>
+<p>*English: Oracle EBS — Add a Short Comment When You Approve, So There&#x27;s a Record Later*</p>
+<ol>
+<li>Open the notification awaiting your approval and review the document first</li>
+<li>Type a brief reason in the Comments box, e.g. what you checked or which document you relied on</li>
+<li>Then click Approve or Reject to submit</li>
+<li>Your comment is saved with the approval record and shows in the approval history, so you won&#x27;t need to dig through emails later</li>
+</ol>]]></description></item>
+<item><title>Excel：按 Ctrl+A 一键选中整张数据表，不用拖鼠标拉到底</title><link>https://simonhu668.github.io/it-news/learn/tips.html#tips-2026-12-13</link><guid isPermaLink="false">dd47d856a6ded2f2babe4eb9a490fde6</guid><pubDate>Sun, 13 Dec 2026 01:10:00 GMT</pubDate><category>Office 365</category><category>Excel</category><description><![CDATA[<p><b>Excel：按 Ctrl+A 一键选中整张数据表，不用拖鼠标拉到底</b></p><p>表格有几千行时，拖选又慢又容易漏：</p>
 <ol>
 <li>点数据表里的任意一个单元格</li>
 <li>按 Ctrl+A，整块连续数据会被一次选中</li>
