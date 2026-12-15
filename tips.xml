@@ -1,5 +1,47 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<rss version="2.0"><channel><title>ECN 每日小技巧</title><link>https://simonhu668.github.io/it-news/learn/tips.html</link><description>每天 1–3 条中英双语办公提效技巧，一条一帖供 Power Automate 自动发布到 Teams。</description><item><title>Windows：在文件夹里按 Ctrl+Shift+N，一键新建文件夹</title><link>https://simonhu668.github.io/it-news/learn/tips.html#tips-2026-12-14</link><guid isPermaLink="false">3cc46a31fa7a31e1827ed6fddf510ee5</guid><pubDate>Mon, 14 Dec 2026 01:10:00 GMT</pubDate><category>Windows</category><category>快捷操作</category><description><![CDATA[<p><b>Windows：在文件夹里按 Ctrl+Shift+N，一键新建文件夹</b></p><p>整理文件时不用右键找菜单：</p>
+<rss version="2.0"><channel><title>ECN 每日小技巧</title><link>https://simonhu668.github.io/it-news/learn/tips.html</link><description>每天 1–3 条中英双语办公提效技巧，一条一帖供 Power Automate 自动发布到 Teams。</description><item><title>Excel：按 Ctrl+9 隐藏行、Ctrl+0 隐藏列，打印和汇报更清爽</title><link>https://simonhu668.github.io/it-news/learn/tips.html#tips-2026-12-15</link><guid isPermaLink="false">081347a4c46c43f79fa46d7e5bb36086</guid><pubDate>Tue, 15 Dec 2026 01:10:00 GMT</pubDate><category>Office 365</category><category>Excel</category><description><![CDATA[<p><b>Excel：按 Ctrl+9 隐藏行、Ctrl+0 隐藏列，打印和汇报更清爽</b></p><p>临时不想给别人看的中间计算行列，不用删掉：</p>
+<ol>
+<li>选中要隐藏的行，按 Ctrl+9；选中要隐藏的列，按 Ctrl+0</li>
+<li>隐藏后行号或列标会出现跳号，这是正常现象，数据还在</li>
+<li>想恢复显示：选中隐藏位置前后的行或列，右键选择&quot;取消隐藏&quot;</li>
+<li>也可以用 Ctrl+Shift+9 取消隐藏行；注意隐藏不等于保密，别人仍可取消隐藏看到内容</li>
+</ol>
+<p>*English: Excel — Press Ctrl+9 to Hide Rows and Ctrl+0 to Hide Columns for a Cleaner Printout*</p>
+<ol>
+<li>Select the rows to hide and press Ctrl+9; select columns and press Ctrl+0</li>
+<li>Row numbers or column letters will skip — that&#x27;s expected, and the data is still there</li>
+<li>To bring them back, select the rows or columns on both sides of the hidden ones, right-click, and choose Unhide</li>
+<li>Ctrl+Shift+9 also unhides rows; note that hiding is not protection — anyone can unhide and see the content</li>
+</ol>]]></description></item>
+<item><title>Teams：会议中按 Ctrl+Shift+E，一键开始或停止共享屏幕</title><link>https://simonhu668.github.io/it-news/learn/tips.html#tips-2026-12-15</link><guid isPermaLink="false">772ebcedfc1729404597d59a2b485834</guid><pubDate>Tue, 15 Dec 2026 01:05:00 GMT</pubDate><category>Microsoft 365</category><category>Teams 协作</category><description><![CDATA[<p><b>Teams：会议中按 Ctrl+Shift+E，一键开始或停止共享屏幕</b></p><p>不用在会议工具栏里找共享按钮：</p>
+<ol>
+<li>在 Teams 会议中按 Ctrl+Shift+E，共享选择面板会直接弹出</li>
+<li>选择要共享的窗口或屏幕，确认后开始共享</li>
+<li>讲完再按一次 Ctrl+Shift+E，即可停止共享</li>
+<li>共享前先关掉无关窗口，避免把私人消息或文件一起投出去</li>
+</ol>
+<p>*English: Teams — Press Ctrl+Shift+E in a Meeting to Start or Stop Sharing Your Screen*</p>
+<ol>
+<li>During a Teams meeting, press Ctrl+Shift+E to open the share picker directly</li>
+<li>Choose the window or screen you want to share and confirm</li>
+<li>Press Ctrl+Shift+E again when you&#x27;re done to stop sharing</li>
+<li>Close unrelated windows first so private messages or files don&#x27;t get shown by accident</li>
+</ol>]]></description></item>
+<item><title>Oracle EBS：先看窗口底部的状态栏，确认自己是在查询还是在录入</title><link>https://simonhu668.github.io/it-news/learn/tips.html#tips-2026-12-15</link><guid isPermaLink="false">c66fd8b056f2a606f4f640c16b5cdea5</guid><pubDate>Tue, 15 Dec 2026 01:00:00 GMT</pubDate><category>Oracle EBS</category><category>查询与筛选</category><description><![CDATA[<p><b>Oracle EBS：先看窗口底部的状态栏，确认自己是在查询还是在录入</b></p><p>按了 F11 之后分不清当前状态，很容易把查询条件当成数据改掉：</p>
+<ol>
+<li>看表单窗口最底部的一行状态栏，那里会显示当前模式和提示信息</li>
+<li>显示 Enter-Query 一类字样时，说明正处在查询模式，这时填的是查询条件，不会改动数据</li>
+<li>执行查询后回到正常模式，状态栏会显示当前是第几条记录，一共有多少条</li>
+<li>如果底部出现报错或提示文字，先读完再操作，很多问题的原因就写在这一行里</li>
+</ol>
+<p>*English: Oracle EBS — Check the Status Bar at the Bottom to See Whether You&#x27;re Querying or Entering Data*</p>
+<ol>
+<li>Look at the status bar along the very bottom of the form window; it shows the current mode and messages</li>
+<li>When it indicates Enter-Query mode, what you type is search criteria and won&#x27;t change any data</li>
+<li>After you run the query, it returns to normal mode and shows which record you&#x27;re on and how many there are</li>
+<li>If an error or message appears at the bottom, read it before doing anything else — the cause is often spelled out there</li>
+</ol>]]></description></item>
+<item><title>Windows：在文件夹里按 Ctrl+Shift+N，一键新建文件夹</title><link>https://simonhu668.github.io/it-news/learn/tips.html#tips-2026-12-14</link><guid isPermaLink="false">3cc46a31fa7a31e1827ed6fddf510ee5</guid><pubDate>Mon, 14 Dec 2026 01:10:00 GMT</pubDate><category>Windows</category><category>快捷操作</category><description><![CDATA[<p><b>Windows：在文件夹里按 Ctrl+Shift+N，一键新建文件夹</b></p><p>整理文件时不用右键找菜单：</p>
 <ol>
 <li>打开文件资源管理器，进入要放新文件夹的位置</li>
 <li>按 Ctrl+Shift+N，一个名为&quot;新建文件夹&quot;的文件夹立刻出现，名称处于可编辑状态</li>

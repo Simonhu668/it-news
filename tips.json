@@ -2,6 +2,42 @@
  "generated_from": "daily-teams-tips-briefing/briefs",
  "items": [
   {
+   "date": "2026-12-15",
+   "idx": 3,
+   "title": "Excel：按 Ctrl+9 隐藏行、Ctrl+0 隐藏列，打印和汇报更清爽",
+   "tag": "Excel",
+   "topic": "按 Ctrl+9 隐藏行、Ctrl+0 隐藏列，打印和汇报更清爽",
+   "category": "Office 365",
+   "module": "Excel",
+   "guid": "081347a4c46c43f79fa46d7e5bb36086",
+   "link": "https://simonhu668.github.io/it-news/learn/tips.html#tips-2026-12-15",
+   "html": "<p><b>Excel：按 Ctrl+9 隐藏行、Ctrl+0 隐藏列，打印和汇报更清爽</b></p><p>临时不想给别人看的中间计算行列，不用删掉：</p>\n<ol>\n<li>选中要隐藏的行，按 Ctrl+9；选中要隐藏的列，按 Ctrl+0</li>\n<li>隐藏后行号或列标会出现跳号，这是正常现象，数据还在</li>\n<li>想恢复显示：选中隐藏位置前后的行或列，右键选择&quot;取消隐藏&quot;</li>\n<li>也可以用 Ctrl+Shift+9 取消隐藏行；注意隐藏不等于保密，别人仍可取消隐藏看到内容</li>\n</ol>\n<p>*English: Excel — Press Ctrl+9 to Hide Rows and Ctrl+0 to Hide Columns for a Cleaner Printout*</p>\n<ol>\n<li>Select the rows to hide and press Ctrl+9; select columns and press Ctrl+0</li>\n<li>Row numbers or column letters will skip — that&#x27;s expected, and the data is still there</li>\n<li>To bring them back, select the rows or columns on both sides of the hidden ones, right-click, and choose Unhide</li>\n<li>Ctrl+Shift+9 also unhides rows; note that hiding is not protection — anyone can unhide and see the content</li>\n</ol>"
+  },
+  {
+   "date": "2026-12-15",
+   "idx": 2,
+   "title": "Teams：会议中按 Ctrl+Shift+E，一键开始或停止共享屏幕",
+   "tag": "Teams",
+   "topic": "会议中按 Ctrl+Shift+E，一键开始或停止共享屏幕",
+   "category": "Microsoft 365",
+   "module": "Teams 协作",
+   "guid": "772ebcedfc1729404597d59a2b485834",
+   "link": "https://simonhu668.github.io/it-news/learn/tips.html#tips-2026-12-15",
+   "html": "<p><b>Teams：会议中按 Ctrl+Shift+E，一键开始或停止共享屏幕</b></p><p>不用在会议工具栏里找共享按钮：</p>\n<ol>\n<li>在 Teams 会议中按 Ctrl+Shift+E，共享选择面板会直接弹出</li>\n<li>选择要共享的窗口或屏幕，确认后开始共享</li>\n<li>讲完再按一次 Ctrl+Shift+E，即可停止共享</li>\n<li>共享前先关掉无关窗口，避免把私人消息或文件一起投出去</li>\n</ol>\n<p>*English: Teams — Press Ctrl+Shift+E in a Meeting to Start or Stop Sharing Your Screen*</p>\n<ol>\n<li>During a Teams meeting, press Ctrl+Shift+E to open the share picker directly</li>\n<li>Choose the window or screen you want to share and confirm</li>\n<li>Press Ctrl+Shift+E again when you&#x27;re done to stop sharing</li>\n<li>Close unrelated windows first so private messages or files don&#x27;t get shown by accident</li>\n</ol>"
+  },
+  {
+   "date": "2026-12-15",
+   "idx": 1,
+   "title": "Oracle EBS：先看窗口底部的状态栏，确认自己是在查询还是在录入",
+   "tag": "Oracle EBS",
+   "topic": "先看窗口底部的状态栏，确认自己是在查询还是在录入",
+   "category": "Oracle EBS",
+   "module": "查询与筛选",
+   "guid": "c66fd8b056f2a606f4f640c16b5cdea5",
+   "link": "https://simonhu668.github.io/it-news/learn/tips.html#tips-2026-12-15",
+   "html": "<p><b>Oracle EBS：先看窗口底部的状态栏，确认自己是在查询还是在录入</b></p><p>按了 F11 之后分不清当前状态，很容易把查询条件当成数据改掉：</p>\n<ol>\n<li>看表单窗口最底部的一行状态栏，那里会显示当前模式和提示信息</li>\n<li>显示 Enter-Query 一类字样时，说明正处在查询模式，这时填的是查询条件，不会改动数据</li>\n<li>执行查询后回到正常模式，状态栏会显示当前是第几条记录，一共有多少条</li>\n<li>如果底部出现报错或提示文字，先读完再操作，很多问题的原因就写在这一行里</li>\n</ol>\n<p>*English: Oracle EBS — Check the Status Bar at the Bottom to See Whether You&#x27;re Querying or Entering Data*</p>\n<ol>\n<li>Look at the status bar along the very bottom of the form window; it shows the current mode and messages</li>\n<li>When it indicates Enter-Query mode, what you type is search criteria and won&#x27;t change any data</li>\n<li>After you run the query, it returns to normal mode and shows which record you&#x27;re on and how many there are</li>\n<li>If an error or message appears at the bottom, read it before doing anything else — the cause is often spelled out there</li>\n</ol>"
+  },
+  {
    "date": "2026-12-14",
    "idx": 3,
    "title": "Windows：在文件夹里按 Ctrl+Shift+N，一键新建文件夹",
