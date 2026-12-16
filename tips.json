@@ -2,6 +2,42 @@
  "generated_from": "daily-teams-tips-briefing/briefs",
  "items": [
   {
+   "date": "2026-12-16",
+   "idx": 3,
+   "title": "OneDrive：用\"请求文件\"让同事/客户把文件直接上传到你的文件夹",
+   "tag": "OneDrive",
+   "topic": "用\"请求文件\"让同事/客户把文件直接上传到你的文件夹",
+   "category": "Microsoft 365",
+   "module": "文件协作（OneDrive / SharePoint）",
+   "guid": "ac402106feab765ed1099ad004f6707a",
+   "link": "https://simonhu668.github.io/it-news/learn/tips.html#tips-2026-12-16",
+   "html": "<p><b>OneDrive：用&quot;请求文件&quot;让同事/客户把文件直接上传到你的文件夹</b></p><p>收文件不用再等一封封带附件的邮件，对方也不用有你的账号：</p>\n<ol>\n<li>在 OneDrive 网页版选中（或新建）一个用来收文件的文件夹</li>\n<li>点文件夹旁的&quot;···&quot;，选择&quot;请求文件&quot;（Request files）</li>\n<li>写一句说明要收什么文件，点&quot;下一步&quot;，复制链接发给对方</li>\n<li>对方打开链接就能上传，文件会直接落进这个文件夹，你也会收到提醒</li>\n</ol>\n<p>*English: OneDrive — Use &quot;Request Files&quot; So Others Upload Straight into Your Folder*</p>\n<ol>\n<li>In OneDrive on the web, select (or create) a folder to collect the files</li>\n<li>Click the &quot;···&quot; next to the folder and choose Request files</li>\n<li>Write a short note on what you&#x27;re asking for, click Next, and copy the link to send</li>\n<li>They open the link and upload; files land directly in your folder and you&#x27;ll get notified</li>\n</ol>"
+  },
+  {
+   "date": "2026-12-16",
+   "idx": 2,
+   "title": "Outlook：按 Ctrl+Shift+F 打开高级查找，组合条件精准找邮件",
+   "tag": "Outlook",
+   "topic": "按 Ctrl+Shift+F 打开高级查找，组合条件精准找邮件",
+   "category": "Office 365",
+   "module": "Outlook",
+   "guid": "f67f7a5b6f2f10f49b6c023aa17220ea",
+   "link": "https://simonhu668.github.io/it-news/learn/tips.html#tips-2026-12-16",
+   "html": "<p><b>Outlook：按 Ctrl+Shift+F 打开高级查找，组合条件精准找邮件</b></p><p>只记得发件人和大概时间、又不想翻几百封邮件时用它：</p>\n<ol>\n<li>在 Outlook 里按 Ctrl+Shift+F，打开&quot;高级查找&quot;窗口</li>\n<li>填上发件人、主题关键词等你记得的条件，可以几个条件一起填</li>\n<li>点&quot;浏览&quot;选好要找的文件夹（或勾选子文件夹），再点&quot;开始查找&quot;</li>\n<li>结果会列在窗口下方，双击任意一封即可打开</li>\n</ol>\n<p>*English: Outlook — Press Ctrl+Shift+F for Advanced Find and Search with Combined Criteria*</p>\n<ol>\n<li>In Outlook, press Ctrl+Shift+F to open the Advanced Find window</li>\n<li>Fill in what you remember — sender, subject keywords, and so on; you can combine several criteria</li>\n<li>Click Browse to choose the folder to search (include subfolders if needed), then click Find Now</li>\n<li>Results appear at the bottom of the window; double-click any message to open it</li>\n</ol>"
+  },
+  {
+   "date": "2026-12-16",
+   "idx": 1,
+   "title": "Oracle EBS：把常用页面加到主页收藏夹，下次一键直达",
+   "tag": "Oracle EBS",
+   "topic": "把常用页面加到主页收藏夹，下次一键直达",
+   "category": "Oracle EBS",
+   "module": "导航与帮助",
+   "guid": "ce132ab86f67904d1b91815cfff93e29",
+   "link": "https://simonhu668.github.io/it-news/learn/tips.html#tips-2026-12-16",
+   "html": "<p><b>Oracle EBS：把常用页面加到主页收藏夹，下次一键直达</b></p><p>每天都要打开的几个页面，不用每次在职责菜单里层层点进去找：</p>\n<ol>\n<li>先按平时的方式打开这个常用页面</li>\n<li>回到 EBS 主页，找到 Favorites（收藏夹）区域，点添加/管理收藏，把当前常用功能加进去</li>\n<li>给它起一个自己一眼能认出的名字，保存</li>\n<li>以后登录后直接在主页收藏夹点名字就能打开，省去逐层展开菜单</li>\n</ol>\n<p>*English: Oracle EBS — Add Your Everyday Pages to Favorites on the Home Page for One-Click Access*</p>\n<ol>\n<li>Open the page you use every day the usual way first</li>\n<li>Go back to the EBS home page, find the Favorites area, and add/manage favorites to include that function</li>\n<li>Give it a name you&#x27;ll recognize at a glance and save</li>\n<li>Next time you log in, just click it in Favorites on the home page instead of drilling through the responsibility menus</li>\n</ol>"
+  },
+  {
    "date": "2026-12-15",
    "idx": 3,
    "title": "Excel：按 Ctrl+9 隐藏行、Ctrl+0 隐藏列，打印和汇报更清爽",

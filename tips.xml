@@ -1,5 +1,47 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<rss version="2.0"><channel><title>ECN 每日小技巧</title><link>https://simonhu668.github.io/it-news/learn/tips.html</link><description>每天 1–3 条中英双语办公提效技巧，一条一帖供 Power Automate 自动发布到 Teams。</description><item><title>Excel：按 Ctrl+9 隐藏行、Ctrl+0 隐藏列，打印和汇报更清爽</title><link>https://simonhu668.github.io/it-news/learn/tips.html#tips-2026-12-15</link><guid isPermaLink="false">081347a4c46c43f79fa46d7e5bb36086</guid><pubDate>Tue, 15 Dec 2026 01:10:00 GMT</pubDate><category>Office 365</category><category>Excel</category><description><![CDATA[<p><b>Excel：按 Ctrl+9 隐藏行、Ctrl+0 隐藏列，打印和汇报更清爽</b></p><p>临时不想给别人看的中间计算行列，不用删掉：</p>
+<rss version="2.0"><channel><title>ECN 每日小技巧</title><link>https://simonhu668.github.io/it-news/learn/tips.html</link><description>每天 1–3 条中英双语办公提效技巧，一条一帖供 Power Automate 自动发布到 Teams。</description><item><title>OneDrive：用"请求文件"让同事/客户把文件直接上传到你的文件夹</title><link>https://simonhu668.github.io/it-news/learn/tips.html#tips-2026-12-16</link><guid isPermaLink="false">ac402106feab765ed1099ad004f6707a</guid><pubDate>Wed, 16 Dec 2026 01:10:00 GMT</pubDate><category>Microsoft 365</category><category>文件协作（OneDrive / SharePoint）</category><description><![CDATA[<p><b>OneDrive：用&quot;请求文件&quot;让同事/客户把文件直接上传到你的文件夹</b></p><p>收文件不用再等一封封带附件的邮件，对方也不用有你的账号：</p>
+<ol>
+<li>在 OneDrive 网页版选中（或新建）一个用来收文件的文件夹</li>
+<li>点文件夹旁的&quot;···&quot;，选择&quot;请求文件&quot;（Request files）</li>
+<li>写一句说明要收什么文件，点&quot;下一步&quot;，复制链接发给对方</li>
+<li>对方打开链接就能上传，文件会直接落进这个文件夹，你也会收到提醒</li>
+</ol>
+<p>*English: OneDrive — Use &quot;Request Files&quot; So Others Upload Straight into Your Folder*</p>
+<ol>
+<li>In OneDrive on the web, select (or create) a folder to collect the files</li>
+<li>Click the &quot;···&quot; next to the folder and choose Request files</li>
+<li>Write a short note on what you&#x27;re asking for, click Next, and copy the link to send</li>
+<li>They open the link and upload; files land directly in your folder and you&#x27;ll get notified</li>
+</ol>]]></description></item>
+<item><title>Outlook：按 Ctrl+Shift+F 打开高级查找，组合条件精准找邮件</title><link>https://simonhu668.github.io/it-news/learn/tips.html#tips-2026-12-16</link><guid isPermaLink="false">f67f7a5b6f2f10f49b6c023aa17220ea</guid><pubDate>Wed, 16 Dec 2026 01:05:00 GMT</pubDate><category>Office 365</category><category>Outlook</category><description><![CDATA[<p><b>Outlook：按 Ctrl+Shift+F 打开高级查找，组合条件精准找邮件</b></p><p>只记得发件人和大概时间、又不想翻几百封邮件时用它：</p>
+<ol>
+<li>在 Outlook 里按 Ctrl+Shift+F，打开&quot;高级查找&quot;窗口</li>
+<li>填上发件人、主题关键词等你记得的条件，可以几个条件一起填</li>
+<li>点&quot;浏览&quot;选好要找的文件夹（或勾选子文件夹），再点&quot;开始查找&quot;</li>
+<li>结果会列在窗口下方，双击任意一封即可打开</li>
+</ol>
+<p>*English: Outlook — Press Ctrl+Shift+F for Advanced Find and Search with Combined Criteria*</p>
+<ol>
+<li>In Outlook, press Ctrl+Shift+F to open the Advanced Find window</li>
+<li>Fill in what you remember — sender, subject keywords, and so on; you can combine several criteria</li>
+<li>Click Browse to choose the folder to search (include subfolders if needed), then click Find Now</li>
+<li>Results appear at the bottom of the window; double-click any message to open it</li>
+</ol>]]></description></item>
+<item><title>Oracle EBS：把常用页面加到主页收藏夹，下次一键直达</title><link>https://simonhu668.github.io/it-news/learn/tips.html#tips-2026-12-16</link><guid isPermaLink="false">ce132ab86f67904d1b91815cfff93e29</guid><pubDate>Wed, 16 Dec 2026 01:00:00 GMT</pubDate><category>Oracle EBS</category><category>导航与帮助</category><description><![CDATA[<p><b>Oracle EBS：把常用页面加到主页收藏夹，下次一键直达</b></p><p>每天都要打开的几个页面，不用每次在职责菜单里层层点进去找：</p>
+<ol>
+<li>先按平时的方式打开这个常用页面</li>
+<li>回到 EBS 主页，找到 Favorites（收藏夹）区域，点添加/管理收藏，把当前常用功能加进去</li>
+<li>给它起一个自己一眼能认出的名字，保存</li>
+<li>以后登录后直接在主页收藏夹点名字就能打开，省去逐层展开菜单</li>
+</ol>
+<p>*English: Oracle EBS — Add Your Everyday Pages to Favorites on the Home Page for One-Click Access*</p>
+<ol>
+<li>Open the page you use every day the usual way first</li>
+<li>Go back to the EBS home page, find the Favorites area, and add/manage favorites to include that function</li>
+<li>Give it a name you&#x27;ll recognize at a glance and save</li>
+<li>Next time you log in, just click it in Favorites on the home page instead of drilling through the responsibility menus</li>
+</ol>]]></description></item>
+<item><title>Excel：按 Ctrl+9 隐藏行、Ctrl+0 隐藏列，打印和汇报更清爽</title><link>https://simonhu668.github.io/it-news/learn/tips.html#tips-2026-12-15</link><guid isPermaLink="false">081347a4c46c43f79fa46d7e5bb36086</guid><pubDate>Tue, 15 Dec 2026 01:10:00 GMT</pubDate><category>Office 365</category><category>Excel</category><description><![CDATA[<p><b>Excel：按 Ctrl+9 隐藏行、Ctrl+0 隐藏列，打印和汇报更清爽</b></p><p>临时不想给别人看的中间计算行列，不用删掉：</p>
 <ol>
 <li>选中要隐藏的行，按 Ctrl+9；选中要隐藏的列，按 Ctrl+0</li>
 <li>隐藏后行号或列标会出现跳号，这是正常现象，数据还在</li>
