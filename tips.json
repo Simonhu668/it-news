@@ -2,6 +2,42 @@
  "generated_from": "daily-teams-tips-briefing/briefs",
  "items": [
   {
+   "date": "2026-12-17",
+   "idx": 3,
+   "title": "Windows：按 Win+I 一键打开\"设置\"，不用去开始菜单里找",
+   "tag": "Windows",
+   "topic": "按 Win+I 一键打开\"设置\"，不用去开始菜单里找",
+   "category": "Windows",
+   "module": "快捷操作",
+   "guid": "d09a55c110148ef2853e1b2b8062dfa7",
+   "link": "https://simonhu668.github.io/it-news/learn/tips.html#tips-2026-12-17",
+   "html": "<p><b>Windows：按 Win+I 一键打开&quot;设置&quot;，不用去开始菜单里找</b></p><p>改 Wi-Fi、蓝牙、显示器亮度、默认打印机时最常用：</p>\n<ol>\n<li>按 Win+I，Windows&quot;设置&quot;窗口直接打开</li>\n<li>左侧选类别（如&quot;蓝牙和其他设备&quot;&quot;系统 &gt; 显示&quot;）</li>\n<li>改完直接关掉窗口即可，设置会自动保存</li>\n<li>找不到某项时，用设置窗口顶部的搜索框输关键词（如&quot;打印机&quot;）</li>\n</ol>\n<p>*English: Windows — Press Win+I to Open Settings Instantly*</p>\n<ol>\n<li>Press Win+I and the Windows Settings window opens right away</li>\n<li>Pick a category on the left (e.g. Bluetooth &amp; devices, or System &gt; Display)</li>\n<li>Close the window when done — changes save automatically</li>\n<li>Can&#x27;t find an option? Type a keyword (e.g. &quot;printer&quot;) in the search box at the top of Settings</li>\n</ol>"
+  },
+  {
+   "date": "2026-12-17",
+   "idx": 2,
+   "title": "Excel：双击格式刷，一次刷完多处格式不用反复点",
+   "tag": "Excel",
+   "topic": "双击格式刷，一次刷完多处格式不用反复点",
+   "category": "Office 365",
+   "module": "Excel",
+   "guid": "3a170673c3bf44a7d9c2da9894ff62e4",
+   "link": "https://simonhu668.github.io/it-news/learn/tips.html#tips-2026-12-17",
+   "html": "<p><b>Excel：双击格式刷，一次刷完多处格式不用反复点</b></p><p>格式刷点一次只能刷一处，双击就能连刷多处：</p>\n<ol>\n<li>选中已经排好格式的单元格</li>\n<li>双击&quot;开始&quot;选项卡里的格式刷图标（小刷子）</li>\n<li>依次去刷其他需要同样格式的区域，刷完一处格式刷不会消失</li>\n<li>全部刷完后按 Esc，或再点一次格式刷图标退出</li>\n</ol>\n<p>*English: Excel — Double-Click Format Painter to Apply Formatting to Multiple Places*</p>\n<ol>\n<li>Select a cell that already has the formatting you want</li>\n<li>Double-click the Format Painter icon (the paintbrush) on the Home tab</li>\n<li>Paint each area that needs the same formatting — the brush stays active after each use</li>\n<li>When you&#x27;re done, press Esc or click Format Painter again to turn it off</li>\n</ol>"
+  },
+  {
+   "date": "2026-12-17",
+   "idx": 1,
+   "title": "Oracle EBS：点 Help > Keyboard Help，一次看全当前表单能用的快捷键",
+   "tag": "Oracle EBS",
+   "topic": "点 Help > Keyboard Help，一次看全当前表单能用的快捷键",
+   "category": "Oracle EBS",
+   "module": "导航与帮助",
+   "guid": "367854c1db48a8c376ab26789596d798",
+   "link": "https://simonhu668.github.io/it-news/learn/tips.html#tips-2026-12-17",
+   "html": "<p><b>Oracle EBS：点 Help &gt; Keyboard Help，一次看全当前表单能用的快捷键</b></p><p>记不住快捷键不用背，EBS 里就有现成清单：</p>\n<ol>\n<li>先打开你平时用的表单</li>\n<li>点顶部菜单 Help &gt; Keyboard Help（键盘帮助）</li>\n<li>窗口里会列出这个表单可用的快捷键和对应功能</li>\n<li>挑 2-3 个最常用的记下来，下次直接按键，不用再点菜单</li>\n</ol>\n<p>*English: Oracle EBS — Use Help &gt; Keyboard Help to See All Shortcuts for the Current Form*</p>\n<ol>\n<li>Open the form you use every day first</li>\n<li>Click Help &gt; Keyboard Help in the top menu</li>\n<li>The window lists the shortcuts available in this form and what each one does</li>\n<li>Pick the 2–3 you use most and press the keys next time instead of clicking through menus</li>\n</ol>"
+  },
+  {
    "date": "2026-12-16",
    "idx": 3,
    "title": "OneDrive：用\"请求文件\"让同事/客户把文件直接上传到你的文件夹",
