@@ -1,5 +1,47 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<rss version="2.0"><channel><title>ECN 每日小技巧</title><link>https://simonhu668.github.io/it-news/learn/tips.html</link><description>每天 1–3 条中英双语办公提效技巧，一条一帖供 Power Automate 自动发布到 Teams。</description><item><title>Windows：按 Win+I 一键打开"设置"，不用去开始菜单里找</title><link>https://simonhu668.github.io/it-news/learn/tips.html#tips-2026-12-17</link><guid isPermaLink="false">d09a55c110148ef2853e1b2b8062dfa7</guid><pubDate>Thu, 17 Dec 2026 01:10:00 GMT</pubDate><category>Windows</category><category>快捷操作</category><description><![CDATA[<p><b>Windows：按 Win+I 一键打开&quot;设置&quot;，不用去开始菜单里找</b></p><p>改 Wi-Fi、蓝牙、显示器亮度、默认打印机时最常用：</p>
+<rss version="2.0"><channel><title>ECN 每日小技巧</title><link>https://simonhu668.github.io/it-news/learn/tips.html</link><description>每天 1–3 条中英双语办公提效技巧，一条一帖供 Power Automate 自动发布到 Teams。</description><item><title>Outlook：单击附件先预览，确认对了再打开或保存</title><link>https://simonhu668.github.io/it-news/learn/tips.html#tips-2026-12-18</link><guid isPermaLink="false">2d70d065e707c0674189f167fb85ba5c</guid><pubDate>Fri, 18 Dec 2026 01:10:00 GMT</pubDate><category>Office 365</category><category>Outlook</category><description><![CDATA[<p><b>Outlook：单击附件先预览，确认对了再打开或保存</b></p><p>不用每个附件都双击打开，预览一眼就知道是不是要找的那份：</p>
+<ol>
+<li>打开邮件，在附件列表里单击附件（不要双击）</li>
+<li>邮件下方/右侧会显示附件预览，滚动查看内容</li>
+<li>确认无误后，再双击打开编辑，或点附件旁的下拉箭头选&quot;另存为&quot;保存</li>
+<li>预览不了的文件类型，Outlook 会提示，改用双击打开即可</li>
+</ol>
+<p>*English: Outlook — Click an Attachment Once to Preview It Before Opening*</p>
+<ol>
+<li>Open the email and click the attachment once (don&#x27;t double-click)</li>
+<li>A preview appears below or beside the message — scroll to check the content</li>
+<li>Once confirmed, double-click to open and edit, or use the drop-down arrow next to the attachment and choose Save As</li>
+<li>If Outlook can&#x27;t preview that file type, it will say so — just double-click to open it instead</li>
+</ol>]]></description></item>
+<item><title>Teams：把消息转发到另一个聊天或频道，不用复制粘贴</title><link>https://simonhu668.github.io/it-news/learn/tips.html#tips-2026-12-18</link><guid isPermaLink="false">f38445d92714dee97720767fec655af8</guid><pubDate>Fri, 18 Dec 2026 01:05:00 GMT</pubDate><category>Microsoft 365</category><category>Teams 协作</category><description><![CDATA[<p><b>Teams：把消息转发到另一个聊天或频道，不用复制粘贴</b></p><p>看到有用的消息想转给别人，用转发最省事：</p>
+<ol>
+<li>把鼠标停在要转发的消息上，点出现的 ···（更多选项）</li>
+<li>选择 Forward（转发）</li>
+<li>选要转发到的聊天或频道，需要时加一句说明</li>
+<li>点发送，对方看到的是原消息，不用你重新打字</li>
+</ol>
+<p>*English: Teams — Forward a Message to Another Chat or Channel*</p>
+<ol>
+<li>Hover over the message and click the ··· (More options) that appears</li>
+<li>Choose Forward</li>
+<li>Pick the chat or channel to forward to, and add a note if needed</li>
+<li>Click Send — they get the original message, no retyping needed</li>
+</ol>]]></description></item>
+<item><title>Oracle EBS：报表名记不全时，在 Name 字段输 %关键词% 就能找出来</title><link>https://simonhu668.github.io/it-news/learn/tips.html#tips-2026-12-18</link><guid isPermaLink="false">541cf924546a4d8617523f31f32856e3</guid><pubDate>Fri, 18 Dec 2026 01:00:00 GMT</pubDate><category>Oracle EBS</category><category>报表与请求</category><description><![CDATA[<p><b>Oracle EBS：报表名记不全时，在 Name 字段输 %关键词% 就能找出来</b></p><p>提交请求时不用背全报表名，记得一个词就够了：</p>
+<ol>
+<li>打开 Submit a New Request（提交新请求），选 Single Request 后点 OK</li>
+<li>在 Name（名称）字段输入 % 加记得的关键词，如 %Invoice%</li>
+<li>按 Tab 或点值列表按钮，名字里带这个词的报表会列出来</li>
+<li>选中要跑的那张，再填参数提交即可</li>
+</ol>
+<p>*English: Oracle EBS — Find a Report by Typing %keyword% in the Name Field*</p>
+<ol>
+<li>Open Submit a New Request, choose Single Request, and click OK</li>
+<li>In the Name field, type % plus a word you remember, e.g. %Invoice%</li>
+<li>Press Tab or click the list-of-values button — reports containing that word are listed</li>
+<li>Select the report you want, fill in the parameters, and submit</li>
+</ol>]]></description></item>
+<item><title>Windows：按 Win+I 一键打开"设置"，不用去开始菜单里找</title><link>https://simonhu668.github.io/it-news/learn/tips.html#tips-2026-12-17</link><guid isPermaLink="false">d09a55c110148ef2853e1b2b8062dfa7</guid><pubDate>Thu, 17 Dec 2026 01:10:00 GMT</pubDate><category>Windows</category><category>快捷操作</category><description><![CDATA[<p><b>Windows：按 Win+I 一键打开&quot;设置&quot;，不用去开始菜单里找</b></p><p>改 Wi-Fi、蓝牙、显示器亮度、默认打印机时最常用：</p>
 <ol>
 <li>按 Win+I，Windows&quot;设置&quot;窗口直接打开</li>
 <li>左侧选类别（如&quot;蓝牙和其他设备&quot;&quot;系统 &gt; 显示&quot;）</li>
