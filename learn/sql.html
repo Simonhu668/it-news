@@ -164,6 +164,12 @@ a { color:var(--accent); }
 <li>查询：SELECT user_name, TO_CHAR(creation_date, &#x27;YYYY-MM-DD&#x27;) AS created_on FROM (SELECT user_name, creation_date FROM fnd_user ORDER BY creation_date DESC) WHERE ROWNUM &lt;= 10;</li>
 <li>练习：把 &#x27;YYYY-MM-DD&#x27; 换成 &#x27;YYYY/MM/DD HH24:MI&#x27; 再跑一次，对比两次 created_on 的样子，贴结果或截图</li>
 </ul>
+<h3>第 17 课（2026-12-18）· 常用 EBS 视图：FND_CONCURRENT_REQUESTS</h3>
+<ul>
+<li>知识点：FND_CONCURRENT_REQUESTS 记录每个并发请求（报表/后台程序）的运行情况；phase_code 看阶段（P 待运行 / R 运行中 / C 已完成），status_code 看结果（C 正常完成 / W 警告 / E 出错），requested_by 存的是 user_id，要 JOIN fnd_user 才能按登录名过滤</li>
+<li>查询：SELECT request_id, phase_code, status_code, started_at FROM (SELECT cr.request_id, cr.phase_code, cr.status_code, TO_CHAR(cr.actual_start_date, &#x27;YYYY-MM-DD HH24:MI&#x27;) AS started_at FROM fnd_concurrent_requests cr JOIN fnd_user u ON cr.requested_by = u.user_id WHERE u.user_name = USER ORDER BY cr.request_id DESC) WHERE ROWNUM &lt;= 10;</li>
+<li>练习：数一数最近 10 条里 status_code 各有几个；再在 WHERE 里加 AND cr.status_code = &#x27;E&#x27; 跑一次，看自己最近有没有出错的请求，贴结果或截图</li>
+</ul>
 <div class="tip">页面由学习材料自动生成，随课程更新同步。</div>
 </div>
 </body>
