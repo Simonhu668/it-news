@@ -2,6 +2,42 @@
  "generated_from": "daily-teams-tips-briefing/briefs",
  "items": [
   {
+   "date": "2026-12-19",
+   "idx": 3,
+   "title": "Windows：按 Win+R 输入几个字母，一键打开计算器、记事本",
+   "tag": "Windows",
+   "topic": "按 Win+R 输入几个字母，一键打开计算器、记事本",
+   "category": "Windows",
+   "module": "快捷操作",
+   "guid": "764b51b3dc3e250bf77d196ff9b54dc1",
+   "link": "https://simonhu668.github.io/it-news/learn/tips.html#tips-2026-12-19",
+   "html": "<p><b>Windows：按 Win+R 输入几个字母，一键打开计算器、记事本</b></p><p>不用去开始菜单里翻，记住这招快很多：</p>\n<ol>\n<li>按 Win+R，左下角弹出&quot;运行&quot;小窗口</li>\n<li>输入 calc 按回车，打开计算器；输入 notepad 按回车，打开记事本</li>\n<li>输入 control 按回车，打开控制面板</li>\n<li>用完直接关掉窗口即可，下次按 Win+R 还会记住上次输入的内容</li>\n</ol>\n<p>*English: Windows — Press Win+R and Type a Few Letters to Open Calculator or Notepad*</p>\n<ol>\n<li>Press Win+R — a small Run box appears at the bottom left</li>\n<li>Type calc and press Enter for Calculator; type notepad and press Enter for Notepad</li>\n<li>Type control and press Enter to open Control Panel</li>\n<li>Close the app when done — next time Win+R remembers what you typed last</li>\n</ol>"
+  },
+  {
+   "date": "2026-12-19",
+   "idx": 2,
+   "title": "Excel：给工作表标签上颜色，一眼分清哪张表是干什么的",
+   "tag": "Excel",
+   "topic": "给工作表标签上颜色，一眼分清哪张表是干什么的",
+   "category": "Office 365",
+   "module": "Excel",
+   "guid": "8f0e7b52a645b3982a4791c17ab01d59",
+   "link": "https://simonhu668.github.io/it-news/learn/tips.html#tips-2026-12-19",
+   "html": "<p><b>Excel：给工作表标签上颜色，一眼分清哪张表是干什么的</b></p><p>一个文件里工作表一多，靠名字找太慢，给标签涂色就好认了：</p>\n<ol>\n<li>在底部右键点击工作表标签（如 Sheet1）</li>\n<li>选择&quot;工作表标签颜色&quot;（Tab Color）</li>\n<li>挑一个颜色，比如原始数据用灰色、汇总表用绿色、待确认用黄色</li>\n<li>之后打开文件，看颜色就知道先看哪张表</li>\n</ol>\n<p>*English: Excel — Color Sheet Tabs So You Can Tell Them Apart at a Glance*</p>\n<ol>\n<li>Right-click a sheet tab at the bottom (e.g. Sheet1)</li>\n<li>Choose Tab Color</li>\n<li>Pick a color — for example grey for raw data, green for the summary, yellow for sheets still to confirm</li>\n<li>Next time you open the file, the colors tell you where to look first</li>\n</ol>"
+  },
+  {
+   "date": "2026-12-19",
+   "idx": 1,
+   "title": "Oracle EBS：报表输出存成 PDF，方便发给同事存档",
+   "tag": "Oracle EBS",
+   "topic": "报表输出存成 PDF，方便发给同事存档",
+   "category": "Oracle EBS",
+   "module": "报表与请求",
+   "guid": "f7a82f851fc6ae264d0804486dc87735",
+   "link": "https://simonhu668.github.io/it-news/learn/tips.html#tips-2026-12-19",
+   "html": "<p><b>Oracle EBS：报表输出存成 PDF，方便发给同事存档</b></p><p>报表跑完不用截图，存成 PDF 发出去最清楚：</p>\n<ol>\n<li>在 View Requests（查看请求）里选中跑完的请求，点 View Output（查看输出）</li>\n<li>输出在浏览器里打开后，按 Ctrl+P（打印）</li>\n<li>打印机选&quot;另存为 PDF&quot;或 Microsoft Print to PDF</li>\n<li>点保存，选好文件夹和文件名，这个 PDF 就能直接发邮件或存档了</li>\n</ol>\n<p>*English: Oracle EBS — Save Report Output as a PDF to Share or Archive*</p>\n<ol>\n<li>In View Requests, select the completed request and click View Output</li>\n<li>When the output opens in the browser, press Ctrl+P (Print)</li>\n<li>Choose &quot;Save as PDF&quot; or Microsoft Print to PDF as the printer</li>\n<li>Click Save, pick a folder and file name — the PDF is ready to email or archive</li>\n</ol>"
+  },
+  {
    "date": "2026-12-18",
    "idx": 3,
    "title": "Outlook：单击附件先预览，确认对了再打开或保存",

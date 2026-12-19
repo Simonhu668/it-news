@@ -1,5 +1,47 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<rss version="2.0"><channel><title>ECN 每日小技巧</title><link>https://simonhu668.github.io/it-news/learn/tips.html</link><description>每天 1–3 条中英双语办公提效技巧，一条一帖供 Power Automate 自动发布到 Teams。</description><item><title>Outlook：单击附件先预览，确认对了再打开或保存</title><link>https://simonhu668.github.io/it-news/learn/tips.html#tips-2026-12-18</link><guid isPermaLink="false">2d70d065e707c0674189f167fb85ba5c</guid><pubDate>Fri, 18 Dec 2026 01:10:00 GMT</pubDate><category>Office 365</category><category>Outlook</category><description><![CDATA[<p><b>Outlook：单击附件先预览，确认对了再打开或保存</b></p><p>不用每个附件都双击打开，预览一眼就知道是不是要找的那份：</p>
+<rss version="2.0"><channel><title>ECN 每日小技巧</title><link>https://simonhu668.github.io/it-news/learn/tips.html</link><description>每天 1–3 条中英双语办公提效技巧，一条一帖供 Power Automate 自动发布到 Teams。</description><item><title>Windows：按 Win+R 输入几个字母，一键打开计算器、记事本</title><link>https://simonhu668.github.io/it-news/learn/tips.html#tips-2026-12-19</link><guid isPermaLink="false">764b51b3dc3e250bf77d196ff9b54dc1</guid><pubDate>Sat, 19 Dec 2026 01:10:00 GMT</pubDate><category>Windows</category><category>快捷操作</category><description><![CDATA[<p><b>Windows：按 Win+R 输入几个字母，一键打开计算器、记事本</b></p><p>不用去开始菜单里翻，记住这招快很多：</p>
+<ol>
+<li>按 Win+R，左下角弹出&quot;运行&quot;小窗口</li>
+<li>输入 calc 按回车，打开计算器；输入 notepad 按回车，打开记事本</li>
+<li>输入 control 按回车，打开控制面板</li>
+<li>用完直接关掉窗口即可，下次按 Win+R 还会记住上次输入的内容</li>
+</ol>
+<p>*English: Windows — Press Win+R and Type a Few Letters to Open Calculator or Notepad*</p>
+<ol>
+<li>Press Win+R — a small Run box appears at the bottom left</li>
+<li>Type calc and press Enter for Calculator; type notepad and press Enter for Notepad</li>
+<li>Type control and press Enter to open Control Panel</li>
+<li>Close the app when done — next time Win+R remembers what you typed last</li>
+</ol>]]></description></item>
+<item><title>Excel：给工作表标签上颜色，一眼分清哪张表是干什么的</title><link>https://simonhu668.github.io/it-news/learn/tips.html#tips-2026-12-19</link><guid isPermaLink="false">8f0e7b52a645b3982a4791c17ab01d59</guid><pubDate>Sat, 19 Dec 2026 01:05:00 GMT</pubDate><category>Office 365</category><category>Excel</category><description><![CDATA[<p><b>Excel：给工作表标签上颜色，一眼分清哪张表是干什么的</b></p><p>一个文件里工作表一多，靠名字找太慢，给标签涂色就好认了：</p>
+<ol>
+<li>在底部右键点击工作表标签（如 Sheet1）</li>
+<li>选择&quot;工作表标签颜色&quot;（Tab Color）</li>
+<li>挑一个颜色，比如原始数据用灰色、汇总表用绿色、待确认用黄色</li>
+<li>之后打开文件，看颜色就知道先看哪张表</li>
+</ol>
+<p>*English: Excel — Color Sheet Tabs So You Can Tell Them Apart at a Glance*</p>
+<ol>
+<li>Right-click a sheet tab at the bottom (e.g. Sheet1)</li>
+<li>Choose Tab Color</li>
+<li>Pick a color — for example grey for raw data, green for the summary, yellow for sheets still to confirm</li>
+<li>Next time you open the file, the colors tell you where to look first</li>
+</ol>]]></description></item>
+<item><title>Oracle EBS：报表输出存成 PDF，方便发给同事存档</title><link>https://simonhu668.github.io/it-news/learn/tips.html#tips-2026-12-19</link><guid isPermaLink="false">f7a82f851fc6ae264d0804486dc87735</guid><pubDate>Sat, 19 Dec 2026 01:00:00 GMT</pubDate><category>Oracle EBS</category><category>报表与请求</category><description><![CDATA[<p><b>Oracle EBS：报表输出存成 PDF，方便发给同事存档</b></p><p>报表跑完不用截图，存成 PDF 发出去最清楚：</p>
+<ol>
+<li>在 View Requests（查看请求）里选中跑完的请求，点 View Output（查看输出）</li>
+<li>输出在浏览器里打开后，按 Ctrl+P（打印）</li>
+<li>打印机选&quot;另存为 PDF&quot;或 Microsoft Print to PDF</li>
+<li>点保存，选好文件夹和文件名，这个 PDF 就能直接发邮件或存档了</li>
+</ol>
+<p>*English: Oracle EBS — Save Report Output as a PDF to Share or Archive*</p>
+<ol>
+<li>In View Requests, select the completed request and click View Output</li>
+<li>When the output opens in the browser, press Ctrl+P (Print)</li>
+<li>Choose &quot;Save as PDF&quot; or Microsoft Print to PDF as the printer</li>
+<li>Click Save, pick a folder and file name — the PDF is ready to email or archive</li>
+</ol>]]></description></item>
+<item><title>Outlook：单击附件先预览，确认对了再打开或保存</title><link>https://simonhu668.github.io/it-news/learn/tips.html#tips-2026-12-18</link><guid isPermaLink="false">2d70d065e707c0674189f167fb85ba5c</guid><pubDate>Fri, 18 Dec 2026 01:10:00 GMT</pubDate><category>Office 365</category><category>Outlook</category><description><![CDATA[<p><b>Outlook：单击附件先预览，确认对了再打开或保存</b></p><p>不用每个附件都双击打开，预览一眼就知道是不是要找的那份：</p>
 <ol>
 <li>打开邮件，在附件列表里单击附件（不要双击）</li>
 <li>邮件下方/右侧会显示附件预览，滚动查看内容</li>
