@@ -2,6 +2,42 @@
  "generated_from": "daily-teams-tips-briefing/briefs",
  "items": [
   {
+   "date": "2026-12-20",
+   "idx": 3,
+   "title": "SharePoint：文件放错地方，用\"移动到\"搬家不用下载重传",
+   "tag": "SharePoint",
+   "topic": "文件放错地方，用\"移动到\"搬家不用下载重传",
+   "category": "Microsoft 365",
+   "module": "文件协作（OneDrive / SharePoint）",
+   "guid": "7073ea937bbf53e733fd937554267163",
+   "link": "https://simonhu668.github.io/it-news/learn/tips.html#tips-2026-12-20",
+   "html": "<p><b>SharePoint：文件放错地方，用&quot;移动到&quot;搬家不用下载重传</b></p><p>文件存错文件夹或文档库时，直接在线移动，原文件不会留两份：</p>\n<ol>\n<li>在文档库里选中文件，点上方的&quot;移动到&quot;（Move to）；找不到时点文件名旁的&quot;···&quot;再选&quot;移动到&quot;</li>\n<li>选择目标文件夹或文档库，逐层点进去</li>\n<li>点&quot;移动到此处&quot;（Move here）确认</li>\n<li>如果想保留原文件、只放一份副本过去，改用&quot;复制到&quot;（Copy to）</li>\n</ol>\n<p>*English: SharePoint — Move a File to the Right Place Without Downloading It*</p>\n<ol>\n<li>In the document library, select the file and click Move to; if you don&#x27;t see it, click ··· next to the file name and choose Move to</li>\n<li>Browse to the destination folder or library</li>\n<li>Click Move here to confirm</li>\n<li>To keep the original and place only a copy elsewhere, use Copy to instead</li>\n</ol>"
+  },
+  {
+   "date": "2026-12-20",
+   "idx": 2,
+   "title": "Outlook：把常用段落存成\"快速部件\"，下次一键插入",
+   "tag": "Outlook",
+   "topic": "把常用段落存成\"快速部件\"，下次一键插入",
+   "category": "Office 365",
+   "module": "Outlook",
+   "guid": "6fc9b16efcf011ec433915864a29400e",
+   "link": "https://simonhu668.github.io/it-news/learn/tips.html#tips-2026-12-20",
+   "html": "<p><b>Outlook：把常用段落存成&quot;快速部件&quot;，下次一键插入</b></p><p>经常发的固定说明、落款、地址，不用每次复制粘贴：</p>\n<ol>\n<li>在写邮件时，先选中要复用的那段文字</li>\n<li>点&quot;插入&quot;（Insert）→&quot;快速部件&quot;（Quick Parts）→&quot;将所选内容保存到快速部件库&quot;</li>\n<li>起个好记的名字，点确定保存</li>\n<li>下次写邮件，把光标放到要插入的位置，点&quot;插入&quot;→&quot;快速部件&quot;，点一下保存好的段落即可</li>\n</ol>\n<p>*English: Outlook — Save Repeated Text as a Quick Part and Insert It in One Click*</p>\n<ol>\n<li>While writing an email, select the text you reuse often</li>\n<li>Click Insert → Quick Parts → Save Selection to Quick Part Gallery</li>\n<li>Give it a clear name and click OK</li>\n<li>Next time, place the cursor where it should go, then click Insert → Quick Parts and pick your saved text</li>\n</ol>"
+  },
+  {
+   "date": "2026-12-20",
+   "idx": 1,
+   "title": "Oracle EBS：提交报表时顺手通知同事，跑完不用你再转告",
+   "tag": "Oracle EBS",
+   "topic": "提交报表时顺手通知同事，跑完不用你再转告",
+   "category": "Oracle EBS",
+   "module": "报表与请求",
+   "guid": "7399c39ec620c4c38e208fe08b3d3b63",
+   "link": "https://simonhu668.github.io/it-news/learn/tips.html#tips-2026-12-20",
+   "html": "<p><b>Oracle EBS：提交报表时顺手通知同事，跑完不用你再转告</b></p><p>报表要给同事看时，提交时把他加上，跑完系统会自动通知他：</p>\n<ol>\n<li>在 Submit a New Request（提交新请求）窗口选好报表、填好参数，先不要点 Submit</li>\n<li>点 Options（选项）按钮，打开完成选项窗口</li>\n<li>在 Notify Others（通知其他人）处填上同事的名字</li>\n<li>点 OK 返回，再点 Submit 提交；报表跑完，同事会收到通知</li>\n</ol>\n<p>*English: Oracle EBS — Notify a Colleague When Your Report Finishes*</p>\n<ol>\n<li>In the Submit a New Request window, choose the report and enter the parameters, but don&#x27;t click Submit yet</li>\n<li>Click Options to open the completion options window</li>\n<li>Under Notify Others, add your colleague&#x27;s name</li>\n<li>Click OK, then Submit — when the report finishes, your colleague gets a notification</li>\n</ol>"
+  },
+  {
    "date": "2026-12-19",
    "idx": 3,
    "title": "Windows：按 Win+R 输入几个字母，一键打开计算器、记事本",
