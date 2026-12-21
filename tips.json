@@ -2,6 +2,42 @@
  "generated_from": "daily-teams-tips-briefing/briefs",
  "items": [
   {
+   "date": "2026-12-21",
+   "idx": 3,
+   "title": "Windows / 浏览器：误关了网页标签，Ctrl+Shift+T 一键找回来",
+   "tag": "Windows / 浏览器",
+   "topic": "误关了网页标签，Ctrl+Shift+T 一键找回来",
+   "category": "Windows",
+   "module": "快捷操作",
+   "guid": "044e5be581feb95aa5bd94305a641ec7",
+   "link": "https://simonhu668.github.io/it-news/learn/tips.html#tips-2026-12-21",
+   "html": "<p><b>Windows / 浏览器：误关了网页标签，Ctrl+Shift+T 一键找回来</b></p><p>手滑关掉正在看的页面，不用重新搜索、重新登录找入口：</p>\n<ol>\n<li>在 Edge 或 Chrome 里按 Ctrl+Shift+T，最近关掉的标签页会重新打开</li>\n<li>关错了好几个，就多按几次，会按关闭顺序逐个恢复</li>\n<li>如果关掉的是整个浏览器窗口，重新打开浏览器后再按 Ctrl+Shift+T，也能恢复上次的标签页</li>\n</ol>\n<p>*English: Windows / Browser — Reopen a Closed Tab with Ctrl+Shift+T*</p>\n<ol>\n<li>In Edge or Chrome, press Ctrl+Shift+T to reopen the tab you just closed</li>\n<li>Closed several by mistake? Press it again to bring them back one by one, in reverse order</li>\n<li>Closed the whole browser window? Reopen the browser, then press Ctrl+Shift+T to restore your last tabs</li>\n</ol>"
+  },
+  {
+   "date": "2026-12-21",
+   "idx": 2,
+   "title": "Teams：重要的话加粗一下，同事一眼就能看到重点",
+   "tag": "Teams",
+   "topic": "重要的话加粗一下，同事一眼就能看到重点",
+   "category": "Microsoft 365",
+   "module": "Teams 协作",
+   "guid": "4ce21a044f5530f9933f0084843d8444",
+   "link": "https://simonhu668.github.io/it-news/learn/tips.html#tips-2026-12-21",
+   "html": "<p><b>Teams：重要的话加粗一下，同事一眼就能看到重点</b></p><p>发消息时给关键词加格式，不用全用大写或感叹号：</p>\n<ol>\n<li>在输入框里先选中要强调的文字</li>\n<li>按 Ctrl+B 加粗，Ctrl+I 斜体，Ctrl+U 下划线</li>\n<li>再按一次同样的快捷键即可取消格式</li>\n<li>检查一遍重点是否清楚，再按 Enter 发送</li>\n</ol>\n<p>*English: Teams — Bold the Key Point So Colleagues Spot It at a Glance*</p>\n<ol>\n<li>In the message box, select the words you want to emphasise</li>\n<li>Press Ctrl+B for bold, Ctrl+I for italic, or Ctrl+U for underline</li>\n<li>Press the same shortcut again to remove the formatting</li>\n<li>Check the key point is clear, then press Enter to send</li>\n</ol>"
+  },
+  {
+   "date": "2026-12-21",
+   "idx": 1,
+   "title": "Oracle EBS：不要用浏览器的\"后退\"和\"刷新\"，容易把表单弄乱",
+   "tag": "Oracle EBS",
+   "topic": "不要用浏览器的\"后退\"和\"刷新\"，容易把表单弄乱",
+   "category": "Oracle EBS",
+   "module": "导航与帮助",
+   "guid": "71cc2c2b12d19d26f2b422bf2db6ed55",
+   "link": "https://simonhu668.github.io/it-news/learn/tips.html#tips-2026-12-21",
+   "html": "<p><b>Oracle EBS：不要用浏览器的&quot;后退&quot;和&quot;刷新&quot;，容易把表单弄乱</b></p><p>EBS 表单不是普通网页，用浏览器后退/刷新可能丢掉未保存内容或让页面卡住：</p>\n<ol>\n<li>要回到上一个画面，用表单里的菜单、工具栏按钮或关闭当前窗口，不要点浏览器左上角的&quot;后退&quot;</li>\n<li>页面没反应时，先等一会儿、看底部状态栏，不要马上按 F5 刷新</li>\n<li>真的卡住了，先记下当前单据号和你刚输入的内容，再联系 IT，不要反复刷新</li>\n</ol>\n<p>*English: Oracle EBS — Don&#x27;t Use the Browser Back or Refresh Buttons*</p>\n<ol>\n<li>To go back, use the form&#x27;s menus, toolbar buttons, or close the current window — don&#x27;t click the browser&#x27;s Back button</li>\n<li>If the page seems stuck, wait a moment and check the status bar at the bottom instead of pressing F5 right away</li>\n<li>If it stays stuck, note the document number and what you just typed, then contact IT instead of refreshing repeatedly</li>\n</ol>"
+  },
+  {
    "date": "2026-12-20",
    "idx": 3,
    "title": "SharePoint：文件放错地方，用\"移动到\"搬家不用下载重传",
