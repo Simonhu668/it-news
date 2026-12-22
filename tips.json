@@ -2,6 +2,42 @@
  "generated_from": "daily-teams-tips-briefing/briefs",
  "items": [
   {
+   "date": "2026-12-22",
+   "idx": 3,
+   "title": "Outlook：在日历里直接发 Teams 会议，链接自动带上",
+   "tag": "Outlook",
+   "topic": "在日历里直接发 Teams 会议，链接自动带上",
+   "category": "Office 365",
+   "module": "Outlook",
+   "guid": "5404503a4ea87cb901601859ddc061b8",
+   "link": "https://simonhu668.github.io/it-news/learn/tips.html#tips-2026-12-22",
+   "html": "<p><b>Outlook：在日历里直接发 Teams 会议，链接自动带上</b></p><p>不用先去 Teams 建会议、再复制链接贴到邮件里：</p>\n<ol>\n<li>打开 Outlook 日历，点「新建 Teams 会议」（New Teams Meeting）</li>\n<li>填好标题、参会人和时间，会议链接会自动出现在正文里</li>\n<li>写清议程后点「发送」，参会人点链接就能加入</li>\n<li>改时间或取消时，直接在日历里改这个会议并发送更新，大家收到的链接不变</li>\n</ol>\n<p>*English: Outlook — Create a Teams Meeting Straight from Your Calendar*</p>\n<ol>\n<li>Open your Outlook calendar and click &quot;New Teams Meeting&quot;</li>\n<li>Add the title, attendees, and time — the meeting link is added to the body automatically</li>\n<li>Write a short agenda, then click Send; attendees join by clicking the link</li>\n<li>To reschedule or cancel, edit the meeting in your calendar and send the update — the link stays the same</li>\n</ol>"
+  },
+  {
+   "date": "2026-12-22",
+   "idx": 2,
+   "title": "Excel：排序前先选中整张表，别只排一列把数据排乱",
+   "tag": "Excel",
+   "topic": "排序前先选中整张表，别只排一列把数据排乱",
+   "category": "Office 365",
+   "module": "Excel",
+   "guid": "8dab92061cba170d706caffeeb8085d8",
+   "link": "https://simonhu668.github.io/it-news/learn/tips.html#tips-2026-12-22",
+   "html": "<p><b>Excel：排序前先选中整张表，别只排一列把数据排乱</b></p><p>只选中一列排序，其他列不动，整行数据就会错位：</p>\n<ol>\n<li>先点数据区域里任意一个单元格，或按 Ctrl+A 选中整块数据</li>\n<li>点「数据 → 排序」，在弹窗里选要按哪一列排、升序还是降序</li>\n<li>如果 Excel 弹出「扩展选定区域」提示，选「扩展选定区域」再排序</li>\n<li>排完抽查几行，确认每一行的内容还对应得上</li>\n</ol>\n<p>*English: Excel — Select the Whole Table Before Sorting*</p>\n<ol>\n<li>Click any cell in your data, or press Ctrl+A to select the whole block</li>\n<li>Go to Data → Sort, then choose the column and order (ascending or descending)</li>\n<li>If Excel asks about expanding the selection, choose &quot;Expand the selection&quot; before sorting</li>\n<li>Spot-check a few rows afterwards to make sure each row&#x27;s data still lines up</li>\n</ol>"
+  },
+  {
+   "date": "2026-12-22",
+   "idx": 1,
+   "title": "Oracle EBS：输完编码按 Tab，看带出的描述对不对再往下填",
+   "tag": "Oracle EBS",
+   "topic": "输完编码按 Tab，看带出的描述对不对再往下填",
+   "category": "Oracle EBS",
+   "module": "导航与帮助",
+   "guid": "e49831ef487b42470d96d861beec8f83",
+   "link": "https://simonhu668.github.io/it-news/learn/tips.html#tips-2026-12-22",
+   "html": "<p><b>Oracle EBS：输完编码按 Tab，看带出的描述对不对再往下填</b></p><p>编码输错一位，系统可能带出另一个物料/供应商，保存后才发现就麻烦了：</p>\n<ol>\n<li>在编码字段输入编码后，按 Tab 跳到下一个字段，不要直接用鼠标点别处</li>\n<li>看旁边自动带出的名称/描述，确认和你要选的一致</li>\n<li>如果描述为空、报错或对不上，停下来用 Ctrl+L 打开值列表重新选，不要硬保存</li>\n<li>描述确认无误，再继续填后面的字段</li>\n</ol>\n<p>*English: Oracle EBS — After Typing a Code, Press Tab and Check the Description*</p>\n<ol>\n<li>After typing a code, press Tab to move to the next field instead of clicking elsewhere with the mouse</li>\n<li>Check the name or description that appears automatically and make sure it matches what you intended</li>\n<li>If the description is blank, wrong, or shows an error, stop and press Ctrl+L to pick again from the list of values — don&#x27;t force a save</li>\n<li>Continue with the rest of the form only after the description looks right</li>\n</ol>"
+  },
+  {
    "date": "2026-12-21",
    "idx": 3,
    "title": "Windows / 浏览器：误关了网页标签，Ctrl+Shift+T 一键找回来",

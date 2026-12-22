@@ -1,5 +1,47 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<rss version="2.0"><channel><title>ECN 每日小技巧</title><link>https://simonhu668.github.io/it-news/learn/tips.html</link><description>每天 1–3 条中英双语办公提效技巧，一条一帖供 Power Automate 自动发布到 Teams。</description><item><title>Windows / 浏览器：误关了网页标签，Ctrl+Shift+T 一键找回来</title><link>https://simonhu668.github.io/it-news/learn/tips.html#tips-2026-12-21</link><guid isPermaLink="false">044e5be581feb95aa5bd94305a641ec7</guid><pubDate>Mon, 21 Dec 2026 01:10:00 GMT</pubDate><category>Windows</category><category>快捷操作</category><description><![CDATA[<p><b>Windows / 浏览器：误关了网页标签，Ctrl+Shift+T 一键找回来</b></p><p>手滑关掉正在看的页面，不用重新搜索、重新登录找入口：</p>
+<rss version="2.0"><channel><title>ECN 每日小技巧</title><link>https://simonhu668.github.io/it-news/learn/tips.html</link><description>每天 1–3 条中英双语办公提效技巧，一条一帖供 Power Automate 自动发布到 Teams。</description><item><title>Outlook：在日历里直接发 Teams 会议，链接自动带上</title><link>https://simonhu668.github.io/it-news/learn/tips.html#tips-2026-12-22</link><guid isPermaLink="false">5404503a4ea87cb901601859ddc061b8</guid><pubDate>Tue, 22 Dec 2026 01:10:00 GMT</pubDate><category>Office 365</category><category>Outlook</category><description><![CDATA[<p><b>Outlook：在日历里直接发 Teams 会议，链接自动带上</b></p><p>不用先去 Teams 建会议、再复制链接贴到邮件里：</p>
+<ol>
+<li>打开 Outlook 日历，点「新建 Teams 会议」（New Teams Meeting）</li>
+<li>填好标题、参会人和时间，会议链接会自动出现在正文里</li>
+<li>写清议程后点「发送」，参会人点链接就能加入</li>
+<li>改时间或取消时，直接在日历里改这个会议并发送更新，大家收到的链接不变</li>
+</ol>
+<p>*English: Outlook — Create a Teams Meeting Straight from Your Calendar*</p>
+<ol>
+<li>Open your Outlook calendar and click &quot;New Teams Meeting&quot;</li>
+<li>Add the title, attendees, and time — the meeting link is added to the body automatically</li>
+<li>Write a short agenda, then click Send; attendees join by clicking the link</li>
+<li>To reschedule or cancel, edit the meeting in your calendar and send the update — the link stays the same</li>
+</ol>]]></description></item>
+<item><title>Excel：排序前先选中整张表，别只排一列把数据排乱</title><link>https://simonhu668.github.io/it-news/learn/tips.html#tips-2026-12-22</link><guid isPermaLink="false">8dab92061cba170d706caffeeb8085d8</guid><pubDate>Tue, 22 Dec 2026 01:05:00 GMT</pubDate><category>Office 365</category><category>Excel</category><description><![CDATA[<p><b>Excel：排序前先选中整张表，别只排一列把数据排乱</b></p><p>只选中一列排序，其他列不动，整行数据就会错位：</p>
+<ol>
+<li>先点数据区域里任意一个单元格，或按 Ctrl+A 选中整块数据</li>
+<li>点「数据 → 排序」，在弹窗里选要按哪一列排、升序还是降序</li>
+<li>如果 Excel 弹出「扩展选定区域」提示，选「扩展选定区域」再排序</li>
+<li>排完抽查几行，确认每一行的内容还对应得上</li>
+</ol>
+<p>*English: Excel — Select the Whole Table Before Sorting*</p>
+<ol>
+<li>Click any cell in your data, or press Ctrl+A to select the whole block</li>
+<li>Go to Data → Sort, then choose the column and order (ascending or descending)</li>
+<li>If Excel asks about expanding the selection, choose &quot;Expand the selection&quot; before sorting</li>
+<li>Spot-check a few rows afterwards to make sure each row&#x27;s data still lines up</li>
+</ol>]]></description></item>
+<item><title>Oracle EBS：输完编码按 Tab，看带出的描述对不对再往下填</title><link>https://simonhu668.github.io/it-news/learn/tips.html#tips-2026-12-22</link><guid isPermaLink="false">e49831ef487b42470d96d861beec8f83</guid><pubDate>Tue, 22 Dec 2026 01:00:00 GMT</pubDate><category>Oracle EBS</category><category>导航与帮助</category><description><![CDATA[<p><b>Oracle EBS：输完编码按 Tab，看带出的描述对不对再往下填</b></p><p>编码输错一位，系统可能带出另一个物料/供应商，保存后才发现就麻烦了：</p>
+<ol>
+<li>在编码字段输入编码后，按 Tab 跳到下一个字段，不要直接用鼠标点别处</li>
+<li>看旁边自动带出的名称/描述，确认和你要选的一致</li>
+<li>如果描述为空、报错或对不上，停下来用 Ctrl+L 打开值列表重新选，不要硬保存</li>
+<li>描述确认无误，再继续填后面的字段</li>
+</ol>
+<p>*English: Oracle EBS — After Typing a Code, Press Tab and Check the Description*</p>
+<ol>
+<li>After typing a code, press Tab to move to the next field instead of clicking elsewhere with the mouse</li>
+<li>Check the name or description that appears automatically and make sure it matches what you intended</li>
+<li>If the description is blank, wrong, or shows an error, stop and press Ctrl+L to pick again from the list of values — don&#x27;t force a save</li>
+<li>Continue with the rest of the form only after the description looks right</li>
+</ol>]]></description></item>
+<item><title>Windows / 浏览器：误关了网页标签，Ctrl+Shift+T 一键找回来</title><link>https://simonhu668.github.io/it-news/learn/tips.html#tips-2026-12-21</link><guid isPermaLink="false">044e5be581feb95aa5bd94305a641ec7</guid><pubDate>Mon, 21 Dec 2026 01:10:00 GMT</pubDate><category>Windows</category><category>快捷操作</category><description><![CDATA[<p><b>Windows / 浏览器：误关了网页标签，Ctrl+Shift+T 一键找回来</b></p><p>手滑关掉正在看的页面，不用重新搜索、重新登录找入口：</p>
 <ol>
 <li>在 Edge 或 Chrome 里按 Ctrl+Shift+T，最近关掉的标签页会重新打开</li>
 <li>关错了好几个，就多按几次，会按关闭顺序逐个恢复</li>
