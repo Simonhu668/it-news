@@ -170,6 +170,12 @@ a { color:var(--accent); }
 <li>查询：SELECT request_id, phase_code, status_code, started_at FROM (SELECT cr.request_id, cr.phase_code, cr.status_code, TO_CHAR(cr.actual_start_date, &#x27;YYYY-MM-DD HH24:MI&#x27;) AS started_at FROM fnd_concurrent_requests cr JOIN fnd_user u ON cr.requested_by = u.user_id WHERE u.user_name = USER ORDER BY cr.request_id DESC) WHERE ROWNUM &lt;= 10;</li>
 <li>练习：数一数最近 10 条里 status_code 各有几个；再在 WHERE 里加 AND cr.status_code = &#x27;E&#x27; 跑一次，看自己最近有没有出错的请求，贴结果或截图</li>
 </ul>
+<h3>第 18 课（2026-12-22）· BETWEEN ... AND 范围过滤</h3>
+<ul>
+<li>知识点：BETWEEN 小值 AND 大值 把&quot;大于等于且小于等于&quot;写成一句，两个端点都包含；查日期范围时上界常用 TRUNC(SYSDATE) + 1 配合 &lt; ，避免漏掉今天带时分秒的记录——本课先用 BETWEEN 体会包含端点</li>
+<li>查询：SELECT user_name, description, creation_date FROM fnd_user WHERE creation_date BETWEEN TRUNC(SYSDATE) - 90 AND TRUNC(SYSDATE) ORDER BY creation_date DESC;</li>
+<li>练习：把 90 换成 30 再跑一次，对比行数；再想一想今天新建的账号（creation_date 带时分秒）会不会被上界 TRUNC(SYSDATE) 漏掉，贴结果或截图</li>
+</ul>
 <div class="tip">页面由学习材料自动生成，随课程更新同步。</div>
 </div>
 </body>
