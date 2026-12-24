@@ -2,6 +2,42 @@
  "generated_from": "daily-teams-tips-briefing/briefs",
  "items": [
   {
+   "date": "2026-12-24",
+   "idx": 3,
+   "title": "Windows：Win+Alt+R 一键录屏，操作过程录下来发给 IT",
+   "tag": "Windows",
+   "topic": "Win+Alt+R 一键录屏，操作过程录下来发给 IT",
+   "category": "Windows",
+   "module": "快捷操作",
+   "guid": "72c4055e5bd6bd6aee8ff38c77b6e5a8",
+   "link": "https://simonhu668.github.io/it-news/learn/tips.html#tips-2026-12-24",
+   "html": "<p><b>Windows：Win+Alt+R 一键录屏，操作过程录下来发给 IT</b></p><p>报错画面一闪而过、步骤说不清时，录一段视频最管用：</p>\n<ol>\n<li>先打开要录的窗口，按 Win+Alt+R 开始录制（屏幕角落会出现录制计时）</li>\n<li>正常操作一遍，把报错或卡住的画面录进去</li>\n<li>再按 Win+Alt+R 停止，视频自动保存在「视频\\Captures」文件夹</li>\n<li>把视频发给 IT 或贴到 Teams；发送前确认画面里没有不该外发的单据和数据</li>\n</ol>\n<p>*English: Windows — Press Win+Alt+R to Record Your Screen*</p>\n<ol>\n<li>Open the window you want to record and press Win+Alt+R to start (a recording timer appears in the corner)</li>\n<li>Repeat the steps as usual so the error or stuck screen is captured</li>\n<li>Press Win+Alt+R again to stop — the video is saved automatically in the Videos\\Captures folder</li>\n<li>Send the video to IT or post it in Teams, checking first that no sensitive documents or data are visible</li>\n</ol>"
+  },
+  {
+   "date": "2026-12-24",
+   "idx": 2,
+   "title": "Excel：Ctrl+F 点「查找全部」，一次列出所有匹配位置",
+   "tag": "Excel",
+   "topic": "Ctrl+F 点「查找全部」，一次列出所有匹配位置",
+   "category": "Office 365",
+   "module": "Excel",
+   "guid": "8ca4e1286133ffd7b5993d9c08dddb93",
+   "link": "https://simonhu668.github.io/it-news/learn/tips.html#tips-2026-12-24",
+   "html": "<p><b>Excel：Ctrl+F 点「查找全部」，一次列出所有匹配位置</b></p><p>同一个编码在表里出现多次时，不用一个个按 Enter 翻：</p>\n<ol>\n<li>按 Ctrl+F，在「查找内容」里输入要找的编码、单据号或姓名</li>\n<li>点「查找全部」（Find All），下方会列出所有匹配的单元格和所在工作表</li>\n<li>点列表里的任意一行，Excel 直接跳到那个单元格</li>\n<li>列表底部会显示一共找到多少处，先确认数量对不对，再决定要不要批量修改</li>\n</ol>\n<p>*English: Excel — Use Find All to List Every Match at Once*</p>\n<ol>\n<li>Press Ctrl+F and type the code, document number, or name you are looking for</li>\n<li>Click Find All — every matching cell and its sheet is listed below</li>\n<li>Click any row in the list and Excel jumps straight to that cell</li>\n<li>The count at the bottom shows how many matches were found, so you can confirm the number before making bulk changes</li>\n</ol>"
+  },
+  {
+   "date": "2026-12-24",
+   "idx": 1,
+   "title": "Oracle EBS：工具栏图标不用猜，鼠标悬停就显示名称",
+   "tag": "Oracle EBS",
+   "topic": "工具栏图标不用猜，鼠标悬停就显示名称",
+   "category": "Oracle EBS",
+   "module": "导航与帮助",
+   "guid": "fc321e8a38b34f98443dcb1a0b1233fc",
+   "link": "https://simonhu668.github.io/it-news/learn/tips.html#tips-2026-12-24",
+   "html": "<p><b>Oracle EBS：工具栏图标不用猜，鼠标悬停就显示名称</b></p><p>表单上方一排小图标记不住，停一下就知道是干什么的：</p>\n<ol>\n<li>打开任意表单，把鼠标停在工具栏某个图标上，不要点击</li>\n<li>等一两秒，图标旁会弹出提示文字，写明这个按钮的名称和用途</li>\n<li>常见的有保存、查询、清除、附件等，先看清再点，避免误操作</li>\n<li>还是不确定时记下提示文字，问 IT 时直接报名称，对方一听就懂</li>\n</ol>\n<p>*English: Oracle EBS — Hover Over a Toolbar Icon to See What It Does*</p>\n<ol>\n<li>Open any form and rest your mouse over a toolbar icon without clicking</li>\n<li>Wait a second or two — a tooltip pops up with the button&#x27;s name and purpose</li>\n<li>Common ones include Save, Query, Clear, and Attachments; check before you click to avoid mistakes</li>\n<li>If you are still unsure, note the tooltip text and quote it when asking IT — they will know exactly which button you mean</li>\n</ol>"
+  },
+  {
    "date": "2026-12-23",
    "idx": 3,
    "title": "OneDrive：在文件资源管理器里右键分享，不用打开网页版",

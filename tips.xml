@@ -1,5 +1,47 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<rss version="2.0"><channel><title>ECN 每日小技巧</title><link>https://simonhu668.github.io/it-news/learn/tips.html</link><description>每天 1–3 条中英双语办公提效技巧，一条一帖供 Power Automate 自动发布到 Teams。</description><item><title>OneDrive：在文件资源管理器里右键分享，不用打开网页版</title><link>https://simonhu668.github.io/it-news/learn/tips.html#tips-2026-12-23</link><guid isPermaLink="false">738360f096ed624979b995eea40ce580</guid><pubDate>Wed, 23 Dec 2026 01:10:00 GMT</pubDate><category>Microsoft 365</category><category>文件协作（OneDrive / SharePoint）</category><description><![CDATA[<p><b>OneDrive：在文件资源管理器里右键分享，不用打开网页版</b></p><p>文件已经在电脑的 OneDrive 文件夹里，分享不用再登网页：</p>
+<rss version="2.0"><channel><title>ECN 每日小技巧</title><link>https://simonhu668.github.io/it-news/learn/tips.html</link><description>每天 1–3 条中英双语办公提效技巧，一条一帖供 Power Automate 自动发布到 Teams。</description><item><title>Windows：Win+Alt+R 一键录屏，操作过程录下来发给 IT</title><link>https://simonhu668.github.io/it-news/learn/tips.html#tips-2026-12-24</link><guid isPermaLink="false">72c4055e5bd6bd6aee8ff38c77b6e5a8</guid><pubDate>Thu, 24 Dec 2026 01:10:00 GMT</pubDate><category>Windows</category><category>快捷操作</category><description><![CDATA[<p><b>Windows：Win+Alt+R 一键录屏，操作过程录下来发给 IT</b></p><p>报错画面一闪而过、步骤说不清时，录一段视频最管用：</p>
+<ol>
+<li>先打开要录的窗口，按 Win+Alt+R 开始录制（屏幕角落会出现录制计时）</li>
+<li>正常操作一遍，把报错或卡住的画面录进去</li>
+<li>再按 Win+Alt+R 停止，视频自动保存在「视频\Captures」文件夹</li>
+<li>把视频发给 IT 或贴到 Teams；发送前确认画面里没有不该外发的单据和数据</li>
+</ol>
+<p>*English: Windows — Press Win+Alt+R to Record Your Screen*</p>
+<ol>
+<li>Open the window you want to record and press Win+Alt+R to start (a recording timer appears in the corner)</li>
+<li>Repeat the steps as usual so the error or stuck screen is captured</li>
+<li>Press Win+Alt+R again to stop — the video is saved automatically in the Videos\Captures folder</li>
+<li>Send the video to IT or post it in Teams, checking first that no sensitive documents or data are visible</li>
+</ol>]]></description></item>
+<item><title>Excel：Ctrl+F 点「查找全部」，一次列出所有匹配位置</title><link>https://simonhu668.github.io/it-news/learn/tips.html#tips-2026-12-24</link><guid isPermaLink="false">8ca4e1286133ffd7b5993d9c08dddb93</guid><pubDate>Thu, 24 Dec 2026 01:05:00 GMT</pubDate><category>Office 365</category><category>Excel</category><description><![CDATA[<p><b>Excel：Ctrl+F 点「查找全部」，一次列出所有匹配位置</b></p><p>同一个编码在表里出现多次时，不用一个个按 Enter 翻：</p>
+<ol>
+<li>按 Ctrl+F，在「查找内容」里输入要找的编码、单据号或姓名</li>
+<li>点「查找全部」（Find All），下方会列出所有匹配的单元格和所在工作表</li>
+<li>点列表里的任意一行，Excel 直接跳到那个单元格</li>
+<li>列表底部会显示一共找到多少处，先确认数量对不对，再决定要不要批量修改</li>
+</ol>
+<p>*English: Excel — Use Find All to List Every Match at Once*</p>
+<ol>
+<li>Press Ctrl+F and type the code, document number, or name you are looking for</li>
+<li>Click Find All — every matching cell and its sheet is listed below</li>
+<li>Click any row in the list and Excel jumps straight to that cell</li>
+<li>The count at the bottom shows how many matches were found, so you can confirm the number before making bulk changes</li>
+</ol>]]></description></item>
+<item><title>Oracle EBS：工具栏图标不用猜，鼠标悬停就显示名称</title><link>https://simonhu668.github.io/it-news/learn/tips.html#tips-2026-12-24</link><guid isPermaLink="false">fc321e8a38b34f98443dcb1a0b1233fc</guid><pubDate>Thu, 24 Dec 2026 01:00:00 GMT</pubDate><category>Oracle EBS</category><category>导航与帮助</category><description><![CDATA[<p><b>Oracle EBS：工具栏图标不用猜，鼠标悬停就显示名称</b></p><p>表单上方一排小图标记不住，停一下就知道是干什么的：</p>
+<ol>
+<li>打开任意表单，把鼠标停在工具栏某个图标上，不要点击</li>
+<li>等一两秒，图标旁会弹出提示文字，写明这个按钮的名称和用途</li>
+<li>常见的有保存、查询、清除、附件等，先看清再点，避免误操作</li>
+<li>还是不确定时记下提示文字，问 IT 时直接报名称，对方一听就懂</li>
+</ol>
+<p>*English: Oracle EBS — Hover Over a Toolbar Icon to See What It Does*</p>
+<ol>
+<li>Open any form and rest your mouse over a toolbar icon without clicking</li>
+<li>Wait a second or two — a tooltip pops up with the button&#x27;s name and purpose</li>
+<li>Common ones include Save, Query, Clear, and Attachments; check before you click to avoid mistakes</li>
+<li>If you are still unsure, note the tooltip text and quote it when asking IT — they will know exactly which button you mean</li>
+</ol>]]></description></item>
+<item><title>OneDrive：在文件资源管理器里右键分享，不用打开网页版</title><link>https://simonhu668.github.io/it-news/learn/tips.html#tips-2026-12-23</link><guid isPermaLink="false">738360f096ed624979b995eea40ce580</guid><pubDate>Wed, 23 Dec 2026 01:10:00 GMT</pubDate><category>Microsoft 365</category><category>文件协作（OneDrive / SharePoint）</category><description><![CDATA[<p><b>OneDrive：在文件资源管理器里右键分享，不用打开网页版</b></p><p>文件已经在电脑的 OneDrive 文件夹里，分享不用再登网页：</p>
 <ol>
 <li>打开文件资源管理器，找到 OneDrive 文件夹里的文件</li>
 <li>右键点文件，选「共享」（Share）</li>
