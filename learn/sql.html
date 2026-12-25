@@ -176,6 +176,12 @@ a { color:var(--accent); }
 <li>查询：SELECT user_name, description, creation_date FROM fnd_user WHERE creation_date BETWEEN TRUNC(SYSDATE) - 90 AND TRUNC(SYSDATE) ORDER BY creation_date DESC;</li>
 <li>练习：把 90 换成 30 再跑一次，对比行数；再想一想今天新建的账号（creation_date 带时分秒）会不会被上界 TRUNC(SYSDATE) 漏掉，贴结果或截图</li>
 </ul>
+<h3>第 19 课（2026-12-25）· IN 列表过滤</h3>
+<ul>
+<li>知识点：IN (值1, 值2, ...) 表示&quot;等于列表中任意一个&quot;，等价于多个 OR 串起来的等值条件，列表越长越省事；字符串仍用单引号、区分大小写，列表里也可以放 USER 这样的表达式</li>
+<li>查询：SELECT user_name, description, creation_date FROM fnd_user WHERE user_name IN (&#x27;SYSADMIN&#x27;, USER) ORDER BY user_name;</li>
+<li>练习：在列表里再加一个同事的登录名（单引号包住、逗号隔开）跑一次，数一数返回几行；如果少一行，想一想是不是登录名拼写或大小写对不上，贴结果或截图</li>
+</ul>
 <div class="tip">页面由学习材料自动生成，随课程更新同步。</div>
 </div>
 </body>
