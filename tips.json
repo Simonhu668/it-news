@@ -2,6 +2,42 @@
  "generated_from": "daily-teams-tips-briefing/briefs",
  "items": [
   {
+   "date": "2026-12-25",
+   "idx": 3,
+   "title": "Teams：消息可以定时发送，下班后想起的事设明早再发",
+   "tag": "Teams",
+   "topic": "消息可以定时发送，下班后想起的事设明早再发",
+   "category": "Microsoft 365",
+   "module": "Teams 协作",
+   "guid": "2b38b943ffb33eacbf77c1dd9534857c",
+   "link": "https://simonhu668.github.io/it-news/learn/tips.html#tips-2026-12-25",
+   "html": "<p><b>Teams：消息可以定时发送，下班后想起的事设明早再发</b></p><p>晚上想到要提醒同事的事，不用当场打扰他，设好时间自动发：</p>\n<ol>\n<li>在聊天框写好消息，先不要点发送</li>\n<li>右键点发送按钮（或点发送旁的下拉箭头），选 Schedule send（定时发送）</li>\n<li>选好日期和时间，比如明天上午 9 点，确认后消息会排队等待</li>\n<li>到点前想改内容或取消，点这条待发消息旁的 ··· 选编辑或删除即可</li>\n</ol>\n<p>*English: Teams — Schedule a Message to Send Later*</p>\n<ol>\n<li>Type your message in the chat box, but do not send it yet</li>\n<li>Right-click the Send button (or click the drop-down next to it) and choose Schedule send</li>\n<li>Pick the date and time, for example 9 a.m. tomorrow, and confirm — the message will wait in queue</li>\n<li>To change or cancel it before it goes out, click ··· next to the scheduled message and choose Edit or Delete</li>\n</ol>"
+  },
+  {
+   "date": "2026-12-25",
+   "idx": 2,
+   "title": "Outlook：会议时间撞了，点「提议新时间」别只点拒绝",
+   "tag": "Outlook",
+   "topic": "会议时间撞了，点「提议新时间」别只点拒绝",
+   "category": "Office 365",
+   "module": "Outlook",
+   "guid": "07345c262ce4a06f415513eba873806f",
+   "link": "https://simonhu668.github.io/it-news/learn/tips.html#tips-2026-12-25",
+   "html": "<p><b>Outlook：会议时间撞了，点「提议新时间」别只点拒绝</b></p><p>直接拒绝，组织者不知道你什么时候有空；提议一个新时间，事情更容易定下来：</p>\n<ol>\n<li>打开会议邀请，点 Respond（回复）旁的下拉箭头</li>\n<li>选 Propose New Time（提议新时间），挑一个你能参加的时间段</li>\n<li>在留言里简单说明原因，比如「该时段已有客户会议，建议改到下午 3 点」</li>\n<li>点发送，组织者会收到你的建议，由他决定是否改期并通知所有人</li>\n</ol>\n<p>*English: Outlook — Propose a New Time Instead of Just Declining*</p>\n<ol>\n<li>Open the meeting invitation and click the drop-down arrow next to Respond</li>\n<li>Choose Propose New Time and pick a slot when you are available</li>\n<li>Add a brief note, for example: &quot;I have a customer meeting then — could we move to 3 p.m.?&quot;</li>\n<li>Send it; the organizer receives your suggestion and decides whether to reschedule and notify everyone</li>\n</ol>"
+  },
+  {
+   "date": "2026-12-25",
+   "idx": 1,
+   "title": "Oracle EBS：Edit > Clear > Form 清空整个表单，不用关掉重开",
+   "tag": "Oracle EBS",
+   "topic": "Edit > Clear > Form 清空整个表单，不用关掉重开",
+   "category": "Oracle EBS",
+   "module": "导航与帮助",
+   "guid": "ed43733c70057135b89db58ce574c58b",
+   "link": "https://simonhu668.github.io/it-news/learn/tips.html#tips-2026-12-25",
+   "html": "<p><b>Oracle EBS：Edit &gt; Clear &gt; Form 清空整个表单，不用关掉重开</b></p><p>查完一张单想接着查下一张时，清掉重填比关闭再打开快：</p>\n<ol>\n<li>在当前表单点菜单 Edit &gt; Clear &gt; Form，整个表单会恢复成空白</li>\n<li>如果弹出未保存提示，先确认刚才的修改要不要保存，不要随手点放弃</li>\n<li>只想清当前区块、保留其他区块内容时，改选 Edit &gt; Clear &gt; Block</li>\n<li>清空后直接输入新的单据号或查询条件，不用重新进表单、重新选职责</li>\n</ol>\n<p>*English: Oracle EBS — Clear the Whole Form Without Closing It*</p>\n<ol>\n<li>In the current form, go to Edit &gt; Clear &gt; Form to reset the entire form to blank</li>\n<li>If you are prompted about unsaved changes, check whether your edits should be saved before discarding them</li>\n<li>To clear only the current section and keep the rest, choose Edit &gt; Clear &gt; Block instead</li>\n<li>Then enter the new document number or query criteria right away — no need to reopen the form or reselect your responsibility</li>\n</ol>"
+  },
+  {
    "date": "2026-12-24",
    "idx": 3,
    "title": "Windows：Win+Alt+R 一键录屏，操作过程录下来发给 IT",
