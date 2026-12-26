@@ -2,6 +2,42 @@
  "generated_from": "daily-teams-tips-briefing/briefs",
  "items": [
   {
+   "date": "2026-12-26",
+   "idx": 3,
+   "title": "Windows：Win+空格 切换输入法，中英文键盘一键换",
+   "tag": "Windows",
+   "topic": "Win+空格 切换输入法，中英文键盘一键换",
+   "category": "Windows",
+   "module": "快捷操作",
+   "guid": "e643a617deba3d2eb9ed24f683ead9d0",
+   "link": "https://simonhu668.github.io/it-news/learn/tips.html#tips-2026-12-26",
+   "html": "<p><b>Windows：Win+空格 切换输入法，中英文键盘一键换</b></p><p>装了多个输入法/语言键盘时，不用去任务栏角落慢慢点：</p>\n<ol>\n<li>按住 Win 键，再按空格键，屏幕右侧会弹出输入法列表</li>\n<li>继续按空格（Win 不松开）逐个切换，选到想要的那个再松开 Win</li>\n<li>切换后看任务栏右下角的语言标记，确认当前是中文还是英文键盘</li>\n<li>注意：这换的是整个输入法；只想在中文输入法里切中/英文，轻按一下 Shift 即可</li>\n</ol>\n<p>*English: Windows — Press Win+Space to Switch Input Methods*</p>\n<ol>\n<li>Hold the Win key and press Space; the input method list appears on the right</li>\n<li>Keep Win held and press Space to move through the list, then release Win on the one you want</li>\n<li>Check the language indicator at the bottom-right of the taskbar to confirm the current keyboard</li>\n<li>Note: this switches the whole input method; to toggle Chinese/English within a Chinese IME, just tap Shift</li>\n</ol>"
+  },
+  {
+   "date": "2026-12-26",
+   "idx": 2,
+   "title": "PowerPoint：放映时按 B 黑屏，把大家的注意力拉回讲解",
+   "tag": "PowerPoint",
+   "topic": "放映时按 B 黑屏，把大家的注意力拉回讲解",
+   "category": "Office 365",
+   "module": "Outlook",
+   "guid": "0a678ef94512f1b98fa6546dc787dcce",
+   "link": "https://simonhu668.github.io/it-news/learn/tips.html#tips-2026-12-26",
+   "html": "<p><b>PowerPoint：放映时按 B 黑屏，把大家的注意力拉回讲解</b></p><p>讲到要讨论、不用看幻灯片时，一键黑屏比切来切去更利落：</p>\n<ol>\n<li>放映状态下按 B，屏幕立刻变黑，幻灯片不会退出</li>\n<li>讨论完再按一次 B（或按任意键），画面恢复到刚才那一页</li>\n<li>想用白屏当临时白板氛围，按 W 变白，再按一次 W 恢复</li>\n<li>结束放映按 Esc；黑屏/白屏期间翻页键不要乱按，免得恢复时跳了页</li>\n</ol>\n<p>*English: PowerPoint — Press B to Black Out the Screen While Presenting*</p>\n<ol>\n<li>During the slideshow, press B and the screen goes black without exiting the presentation</li>\n<li>Press B again (or any key) to return to the same slide</li>\n<li>Press W for a white screen instead, and W again to restore</li>\n<li>Press Esc to end the show; avoid page keys while blacked out so you do not jump slides on return</li>\n</ol>"
+  },
+  {
+   "date": "2026-12-26",
+   "idx": 1,
+   "title": "Oracle EBS：提交报表只点一次 Submit，页面慢也别连点",
+   "tag": "Oracle EBS",
+   "topic": "提交报表只点一次 Submit，页面慢也别连点",
+   "category": "Oracle EBS",
+   "module": "报表与请求",
+   "guid": "bcf0aad3d4ebc900b2cb657a4ac7411a",
+   "link": "https://simonhu668.github.io/it-news/learn/tips.html#tips-2026-12-26",
+   "html": "<p><b>Oracle EBS：提交报表只点一次 Submit，页面慢也别连点</b></p><p>连点几次，系统就可能把同一份报表跑几次，既占资源又容易拿错结果：</p>\n<ol>\n<li>参数填好后，只点一次 Submit（提交），然后等确认提示出现</li>\n<li>提示里会显示 Request ID，先记下这个编号</li>\n<li>去 View Requests（查看我的请求）里按编号看状态，跑完再点 View Output 看结果</li>\n<li>如果页面长时间没反应、也没看到编号，先去 View Requests 确认有没有提交成功，再决定要不要重新提交；还不确定就把报表名和提交时间发给 IT 查</li>\n</ol>\n<p>*English: Oracle EBS — Click Submit Only Once, Even If the Page Is Slow*</p>\n<ol>\n<li>After filling in the parameters, click Submit once and wait for the confirmation message</li>\n<li>Note down the Request ID shown in the confirmation</li>\n<li>Check its status in View Requests, and open View Output once it has finished</li>\n<li>If the page seems stuck and no ID appears, check View Requests first before resubmitting; if still unsure, send IT the report name and submission time</li>\n</ol>"
+  },
+  {
    "date": "2026-12-25",
    "idx": 3,
    "title": "Teams：消息可以定时发送，下班后想起的事设明早再发",
