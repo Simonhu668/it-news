@@ -60,6 +60,54 @@ a { color:var(--accent); }
 <a class="back" href="https://simonhu668.github.io/it-news/">← 返回 IT 资讯速览</a>
 <h1>每日小技巧</h1>
 <div class="sub">每天 1–3 条中英双语办公提效技巧，轮换 EBS / Outlook / Excel / Teams / SharePoint / Windows，最新在前。</div>
+<div class="day" id="tips-2026-12-27"><div class="dh">💡 2026-12-27</div><p>💡 每日小技巧 · 12月27日</p>
+<p><b>1️⃣ Oracle EBS：提示“记录被锁定”时别反复保存，先看是谁在占用</b></p>
+<p>同一张单据被同事打开编辑时，你再改就会被锁住，硬保存只会一直报错：</p>
+<ol>
+<li>看清提示信息，记下单据号和提示里出现的占用人/时间（如果有显示）</li>
+<li>先别反复点保存，也不要关掉重开硬闯；联系对方确认他是否正在改这张单</li>
+<li>等对方保存并退出该单据后，你再重新查询打开，确认内容是最新版再修改</li>
+<li>如果对方早已退出却仍提示锁定，把单据号、提示原文截图和发生时间发给 IT 处理</li>
+</ol>
+<p>*English: Oracle EBS — If a Record Is Locked, Check Who Is Using It Before Retrying*</p>
+<ol>
+<li>Read the message carefully and note the document number and, if shown, who is holding it and since when</li>
+<li>Do not keep clicking Save or reopen the form to force your way in; check with that colleague whether they are editing it</li>
+<li>Wait until they save and leave the document, then query and open it again to make sure you have the latest version before editing</li>
+<li>If they have already left but it still shows as locked, send IT the document number, a screenshot of the message, and the time it happened</li>
+</ol>
+<p>---</p>
+<p><b>2️⃣ Excel：筛选后求和用 SUBTOTAL，只算看得见的行</b></p>
+<p>用 SUM 筛选后求和，会把被筛掉的行也算进去，结果悄悄变大：</p>
+<ol>
+<li>先给数据加上筛选，只显示你要的那部分行</li>
+<li>在合计单元格输入 =SUBTOTAL(109, 再选中要求和的那一列数据区域，最后补上 ) 按回车</li>
+<li>换一个筛选条件，合计会自动跟着只算当前显示的行</li>
+<li>记住：109 是“求和且忽略隐藏行”；普通 SUM 不受筛选影响，两种别混用</li>
+</ol>
+<p>*English: Excel — Use SUBTOTAL to Sum Only the Rows You Can See After Filtering*</p>
+<ol>
+<li>Filter your data first so only the rows you want are showing</li>
+<li>In the total cell, type =SUBTOTAL(109, select the column range to sum, then add ) and press Enter</li>
+<li>Change the filter and the total updates to count only the rows currently displayed</li>
+<li>Remember: 109 means &quot;sum, ignoring hidden rows&quot;; a plain SUM ignores the filter, so do not mix the two up</li>
+</ol>
+<p>---</p>
+<p><b>3️⃣ Teams：按 Ctrl+/ 打开快捷键清单，不用上网搜</b></p>
+<p>想不起来某个快捷键时，Teams 自己就有一张现成的对照表：</p>
+<ol>
+<li>在 Teams 桌面版里按 Ctrl+/（斜杠键），快捷键清单会直接弹出</li>
+<li>按类别找：聊天、会议、导航都有分组，静音、共享、搜索等都在里面</li>
+<li>看完按 Esc 关掉清单，回到刚才的界面，不会打断正在做的事</li>
+<li>挑一两个最常用的先用起来，比如静音和搜索，用顺了再学下一批</li>
+</ol>
+<p>*English: Teams — Press Ctrl+/ to Open the Keyboard Shortcut List*</p>
+<ol>
+<li>In the Teams desktop app, press Ctrl+/ (slash) and the shortcut list pops up</li>
+<li>Browse by category — chat, meetings, and navigation are grouped, including mute, share, and search</li>
+<li>Press Esc to close the list and return to what you were doing</li>
+<li>Pick one or two you will use most, such as mute and search, and learn the next batch once those feel natural</li>
+</ol></div>
 <div class="day" id="tips-2026-12-26"><div class="dh">💡 2026-12-26</div><p>💡 每日小技巧 · 12月26日</p>
 <p><b>1️⃣ Oracle EBS：提交报表只点一次 Submit，页面慢也别连点</b></p>
 <p>连点几次，系统就可能把同一份报表跑几次，既占资源又容易拿错结果：</p>

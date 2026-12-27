@@ -2,6 +2,42 @@
  "generated_from": "daily-teams-tips-briefing/briefs",
  "items": [
   {
+   "date": "2026-12-27",
+   "idx": 3,
+   "title": "Teams：按 Ctrl+/ 打开快捷键清单，不用上网搜",
+   "tag": "Teams",
+   "topic": "按 Ctrl+/ 打开快捷键清单，不用上网搜",
+   "category": "Microsoft 365",
+   "module": "Teams 协作",
+   "guid": "435a8dda0e03e5dcdf6b4ec9f04cd2cf",
+   "link": "https://simonhu668.github.io/it-news/learn/tips.html#tips-2026-12-27",
+   "html": "<p><b>Teams：按 Ctrl+/ 打开快捷键清单，不用上网搜</b></p><p>想不起来某个快捷键时，Teams 自己就有一张现成的对照表：</p>\n<ol>\n<li>在 Teams 桌面版里按 Ctrl+/（斜杠键），快捷键清单会直接弹出</li>\n<li>按类别找：聊天、会议、导航都有分组，静音、共享、搜索等都在里面</li>\n<li>看完按 Esc 关掉清单，回到刚才的界面，不会打断正在做的事</li>\n<li>挑一两个最常用的先用起来，比如静音和搜索，用顺了再学下一批</li>\n</ol>\n<p>*English: Teams — Press Ctrl+/ to Open the Keyboard Shortcut List*</p>\n<ol>\n<li>In the Teams desktop app, press Ctrl+/ (slash) and the shortcut list pops up</li>\n<li>Browse by category — chat, meetings, and navigation are grouped, including mute, share, and search</li>\n<li>Press Esc to close the list and return to what you were doing</li>\n<li>Pick one or two you will use most, such as mute and search, and learn the next batch once those feel natural</li>\n</ol>"
+  },
+  {
+   "date": "2026-12-27",
+   "idx": 2,
+   "title": "Excel：筛选后求和用 SUBTOTAL，只算看得见的行",
+   "tag": "Excel",
+   "topic": "筛选后求和用 SUBTOTAL，只算看得见的行",
+   "category": "Office 365",
+   "module": "Excel",
+   "guid": "510c04ba18ea9bcbffad859b92f5cd67",
+   "link": "https://simonhu668.github.io/it-news/learn/tips.html#tips-2026-12-27",
+   "html": "<p><b>Excel：筛选后求和用 SUBTOTAL，只算看得见的行</b></p><p>用 SUM 筛选后求和，会把被筛掉的行也算进去，结果悄悄变大：</p>\n<ol>\n<li>先给数据加上筛选，只显示你要的那部分行</li>\n<li>在合计单元格输入 =SUBTOTAL(109, 再选中要求和的那一列数据区域，最后补上 ) 按回车</li>\n<li>换一个筛选条件，合计会自动跟着只算当前显示的行</li>\n<li>记住：109 是“求和且忽略隐藏行”；普通 SUM 不受筛选影响，两种别混用</li>\n</ol>\n<p>*English: Excel — Use SUBTOTAL to Sum Only the Rows You Can See After Filtering*</p>\n<ol>\n<li>Filter your data first so only the rows you want are showing</li>\n<li>In the total cell, type =SUBTOTAL(109, select the column range to sum, then add ) and press Enter</li>\n<li>Change the filter and the total updates to count only the rows currently displayed</li>\n<li>Remember: 109 means &quot;sum, ignoring hidden rows&quot;; a plain SUM ignores the filter, so do not mix the two up</li>\n</ol>"
+  },
+  {
+   "date": "2026-12-27",
+   "idx": 1,
+   "title": "Oracle EBS：提示“记录被锁定”时别反复保存，先看是谁在占用",
+   "tag": "Oracle EBS",
+   "topic": "提示“记录被锁定”时别反复保存，先看是谁在占用",
+   "category": "Oracle EBS",
+   "module": "表单录入与维护",
+   "guid": "b5300db7394cf7128a94c9853ec5d282",
+   "link": "https://simonhu668.github.io/it-news/learn/tips.html#tips-2026-12-27",
+   "html": "<p><b>Oracle EBS：提示“记录被锁定”时别反复保存，先看是谁在占用</b></p><p>同一张单据被同事打开编辑时，你再改就会被锁住，硬保存只会一直报错：</p>\n<ol>\n<li>看清提示信息，记下单据号和提示里出现的占用人/时间（如果有显示）</li>\n<li>先别反复点保存，也不要关掉重开硬闯；联系对方确认他是否正在改这张单</li>\n<li>等对方保存并退出该单据后，你再重新查询打开，确认内容是最新版再修改</li>\n<li>如果对方早已退出却仍提示锁定，把单据号、提示原文截图和发生时间发给 IT 处理</li>\n</ol>\n<p>*English: Oracle EBS — If a Record Is Locked, Check Who Is Using It Before Retrying*</p>\n<ol>\n<li>Read the message carefully and note the document number and, if shown, who is holding it and since when</li>\n<li>Do not keep clicking Save or reopen the form to force your way in; check with that colleague whether they are editing it</li>\n<li>Wait until they save and leave the document, then query and open it again to make sure you have the latest version before editing</li>\n<li>If they have already left but it still shows as locked, send IT the document number, a screenshot of the message, and the time it happened</li>\n</ol>"
+  },
+  {
    "date": "2026-12-26",
    "idx": 3,
    "title": "Windows：Win+空格 切换输入法，中英文键盘一键换",
