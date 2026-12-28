@@ -1,5 +1,47 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<rss version="2.0"><channel><title>ECN 每日小技巧</title><link>https://simonhu668.github.io/it-news/learn/tips.html</link><description>每天 1–3 条中英双语办公提效技巧，一条一帖供 Power Automate 自动发布到 Teams。</description><item><title>Teams：按 Ctrl+/ 打开快捷键清单，不用上网搜</title><link>https://simonhu668.github.io/it-news/learn/tips.html#tips-2026-12-27</link><guid isPermaLink="false">435a8dda0e03e5dcdf6b4ec9f04cd2cf</guid><pubDate>Sun, 27 Dec 2026 01:10:00 GMT</pubDate><category>Microsoft 365</category><category>Teams 协作</category><description><![CDATA[<p><b>Teams：按 Ctrl+/ 打开快捷键清单，不用上网搜</b></p><p>想不起来某个快捷键时，Teams 自己就有一张现成的对照表：</p>
+<rss version="2.0"><channel><title>ECN 每日小技巧</title><link>https://simonhu668.github.io/it-news/learn/tips.html</link><description>每天 1–3 条中英双语办公提效技巧，一条一帖供 Power Automate 自动发布到 Teams。</description><item><title>Windows：文件按 F2 重命名，按 Tab 连着改下一个</title><link>https://simonhu668.github.io/it-news/learn/tips.html#tips-2026-12-28</link><guid isPermaLink="false">19aa6a6ab9ab2088961c4f8caf817a91</guid><pubDate>Mon, 28 Dec 2026 01:10:00 GMT</pubDate><category>Windows</category><category>快捷操作</category><description><![CDATA[<p><b>Windows：文件按 F2 重命名，按 Tab 连着改下一个</b></p><p>整理一堆照片或附件时，不用一个个右键点“重命名”：</p>
+<ol>
+<li>在文件资源管理器里单击选中要改名的文件</li>
+<li>按 F2，文件名会变成可编辑状态，输入新名字</li>
+<li>改完不要按回车，按 Tab，就会直接跳到下一个文件继续改名</li>
+<li>全部改完再按回车或点空白处结束；扩展名（如 .xlsx）不用动，只改前面部分</li>
+</ol>
+<p>*English: Windows — Press F2 to Rename a File, Then Tab to Rename the Next One*</p>
+<ol>
+<li>In File Explorer, click once to select the file you want to rename</li>
+<li>Press F2 so the file name becomes editable, then type the new name</li>
+<li>Instead of pressing Enter, press Tab to move straight to the next file and rename it</li>
+<li>Press Enter or click an empty area when you are done; leave the extension (such as .xlsx) alone and change only the part before it</li>
+</ol>]]></description></item>
+<item><title>Excel：按住 Ctrl 拖动工作表标签，一秒复制整张表</title><link>https://simonhu668.github.io/it-news/learn/tips.html#tips-2026-12-28</link><guid isPermaLink="false">edf86a0e423d9badf1a919ae072fbe89</guid><pubDate>Mon, 28 Dec 2026 01:05:00 GMT</pubDate><category>Office 365</category><category>Excel</category><description><![CDATA[<p><b>Excel：按住 Ctrl 拖动工作表标签，一秒复制整张表</b></p><p>要复制一张表做新月份或备份，不用全选再粘贴：</p>
+<ol>
+<li>把鼠标放在底部要复制的工作表标签上</li>
+<li>按住 Ctrl 键不放，同时把标签往左或往右拖动</li>
+<li>看到标签旁出现小加号时松开鼠标，一张带“(2)”后缀的副本就生成了</li>
+<li>双击新标签改成你要的名字，比如新月份，原表内容完全不受影响</li>
+</ol>
+<p>*English: Excel — Hold Ctrl and Drag a Sheet Tab to Copy the Whole Sheet*</p>
+<ol>
+<li>Place your mouse over the sheet tab at the bottom that you want to copy</li>
+<li>Hold down Ctrl and drag the tab left or right</li>
+<li>Release the mouse when a small plus sign appears next to the tab; a copy with a &quot;(2)&quot; suffix is created</li>
+<li>Double-click the new tab to rename it, for example to the new month; the original sheet stays untouched</li>
+</ol>]]></description></item>
+<item><title>Oracle EBS：关闭表单时弹出“是否保存”，先想清楚再点</title><link>https://simonhu668.github.io/it-news/learn/tips.html#tips-2026-12-28</link><guid isPermaLink="false">9d708b157c7bef79915cf67386ee15c0</guid><pubDate>Mon, 28 Dec 2026 01:00:00 GMT</pubDate><category>Oracle EBS</category><category>表单录入与维护</category><description><![CDATA[<p><b>Oracle EBS：关闭表单时弹出“是否保存”，先想清楚再点</b></p><p>改过内容还没保存就关窗口，系统会问你是否保存，点错了修改就没了：</p>
+<ol>
+<li>看到“Do you want to save the changes you have made?”提示时，先停一下，不要顺手点</li>
+<li>修改是对的、要保留，点 Yes 保存后再关闭</li>
+<li>改错了、不要了，点 No，修改会被丢弃，表单随即关闭</li>
+<li>不确定改了什么，点 Cancel 回到表单检查，确认后再保存或关闭</li>
+</ol>
+<p>*English: Oracle EBS — Pause Before Answering &quot;Save Changes?&quot; When Closing a Form*</p>
+<ol>
+<li>When you see &quot;Do you want to save the changes you have made?&quot;, stop for a moment instead of clicking out of habit</li>
+<li>If your changes are correct and should be kept, click Yes to save before closing</li>
+<li>If the changes were a mistake, click No to discard them and close the form</li>
+<li>If you are not sure what changed, click Cancel to go back and check, then save or close</li>
+</ol>]]></description></item>
+<item><title>Teams：按 Ctrl+/ 打开快捷键清单，不用上网搜</title><link>https://simonhu668.github.io/it-news/learn/tips.html#tips-2026-12-27</link><guid isPermaLink="false">435a8dda0e03e5dcdf6b4ec9f04cd2cf</guid><pubDate>Sun, 27 Dec 2026 01:10:00 GMT</pubDate><category>Microsoft 365</category><category>Teams 协作</category><description><![CDATA[<p><b>Teams：按 Ctrl+/ 打开快捷键清单，不用上网搜</b></p><p>想不起来某个快捷键时，Teams 自己就有一张现成的对照表：</p>
 <ol>
 <li>在 Teams 桌面版里按 Ctrl+/（斜杠键），快捷键清单会直接弹出</li>
 <li>按类别找：聊天、会议、导航都有分组，静音、共享、搜索等都在里面</li>
