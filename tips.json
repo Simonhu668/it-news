@@ -2,6 +2,42 @@
  "generated_from": "daily-teams-tips-briefing/briefs",
  "items": [
   {
+   "date": "2026-12-29",
+   "idx": 3,
+   "title": "Teams：消息发错字，按上箭头就能改上一条",
+   "tag": "Teams",
+   "topic": "消息发错字，按上箭头就能改上一条",
+   "category": "Microsoft 365",
+   "module": "Teams 协作",
+   "guid": "8524c15791fb33c9a2a9185ec9d7af22",
+   "link": "https://simonhu668.github.io/it-news/learn/tips.html#tips-2026-12-29",
+   "html": "<p><b>Teams：消息发错字，按上箭头就能改上一条</b></p><p>刚发出去就发现打错了，不用找菜单，键盘就能改：</p>\n<ol>\n<li>在聊天输入框为空的状态下，按键盘的 ↑ 上箭头键</li>\n<li>你刚发的那条消息会变成可编辑状态，直接改掉错字</li>\n<li>改完按 Enter 或点对勾保存，消息就更新了</li>\n<li>输入框里已经打了字时先清空再按 ↑；更早的消息则点消息旁的 ··· → 编辑</li>\n</ol>\n<p>*English: Teams — Press the Up Arrow to Edit the Message You Just Sent*</p>\n<ol>\n<li>With the chat compose box empty, press the ↑ Up arrow key on your keyboard</li>\n<li>The message you just sent becomes editable, so you can fix the typo right away</li>\n<li>Press Enter or click the tick to save, and the message is updated</li>\n<li>If you have already typed something in the box, clear it first; for older messages, use ··· → Edit next to the message</li>\n</ol>"
+  },
+  {
+   "date": "2026-12-29",
+   "idx": 2,
+   "title": "Outlook：把邮件拖到日历图标上，直接变成会议邀请",
+   "tag": "Outlook",
+   "topic": "把邮件拖到日历图标上，直接变成会议邀请",
+   "category": "Office 365",
+   "module": "Outlook",
+   "guid": "4df0ba1b63933632c8c18f806bf5bab7",
+   "link": "https://simonhu668.github.io/it-news/learn/tips.html#tips-2026-12-29",
+   "html": "<p><b>Outlook：把邮件拖到日历图标上，直接变成会议邀请</b></p><p>邮件里说要开会讨论，不用新建会议再把内容抄一遍：</p>\n<ol>\n<li>在收件箱里选中那封邮件，按住鼠标左键不放</li>\n<li>把它拖到左侧导航栏的“日历”图标上再松开</li>\n<li>Outlook 会新建一个会议，邮件主题和正文已经自动带进来，附件也在</li>\n<li>补上参会人、日期和时间，点“发送”即可；原邮件还在收件箱里，不受影响</li>\n</ol>\n<p>*English: Outlook — Drag an Email onto the Calendar Icon to Turn It into a Meeting*</p>\n<ol>\n<li>Select the email in your inbox and hold down the left mouse button</li>\n<li>Drag it onto the Calendar icon in the left navigation bar and release</li>\n<li>Outlook creates a new meeting with the email subject, body and attachments already included</li>\n<li>Add the attendees, date and time, then click Send; the original email stays in your inbox untouched</li>\n</ol>"
+  },
+  {
+   "date": "2026-12-29",
+   "idx": 1,
+   "title": "Oracle EBS：查询时多填几个条件，就是同时满足才显示",
+   "tag": "Oracle EBS",
+   "topic": "查询时多填几个条件，就是同时满足才显示",
+   "category": "Oracle EBS",
+   "module": "查询与筛选",
+   "guid": "fa2e502facc5023ca725a3e6def20c89",
+   "link": "https://simonhu668.github.io/it-news/learn/tips.html#tips-2026-12-29",
+   "html": "<p><b>Oracle EBS：查询时多填几个条件，就是同时满足才显示</b></p><p>想把结果缩到正好要找的那几条，不用查出来再慢慢翻：</p>\n<ol>\n<li>按 F11 进入查询模式，在几个字段里同时填条件，比如供应商 + 日期范围 + 状态</li>\n<li>按 Ctrl+F11 执行查询，显示的记录必须同时满足你填的每一个条件</li>\n<li>查不到记录时，先删掉一个最不确定的条件再查，范围就会放宽</li>\n<li>条件填得越准结果越少；拿不准的字段宁可留空，不要猜一个填上去</li>\n</ol>\n<p>*English: Oracle EBS — Fill In Several Query Fields to Match All of Them at Once*</p>\n<ol>\n<li>Press F11 to enter query mode, then enter conditions in several fields, such as supplier + date range + status</li>\n<li>Press Ctrl+F11 to run the query; every record shown must match all the conditions you entered</li>\n<li>If nothing is found, remove the least certain condition and query again to widen the search</li>\n<li>More accurate conditions mean fewer results; leave a field blank rather than guessing a value</li>\n</ol>"
+  },
+  {
    "date": "2026-12-28",
    "idx": 3,
    "title": "Windows：文件按 F2 重命名，按 Tab 连着改下一个",

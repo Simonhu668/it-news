@@ -1,5 +1,47 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<rss version="2.0"><channel><title>ECN 每日小技巧</title><link>https://simonhu668.github.io/it-news/learn/tips.html</link><description>每天 1–3 条中英双语办公提效技巧，一条一帖供 Power Automate 自动发布到 Teams。</description><item><title>Windows：文件按 F2 重命名，按 Tab 连着改下一个</title><link>https://simonhu668.github.io/it-news/learn/tips.html#tips-2026-12-28</link><guid isPermaLink="false">19aa6a6ab9ab2088961c4f8caf817a91</guid><pubDate>Mon, 28 Dec 2026 01:10:00 GMT</pubDate><category>Windows</category><category>快捷操作</category><description><![CDATA[<p><b>Windows：文件按 F2 重命名，按 Tab 连着改下一个</b></p><p>整理一堆照片或附件时，不用一个个右键点“重命名”：</p>
+<rss version="2.0"><channel><title>ECN 每日小技巧</title><link>https://simonhu668.github.io/it-news/learn/tips.html</link><description>每天 1–3 条中英双语办公提效技巧，一条一帖供 Power Automate 自动发布到 Teams。</description><item><title>Teams：消息发错字，按上箭头就能改上一条</title><link>https://simonhu668.github.io/it-news/learn/tips.html#tips-2026-12-29</link><guid isPermaLink="false">8524c15791fb33c9a2a9185ec9d7af22</guid><pubDate>Tue, 29 Dec 2026 01:10:00 GMT</pubDate><category>Microsoft 365</category><category>Teams 协作</category><description><![CDATA[<p><b>Teams：消息发错字，按上箭头就能改上一条</b></p><p>刚发出去就发现打错了，不用找菜单，键盘就能改：</p>
+<ol>
+<li>在聊天输入框为空的状态下，按键盘的 ↑ 上箭头键</li>
+<li>你刚发的那条消息会变成可编辑状态，直接改掉错字</li>
+<li>改完按 Enter 或点对勾保存，消息就更新了</li>
+<li>输入框里已经打了字时先清空再按 ↑；更早的消息则点消息旁的 ··· → 编辑</li>
+</ol>
+<p>*English: Teams — Press the Up Arrow to Edit the Message You Just Sent*</p>
+<ol>
+<li>With the chat compose box empty, press the ↑ Up arrow key on your keyboard</li>
+<li>The message you just sent becomes editable, so you can fix the typo right away</li>
+<li>Press Enter or click the tick to save, and the message is updated</li>
+<li>If you have already typed something in the box, clear it first; for older messages, use ··· → Edit next to the message</li>
+</ol>]]></description></item>
+<item><title>Outlook：把邮件拖到日历图标上，直接变成会议邀请</title><link>https://simonhu668.github.io/it-news/learn/tips.html#tips-2026-12-29</link><guid isPermaLink="false">4df0ba1b63933632c8c18f806bf5bab7</guid><pubDate>Tue, 29 Dec 2026 01:05:00 GMT</pubDate><category>Office 365</category><category>Outlook</category><description><![CDATA[<p><b>Outlook：把邮件拖到日历图标上，直接变成会议邀请</b></p><p>邮件里说要开会讨论，不用新建会议再把内容抄一遍：</p>
+<ol>
+<li>在收件箱里选中那封邮件，按住鼠标左键不放</li>
+<li>把它拖到左侧导航栏的“日历”图标上再松开</li>
+<li>Outlook 会新建一个会议，邮件主题和正文已经自动带进来，附件也在</li>
+<li>补上参会人、日期和时间，点“发送”即可；原邮件还在收件箱里，不受影响</li>
+</ol>
+<p>*English: Outlook — Drag an Email onto the Calendar Icon to Turn It into a Meeting*</p>
+<ol>
+<li>Select the email in your inbox and hold down the left mouse button</li>
+<li>Drag it onto the Calendar icon in the left navigation bar and release</li>
+<li>Outlook creates a new meeting with the email subject, body and attachments already included</li>
+<li>Add the attendees, date and time, then click Send; the original email stays in your inbox untouched</li>
+</ol>]]></description></item>
+<item><title>Oracle EBS：查询时多填几个条件，就是同时满足才显示</title><link>https://simonhu668.github.io/it-news/learn/tips.html#tips-2026-12-29</link><guid isPermaLink="false">fa2e502facc5023ca725a3e6def20c89</guid><pubDate>Tue, 29 Dec 2026 01:00:00 GMT</pubDate><category>Oracle EBS</category><category>查询与筛选</category><description><![CDATA[<p><b>Oracle EBS：查询时多填几个条件，就是同时满足才显示</b></p><p>想把结果缩到正好要找的那几条，不用查出来再慢慢翻：</p>
+<ol>
+<li>按 F11 进入查询模式，在几个字段里同时填条件，比如供应商 + 日期范围 + 状态</li>
+<li>按 Ctrl+F11 执行查询，显示的记录必须同时满足你填的每一个条件</li>
+<li>查不到记录时，先删掉一个最不确定的条件再查，范围就会放宽</li>
+<li>条件填得越准结果越少；拿不准的字段宁可留空，不要猜一个填上去</li>
+</ol>
+<p>*English: Oracle EBS — Fill In Several Query Fields to Match All of Them at Once*</p>
+<ol>
+<li>Press F11 to enter query mode, then enter conditions in several fields, such as supplier + date range + status</li>
+<li>Press Ctrl+F11 to run the query; every record shown must match all the conditions you entered</li>
+<li>If nothing is found, remove the least certain condition and query again to widen the search</li>
+<li>More accurate conditions mean fewer results; leave a field blank rather than guessing a value</li>
+</ol>]]></description></item>
+<item><title>Windows：文件按 F2 重命名，按 Tab 连着改下一个</title><link>https://simonhu668.github.io/it-news/learn/tips.html#tips-2026-12-28</link><guid isPermaLink="false">19aa6a6ab9ab2088961c4f8caf817a91</guid><pubDate>Mon, 28 Dec 2026 01:10:00 GMT</pubDate><category>Windows</category><category>快捷操作</category><description><![CDATA[<p><b>Windows：文件按 F2 重命名，按 Tab 连着改下一个</b></p><p>整理一堆照片或附件时，不用一个个右键点“重命名”：</p>
 <ol>
 <li>在文件资源管理器里单击选中要改名的文件</li>
 <li>按 F2，文件名会变成可编辑状态，输入新名字</li>
