@@ -2,6 +2,42 @@
  "generated_from": "daily-teams-tips-briefing/briefs",
  "items": [
   {
+   "date": "2026-12-30",
+   "idx": 3,
+   "title": "OneDrive：同步大文件拖慢网络时，先暂停同步",
+   "tag": "OneDrive",
+   "topic": "同步大文件拖慢网络时，先暂停同步",
+   "category": "Microsoft 365",
+   "module": "文件协作（OneDrive / SharePoint）",
+   "guid": "af8ef25f94bf37bb7a1787c22125a998",
+   "link": "https://simonhu668.github.io/it-news/learn/tips.html#tips-2026-12-30",
+   "html": "<p><b>OneDrive：同步大文件拖慢网络时，先暂停同步</b></p><p>开会或赶工时 OneDrive 在后台同步大文件，可以先让它歇一会儿：</p>\n<ol>\n<li>点击任务栏右下角的 OneDrive 云朵图标</li>\n<li>点右上角的齿轮图标（帮助和设置）</li>\n<li>选择“暂停同步”，再选暂停 2 小时、8 小时或 24 小时</li>\n<li>到时间会自动恢复；想提前恢复，同样位置点“恢复同步”即可</li>\n</ol>\n<p>*English: OneDrive — Pause Syncing When Large Files Slow Down Your Network*</p>\n<ol>\n<li>Click the OneDrive cloud icon in the bottom-right corner of the taskbar</li>\n<li>Click the gear icon (Help &amp; Settings) in the top-right</li>\n<li>Choose Pause syncing, then pick 2 hours, 8 hours or 24 hours</li>\n<li>Syncing resumes automatically when the time is up; to resume earlier, click Resume syncing in the same place</li>\n</ol>"
+  },
+  {
+   "date": "2026-12-30",
+   "idx": 2,
+   "title": "Excel：用 TRIM 一键清掉导入数据里多余的空格",
+   "tag": "Excel",
+   "topic": "用 TRIM 一键清掉导入数据里多余的空格",
+   "category": "Office 365",
+   "module": "Excel",
+   "guid": "5b57e87b4549af7db7431e80ec187aa6",
+   "link": "https://simonhu668.github.io/it-news/learn/tips.html#tips-2026-12-30",
+   "html": "<p><b>Excel：用 TRIM 一键清掉导入数据里多余的空格</b></p><p>从系统导出或复制过来的名称、编码常带空格，导致查找对不上：</p>\n<ol>\n<li>在旁边一列的第一个单元格输入公式 =TRIM(A2)（A2 换成你的数据所在单元格）</li>\n<li>按 Enter 后，把公式向下填充到整列</li>\n<li>清理后的结果会去掉首尾空格，中间连续多个空格也会变成一个</li>\n<li>确认无误后，复制这一列，用“选择性粘贴 → 数值”粘回原列，再删掉辅助列</li>\n</ol>\n<p>*English: Excel — Use TRIM to Remove Extra Spaces from Imported Data*</p>\n<ol>\n<li>In the first cell of a helper column, enter the formula =TRIM(A2), replacing A2 with your data cell</li>\n<li>Press Enter, then fill the formula down the whole column</li>\n<li>The cleaned result removes leading and trailing spaces, and turns multiple spaces in the middle into one</li>\n<li>Once checked, copy the column and use Paste Special → Values to paste it back over the original, then delete the helper column</li>\n</ol>"
+  },
+  {
+   "date": "2026-12-30",
+   "idx": 1,
+   "title": "Oracle EBS：工作清单里勾选多条通知，一次批量批准",
+   "tag": "Oracle EBS",
+   "topic": "工作清单里勾选多条通知，一次批量批准",
+   "category": "Oracle EBS",
+   "module": "审批与通知",
+   "guid": "51954e25ea1a7bcfbe55c5f58e9671ab",
+   "link": "https://simonhu668.github.io/it-news/learn/tips.html#tips-2026-12-30",
+   "html": "<p><b>Oracle EBS：工作清单里勾选多条通知，一次批量批准</b></p><p>年底审批扎堆时，不用一条条打开再批准：</p>\n<ol>\n<li>打开工作清单（Worklist），先看清每条通知的主题，确认都是可以直接批准的</li>\n<li>勾选要一起处理的那几条通知前面的复选框</li>\n<li>点页面上的“批准”（Approve）按钮，勾选的通知会一次处理完</li>\n<li>需要写审批意见、或要先看单据详情的，不要批量，点标题单独打开处理</li>\n</ol>\n<p>*English: Oracle EBS — Select Several Notifications in the Worklist and Approve Them Together*</p>\n<ol>\n<li>Open the Worklist and check each notification subject first, making sure they can all be approved directly</li>\n<li>Tick the checkbox in front of each notification you want to handle together</li>\n<li>Click the Approve button on the page to process all the selected notifications at once</li>\n<li>If you need to add comments or check the document details first, do not batch it — click the subject and handle it individually</li>\n</ol>"
+  },
+  {
    "date": "2026-12-29",
    "idx": 3,
    "title": "Teams：消息发错字，按上箭头就能改上一条",
