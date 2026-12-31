@@ -2,6 +2,42 @@
  "generated_from": "daily-teams-tips-briefing/briefs",
  "items": [
   {
+   "date": "2026-12-31",
+   "idx": 3,
+   "title": "Word：长文档用导航窗格按标题一键跳转",
+   "tag": "Word",
+   "topic": "长文档用导航窗格按标题一键跳转",
+   "category": "Office 365",
+   "module": "Outlook",
+   "guid": "78b5dc76943aa42b23af5d2c527fd8df",
+   "link": "https://simonhu668.github.io/it-news/learn/tips.html#tips-2026-12-31",
+   "html": "<p><b>Word：长文档用导航窗格按标题一键跳转</b></p><p>几十页的文档不用一直滚动找章节，导航窗格里点标题就到：</p>\n<ol>\n<li>按 Ctrl+F 打开导航窗格（或在“视图”选项卡勾选“导航窗格”）</li>\n<li>点窗格顶部的“标题”（Headings）选项卡，文档的章节标题会列成目录</li>\n<li>点击任意标题，光标立刻跳到对应章节</li>\n<li>前提：章节标题要用“标题 1 / 标题 2”等标题样式排版，导航窗格才认得出来</li>\n</ol>\n<p>*English: Word — Jump to a Section by Heading with the Navigation Pane*</p>\n<ol>\n<li>Press Ctrl+F to open the Navigation Pane (or tick Navigation Pane on the View tab)</li>\n<li>Click the Headings tab at the top of the pane; the document&#x27;s section headings appear as an outline</li>\n<li>Click any heading and the cursor jumps straight to that section</li>\n<li>Note: section titles must use Heading 1 / Heading 2 styles for the pane to recognize them</li>\n</ol>"
+  },
+  {
+   "date": "2026-12-31",
+   "idx": 2,
+   "title": "Teams：看不懂的外文消息，点“翻译”直接看中文",
+   "tag": "Teams",
+   "topic": "看不懂的外文消息，点“翻译”直接看中文",
+   "category": "Microsoft 365",
+   "module": "Teams 协作",
+   "guid": "f71909b352925115bd64ae130a8e19dc",
+   "link": "https://simonhu668.github.io/it-news/learn/tips.html#tips-2026-12-31",
+   "html": "<p><b>Teams：看不懂的外文消息，点“翻译”直接看中文</b></p><p>收到英文或其他语言的消息，不用复制到翻译软件里：</p>\n<ol>\n<li>把鼠标移到那条消息上，点右上角的“···”（更多选项）</li>\n<li>在菜单里选择“翻译”（Translate）</li>\n<li>消息会直接在原位置显示为你设置的语言</li>\n<li>想对照原文，再点一次“···”，选择“显示原文”（Show original）即可</li>\n</ol>\n<p>*English: Teams — Translate a Message in Another Language Right in the Chat*</p>\n<ol>\n<li>Hover over the message and click the ··· (More options) at its top-right</li>\n<li>Choose Translate from the menu</li>\n<li>The message is shown in your language, right where it is</li>\n<li>To compare with the original, click ··· again and choose Show original</li>\n</ol>"
+  },
+  {
+   "date": "2026-12-31",
+   "idx": 1,
+   "title": "Oracle EBS：提交报表前，先核对参数里的期间和日期默认值",
+   "tag": "Oracle EBS",
+   "topic": "提交报表前，先核对参数里的期间和日期默认值",
+   "category": "Oracle EBS",
+   "module": "报表与请求",
+   "guid": "ad08d97ec43f311fa49ec020f0645c76",
+   "link": "https://simonhu668.github.io/it-news/learn/tips.html#tips-2026-12-31",
+   "html": "<p><b>Oracle EBS：提交报表前，先核对参数里的期间和日期默认值</b></p><p>报表参数常带默认值，年末跑数时最容易选错期间、跑错月份：</p>\n<ol>\n<li>在提交请求（Submit Request）选好报表后，先别急着点 Submit</li>\n<li>逐项看参数窗口里的期间、起止日期、组织/公司等字段，确认是这次要跑的范围</li>\n<li>默认值不对就改过来；不确定的参数先问清楚，不要带着疑问提交</li>\n<li>确认无误再点 Submit，并记下 Request ID，方便之后查状态</li>\n</ol>\n<p>*English: Oracle EBS — Check the Period and Date Defaults Before Submitting a Report*</p>\n<ol>\n<li>After choosing the report in Submit Request, do not click Submit straight away</li>\n<li>Go through the parameters window and check the period, start/end dates, organization/company and similar fields to make sure they match the range you need this time</li>\n<li>Change any default that is wrong; if a parameter is unclear, ask first instead of submitting with a guess</li>\n<li>Once everything checks out, click Submit and note down the Request ID so you can track its status later</li>\n</ol>"
+  },
+  {
    "date": "2026-12-30",
    "idx": 3,
    "title": "OneDrive：同步大文件拖慢网络时，先暂停同步",
