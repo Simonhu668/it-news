@@ -188,6 +188,12 @@ a { color:var(--accent); }
 <li>查询：SELECT responsibility_name, assignment_count, user_count FROM (SELECT r.responsibility_name AS responsibility_name, COUNT(*) AS assignment_count, COUNT(DISTINCT g.user_id) AS user_count FROM fnd_user_resp_groups g JOIN fnd_responsibility_tl r ON g.responsibility_id = r.responsibility_id WHERE r.language = USERENV(&#x27;LANG&#x27;) AND SYSDATE BETWEEN g.start_date AND NVL(g.end_date, SYSDATE) GROUP BY r.responsibility_name ORDER BY COUNT(DISTINCT g.user_id) DESC) WHERE ROWNUM &lt;= 10;</li>
 <li>练习：看前 10 行里 assignment_count 和 user_count 有没有不相等的，有的话想一想为什么同一人会有多行记录，贴结果或截图</li>
 </ul>
+<h3>第 21 课（2027-01-01）· AND / OR 与括号优先级</h3>
+<ul>
+<li>知识点：AND 表示两个条件都要成立，OR 表示任一成立即可；AND 比 OR 先算，所以混用时用括号把想要的分组写清楚，避免查出意料之外的行</li>
+<li>查询：SELECT user_name, description, end_date FROM fnd_user WHERE (user_name = &#x27;SYSADMIN&#x27; OR user_name = USER) AND (end_date IS NULL OR end_date &gt;= SYSDATE) ORDER BY user_name;</li>
+<li>练习：把第一组括号去掉再跑一次，对比返回行数；想一想为什么去掉括号后意思会变，贴结果或截图</li>
+</ul>
 <div class="tip">页面由学习材料自动生成，随课程更新同步。</div>
 </div>
 </body>
