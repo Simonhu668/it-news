@@ -2,6 +2,42 @@
  "generated_from": "daily-teams-tips-briefing/briefs",
  "items": [
   {
+   "date": "2027-01-01",
+   "idx": 3,
+   "title": "Outlook 日历：Ctrl+G 直接跳到任意日期",
+   "tag": "Outlook 日历",
+   "topic": "Ctrl+G 直接跳到任意日期",
+   "category": "Office 365",
+   "module": "Outlook",
+   "guid": "659b6fa381739fd0468bbf7169d7c26d",
+   "link": "https://simonhu668.github.io/it-news/learn/tips.html#tips-2027-01-01",
+   "html": "<p><b>Outlook 日历：Ctrl+G 直接跳到任意日期</b></p><ol>\n<li>打开日历，按 Ctrl+G 弹出&quot;转到日期&quot;（Go to Date）窗口。</li>\n<li>输入或选择目标日期（如 2027 年某个会议日），点确定。</li>\n<li>日历立刻跳到那一天，不用一页页翻月份。</li>\n<li>排新年计划、查往年同一天安排时特别省时。</li>\n</ol>\n<p>*English: Outlook Calendar — Jump to any date with Ctrl+G*</p>\n<ol>\n<li>*Open the calendar and press Ctrl+G to open Go to Date.*</li>\n<li>*Type or pick the date you want, then click OK.*</li>\n<li>*The calendar jumps straight there — no paging through months.*</li>\n<li>*Handy for planning the new year or checking the same day last year.*</li>\n</ol>"
+  },
+  {
+   "date": "2027-01-01",
+   "idx": 2,
+   "title": "Excel：UNIQUE 一键提取不重复名单",
+   "tag": "Excel",
+   "topic": "UNIQUE 一键提取不重复名单",
+   "category": "Office 365",
+   "module": "Excel",
+   "guid": "8d79c755d564d1dfd080b26a2d3e6dfb",
+   "link": "https://simonhu668.github.io/it-news/learn/tips.html#tips-2027-01-01",
+   "html": "<p><b>Excel：UNIQUE 一键提取不重复名单</b></p><ol>\n<li>在空白单元格输入 <span class=\"code\">=UNIQUE(A2:A100)</span>（把范围换成你的数据列）。</li>\n<li>按 Enter，不重复的值会自动向下展开成一列，原数据不用改动。</li>\n<li>想同时按字母/数字排序，可套一层：<span class=\"code\">=SORT(UNIQUE(A2:A100))</span>。</li>\n<li>注意：展开区域下方要留空，否则会出现 #SPILL! 错误，先清掉挡路的内容即可。</li>\n</ol>\n<p>*English: Excel — Extract a unique list with UNIQUE*</p>\n<ol>\n<li>*In a blank cell, type <span class=\"code\">=UNIQUE(A2:A100)</span>, adjusting the range to your data.*</li>\n<li>*Press Enter; the distinct values spill down automatically, leaving the source untouched.*</li>\n<li>*To sort at the same time, wrap it: <span class=\"code\">=SORT(UNIQUE(A2:A100))</span>.*</li>\n<li>*Keep the cells below empty, or you&#x27;ll get a #SPILL! error — clear the blocking cells to fix it.*</li>\n</ol>"
+  },
+  {
+   "date": "2027-01-01",
+   "idx": 1,
+   "title": "Oracle EBS：审批前先打开通知附件，别只看摘要就点批准",
+   "tag": "Oracle EBS",
+   "topic": "审批前先打开通知附件，别只看摘要就点批准",
+   "category": "Oracle EBS",
+   "module": "审批与通知",
+   "guid": "6ea0cd7fe12a27624b8d4ca5daa4eada",
+   "link": "https://simonhu668.github.io/it-news/learn/tips.html#tips-2027-01-01",
+   "html": "<p><b>Oracle EBS：审批前先打开通知附件，别只看摘要就点批准</b></p><ol>\n<li>打开待审批通知，先看清单据类型、金额和申请原因。</li>\n<li>页面下方如有附件（Attachments），逐个点开核对发票、报价单或说明文件。</li>\n<li>附件与摘要对不上、或缺关键文件时，先用 Request More Information 请申请人补充，不要直接批准。</li>\n<li>核对无误后再点 Approve；需要说明时在 Comments 里写一句依据，方便日后追溯。</li>\n</ol>\n<p>*English: Oracle EBS — Check notification attachments before approving*</p>\n<ol>\n<li>*Open the notification and review the document type, amount, and reason.*</li>\n<li>*Open every attachment below (invoices, quotations, supporting files) and verify the details.*</li>\n<li>*If anything is missing or doesn&#x27;t match, use Request More Information instead of approving.*</li>\n<li>*Approve only after checking, and add a short note in Comments for the audit trail.*</li>\n</ol>"
+  },
+  {
    "date": "2026-12-31",
    "idx": 3,
    "title": "Word：长文档用导航窗格按标题一键跳转",
