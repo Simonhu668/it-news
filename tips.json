@@ -2,6 +2,42 @@
  "generated_from": "daily-teams-tips-briefing/briefs",
  "items": [
   {
+   "date": "2027-01-02",
+   "idx": 3,
+   "title": "Windows：Alt+F4 一键关窗口",
+   "tag": "Windows",
+   "topic": "Alt+F4 一键关窗口",
+   "category": "Windows",
+   "module": "快捷操作",
+   "guid": "0b1bf1385753a552bbd642af7f7f7e9b",
+   "link": "https://simonhu668.github.io/it-news/learn/tips.html#tips-2027-01-02",
+   "html": "<p><b>Windows：Alt+F4 一键关窗口</b></p><ol>\n<li>鼠标点一下要关的窗口，让它成为当前窗口。</li>\n<li>按 Alt+F4，窗口直接关闭，不用去够右上角的 ×。</li>\n<li>如果有未保存内容，会先弹保存提示，选保存或不保存即可。</li>\n<li>桌面上没有任何窗口时按 Alt+F4，会弹出关机选项，注意别误触。</li>\n</ol>\n<p>*English: Close a window with Alt+F4 in Windows*</p>\n<ol>\n<li>Click the window you want to close to make it active.</li>\n<li>Press Alt+F4 to close it, no need to reach for the × in the corner.</li>\n<li>If there is unsaved work, you will be prompted to save first.</li>\n<li>Pressing Alt+F4 on an empty desktop opens the shutdown options, so take care.</li>\n</ol>"
+  },
+  {
+   "date": "2027-01-02",
+   "idx": 2,
+   "title": "Teams：频道发帖加个主题标题，方便日后搜索",
+   "tag": "Teams",
+   "topic": "频道发帖加个主题标题，方便日后搜索",
+   "category": "Microsoft 365",
+   "module": "Teams 协作",
+   "guid": "6fc46ce0a3d9179c079a9f03db76368d",
+   "link": "https://simonhu668.github.io/it-news/learn/tips.html#tips-2027-01-02",
+   "html": "<p><b>Teams：频道发帖加个主题标题，方便日后搜索</b></p><ol>\n<li>在频道点「新建帖子 / Start a post」，先别急着打正文。</li>\n<li>点格式按钮（带笔的 A），选「添加主题 / Add subject」。</li>\n<li>写一句短标题，如「1月盘点安排」，正文再写细节。</li>\n<li>日后搜标题关键词，就能快速找到这条帖子，不用翻聊天记录。</li>\n</ol>\n<p>*English: Add a subject line to Teams channel posts*</p>\n<ol>\n<li>In the channel, click &quot;Start a post&quot; and hold off on the body text.</li>\n<li>Click the Format button (the A with a pen) and choose &quot;Add subject&quot;.</li>\n<li>Write a short title, e.g. &quot;January stocktake plan&quot;, then add details in the body.</li>\n<li>Later, search the title keywords to find the post quickly instead of scrolling.</li>\n</ol>"
+  },
+  {
+   "date": "2027-01-02",
+   "idx": 1,
+   "title": "Oracle EBS：字段变灰不是故障，是不让改",
+   "tag": "Oracle EBS",
+   "topic": "字段变灰不是故障，是不让改",
+   "category": "Oracle EBS",
+   "module": "导航与帮助",
+   "guid": "0b42c15fbab86ce5262d4afdf84abba8",
+   "link": "https://simonhu668.github.io/it-news/learn/tips.html#tips-2027-01-02",
+   "html": "<p><b>Oracle EBS：字段变灰不是故障，是不让改</b></p><ol>\n<li>灰色字段点不进去、敲不了字，通常是单据状态已定（如已审批、已关闭）或当前职责没有修改权限，不是系统坏了。</li>\n<li>先看单据状态：已审批的单据要改，往往要先退回/取消审批，或走变更流程，别反复点。</li>\n<li>状态没问题却仍是灰的，确认职责选对没有（File &gt; Switch Responsibility）。</li>\n<li>还不行就截图（带单据号和灰色字段）找 IT，别关掉重开碰运气。</li>\n</ol>\n<p>*English: Greyed-out fields in Oracle EBS*</p>\n<ol>\n<li>A grey field you cannot type in usually means the document is locked by its status (e.g. approved or closed) or your responsibility has no edit access — it is not a system fault.</li>\n<li>Check the document status first: approved documents often need to be unapproved or changed via a change process.</li>\n<li>If the status looks fine, confirm you are in the right responsibility (File &gt; Switch Responsibility).</li>\n<li>Still grey? Screenshot it with the document number and ask IT, instead of reopening and hoping.</li>\n</ol>"
+  },
+  {
    "date": "2027-01-01",
    "idx": 3,
    "title": "Outlook 日历：Ctrl+G 直接跳到任意日期",
